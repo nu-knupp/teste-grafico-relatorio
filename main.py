@@ -14,18 +14,44 @@ from datetime import datetime
 import matplotlib.patheffects as pe
 sns.set_style("darkgrid")
 
-def generate_chart_5(df_observations, teamNames):
-    # 5. Gráfico - Observações abertas por Assignee e funcionário do Help Desk
+def generate_chart_9(df_observations, teamNames, df_field_trouble_report, help_desk_team):
+    # 9. Gráfico - FTR Associado à observação
     print('')
-    print(f'Gerando gráfico - Observações abertas por Assignee e funcionário do Help Desk')
+    print(f'Gerando gráfico - FTR Associado à observação')
 
-    df_observations_opened_assignee_grouped = df_observations.groupby(['Author','Assignee'])['Assignee'].count()
-    df_observations_opened_assignee_grouped = df_observations_opened_assignee_grouped.unstack()
+    def has_ftr_related(row):
+        #print(row['Related issues'], type(row['Related issues']))
+        if(row['Related issues'] != 0):
+            return True
+        else:
+            return False
 
-    sns.set(context='poster')
-    ax = df_observations_opened_assignee_grouped.plot(kind='bar', stacked=True, figsize=(15,7))
+    df_field_trouble_report['Related issues'].fillna(0, inplace=True)
+    df_field_trouble_report['HasFTR'] = df_field_trouble_report.apply(has_ftr_related, axis=1)
+    #df_field_trouble_report[df_field_trouble_report['HasFTR'] == False].groupby(['Author'])['#'].count()
+    # novo dataframe com a contagem de observações fechadas OK(True) e NOK(False) para cada analista
+    df_obs_opened_has_ftr_related_grouped = df_field_trouble_report.groupby(['Author', 'HasFTR'])['HasFTR'].count().unstack()
+
+    df_obs_opened_has_ftr_related_grouped_team = df_obs_opened_has_ftr_related_grouped.copy()
+    indexes = df_obs_opened_has_ftr_related_grouped_team.index
+
+    for idx in indexes:
+        if(idx.lower() not in [n.lower() for n in help_desk_team]):
+            df_obs_opened_has_ftr_related_grouped_team.drop(idx, inplace=True)
+        
+    #df_obs_opened_has_ftr_related_grouped_team.fillna(0, inplace=True)
+    
+    fig, ax = plt.subplots(figsize=(15,7))
+
+    if True in df_obs_opened_has_ftr_related_grouped_team.columns:
+        ax.bar(df_obs_opened_has_ftr_related_grouped_team.index.values, df_obs_opened_has_ftr_related_grouped_team[True].values, label='FTR associado', width=0.3)
+    if False in df_obs_opened_has_ftr_related_grouped_team.columns:
+        ax.bar(df_obs_opened_has_ftr_related_grouped_team.index.values, df_obs_opened_has_ftr_related_grouped_team[False].values, label='FTR não associado', width=0.3)
+
+    ax.set_title("FTR ASSOCIADO A OBSERVAÇÃO")
+    ax.set_xlabel('Autor')
+    plt.xticks(rotation=90)
     ax.legend(loc='center left', bbox_to_anchor=(1, 0.5))
-    ax.set_title("OBSERVAÇÕES ABERTAS POR ASSIGNEE E FUNCIONÁRIO DO HELP DESK")
 
     for p in ax.patches:
         height = p.get_height()
@@ -33,28 +59,34 @@ def generate_chart_5(df_observations, teamNames):
             x = p.get_x() + p.get_width() / 2
             y = p.get_y() + height / 2
             ax.text(x,y, '{:.0f}'.format(height), ha='center', fontsize=16, color='black', rotation=30, path_effects=[pe.withStroke(linewidth=3, foreground="white")])
-
-    author_sum_total = df_observations_opened_assignee_grouped.sum(axis=1)
-    for i, count in enumerate(author_sum_total):
-        if (count != 0):
-            x = i
-            y = count + 3
-            ax.text(x,y, '{:.0f}'.format(count), ha='center', fontsize=18, color='black', rotation=0, path_effects=[pe.withStroke(linewidth=3, foreground="white")])
-
+    
     # Save chart in output folder
-    plt.savefig(f'output/Observações abertas por Assignee e funcionário do Help Desk.png', bbox_inches = "tight")
+    plt.savefig(f'output/FTR Associado à observação.png', bbox_inches = "tight")
 
     # Create a Pandas dataframe from some data.
-    df_observations_opened_assignee_grouped = df_observations[['Author','#','Assignee','Start date']]
-    logging.info('Observações abertas por Assignee e funcionário do Help Desk \n' + tabulate(df_observations_opened_assignee_grouped, headers='keys', tablefmt='psql'))
+    
+
+    
+    df_field_trouble_report = df_field_trouble_report.groupby(['Author', 'HasFTR'])['HasFTR'].count().unstack()
+    indexes = df_field_trouble_report.index
+   
+    for idx in indexes:
+        if(idx.lower() not in [n.lower() for n in help_desk_team]):
+            df_field_trouble_report.drop(idx, inplace=True)
+    
+    if True in df_field_trouble_report.columns:
+        df_obs_opened_has_ftr_related_grouped_team = df_field_trouble_report[['Author','HasFTR','Related issues','Start date']]
+
+    logging.info('FTR Associado à observação \n' + tabulate(df_obs_opened_has_ftr_related_grouped_team, headers='keys', tablefmt='psql'))
     today = datetime.today()
     today = today.strftime("%d-%m-%YT%H-%M-%S")
     # Create a Pandas Excel writer using XlsxWriter as the engine.
-    writer = pd.ExcelWriter('help-desk/Observações abertas por Assignee e funcionário do Help Desk.xlsx', engine='xlsxwriter')
+    writer = pd.ExcelWriter('help-desk/FTR Associado à observação.xlsx', engine='xlsxwriter')
     # Convert the dataframe to an XlsxWriter Excel object.
-    df_observations_opened_assignee_grouped.to_excel(writer, sheet_name='Abertas por Assigne')
+    df_obs_opened_has_ftr_related_grouped_team.to_excel(writer, sheet_name='FTR Associado à observação')
     # Close the Pandas Excel writer and output the Excel file.
     writer.save()
+
 
 def main():
     logging.basicConfig(filename=f"relatório-{datetime.now().strftime('%d-%m-%YT%H%M%S')}.log",
@@ -175,7 +207,7 @@ def main():
 
     # 8. Gráfico - Observações analisadas por Assignee e funcionário da coordenação
     try:
-        generate_chart_5(df_observations, teamNames)
+        generate_chart_9(df_observations, teamNames, df_field_trouble_report, help_desk_team)
     except:
         logging.exception('Tempo de atendimento')
         logging.DEBUG
