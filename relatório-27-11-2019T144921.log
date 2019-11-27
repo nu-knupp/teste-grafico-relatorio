@@ -1,0 +1,461 @@
+27/11/2019 14:49:21 - INFO - ###########################################
+27/11/2019 14:49:21 - INFO - ## Relatório - Indicadores de Desempenho ##
+27/11/2019 14:49:21 - INFO - ###########################################
+27/11/2019 14:49:21 - INFO - Configuração e verificação de dados
+27/11/2019 14:49:21 - INFO - => Total de arquivos carregados: 4
+27/11/2019 14:49:21 - INFO - 
+27/11/2019 14:49:21 - INFO - Projetos obrigatórios: 4
+27/11/2019 14:49:21 - INFO - => Projetos obrigatórios (4): ['MSA Defect Management', 'MSA Field Trouble Report (FTR)', 'MSA Observations', 'MSA Preliminary Defect']
+27/11/2019 14:49:21 - INFO - 
+27/11/2019 14:49:21 - INFO - Projetos encontrados (4):
+27/11/2019 14:49:21 - INFO - => Projetos obrigatórios faltantes (0): Nenhum
+27/11/2019 14:49:21 - INFO - => Equipe de Confiabilidade configurada (10): ['Rogerio Campos', 'Nubia Silva', 'Anderson Tavares', 'Romulo Lopes', 'Laudelino Neto', 'Cristiano Roth', 'Joao Rodrigues', 'Luiz Colen', 'Alan Davydson Alves', 'Daniel Tavares']
+27/11/2019 14:49:21 - INFO - => Equipe de Help Desk configurada (5): ['Alan Davydson Alves', 'Cristiano Roth', 'Daniel Tavares', 'Luiz Colen', 'Romulo Lopes']
+27/11/2019 14:49:22 - INFO - Observações abertas por Assignee e funcionário do Help Desk 
++-----+---------------------+--------+----------------+--------------+
+|     | Author              |      # | Assignee       | Start date   |
+|-----+---------------------+--------+----------------+--------------|
+|   0 | Cristiano Roth      | 128832 | Office         | 03/31/2019   |
+|   1 | Cristiano Roth      | 128831 | On-board HW    | 03/31/2019   |
+|   2 | Daniel Tavares      | 128829 | On-board HW    | 03/31/2019   |
+|   3 | Daniel Tavares      | 128828 | Office         | 03/31/2019   |
+|   4 | Daniel Tavares      | 128827 | Office         | 03/31/2019   |
+|   5 | Daniel Tavares      | 128826 | On-board SW    | 03/31/2019   |
+|   6 | Daniel Tavares      | 128825 | Office         | 03/31/2019   |
+|   7 | Luiz Colen          | 128823 | Office         | 03/30/2019   |
+|   8 | Luiz Colen          | 128822 | Communications | 03/30/2019   |
+|   9 | Luiz Colen          | 128821 | Communications | 03/30/2019   |
+|  10 | Daniel Tavares      | 128820 | Communications | 03/30/2019   |
+|  11 | Daniel Tavares      | 128819 | Office         | 03/30/2019   |
+|  12 | Daniel Tavares      | 128818 | Communications | 03/30/2019   |
+|  13 | Romulo Lopes        | 128817 | On-board SW    | 03/30/2019   |
+|  14 | Romulo Lopes        | 128816 | Office         | 03/30/2019   |
+|  15 | Romulo Lopes        | 128815 | On-board SW    | 03/29/2019   |
+|  16 | Alan Davydson Alves | 128814 | On-board SW    | 03/29/2019   |
+|  17 | Alan Davydson Alves | 128810 | Office         | 03/29/2019   |
+|  18 | Alan Davydson Alves | 128804 | On-board HW    | 03/29/2019   |
+|  19 | Alan Davydson Alves | 128802 | On-board SW    | 03/29/2019   |
+|  20 | Alan Davydson Alves | 128799 | On-board SW    | 03/29/2019   |
+|  21 | Romulo Lopes        | 128794 | On-board SW    | 03/29/2019   |
+|  22 | Romulo Lopes        | 128793 | On-board SW    | 03/29/2019   |
+|  23 | Romulo Lopes        | 128792 | On-board HW    | 03/29/2019   |
+|  24 | Romulo Lopes        | 128791 | Communications | 03/29/2019   |
+|  25 | Romulo Lopes        | 128790 | Communications | 03/29/2019   |
+|  26 | Romulo Lopes        | 128789 | Communications | 03/28/2019   |
+|  27 | Romulo Lopes        | 128788 | On-board SW    | 03/28/2019   |
+|  28 | Romulo Lopes        | 128787 | On-board SW    | 03/28/2019   |
+|  29 | Romulo Lopes        | 128786 | Office         | 03/28/2019   |
+|  30 | Alan Davydson Alves | 128784 | On-board SW    | 03/28/2019   |
+|  31 | Alan Davydson Alves | 128783 | Office         | 03/28/2019   |
+|  32 | Alan Davydson Alves | 128782 | Communications | 03/28/2019   |
+|  33 | Alan Davydson Alves | 128781 | Office         | 03/28/2019   |
+|  34 | Alan Davydson Alves | 128780 | On-board SW    | 03/28/2019   |
+|  35 | Alan Davydson Alves | 128776 | On-board HW    | 03/28/2019   |
+|  36 | Alan Davydson Alves | 128773 | On-board HW    | 03/28/2019   |
+|  37 | Alan Davydson Alves | 128771 | Communications | 03/28/2019   |
+|  38 | Luiz Colen          | 128768 | Office         | 03/28/2019   |
+|  39 | Luiz Colen          | 128767 | On-board SW    | 03/27/2019   |
+|  40 | Daniel Tavares      | 128765 | Communications | 03/27/2019   |
+|  41 | Daniel Tavares      | 128764 | On-board SW    | 03/27/2019   |
+|  42 | Daniel Tavares      | 128763 | On-board SW    | 03/27/2019   |
+|  43 | Daniel Tavares      | 128762 | Office         | 03/27/2019   |
+|  44 | Daniel Tavares      | 128760 | On-board SW    | 03/27/2019   |
+|  45 | Daniel Tavares      | 128759 | On-board SW    | 03/27/2019   |
+|  46 | Daniel Tavares      | 128758 | On-board SW    | 03/27/2019   |
+|  47 | Daniel Tavares      | 128757 | On-board SW    | 03/27/2019   |
+|  48 | Daniel Tavares      | 128756 | On-board SW    | 03/27/2019   |
+|  49 | Daniel Tavares      | 128755 | On-board SW    | 03/27/2019   |
+|  50 | Daniel Tavares      | 128752 | Office         | 03/27/2019   |
+|  51 | Daniel Tavares      | 128751 | On-board SW    | 03/27/2019   |
+|  52 | Daniel Tavares      | 128750 | On-board SW    | 03/27/2019   |
+|  53 | Luiz Colen          | 128749 | Signalling     | 03/27/2019   |
+|  54 | Luiz Colen          | 128748 | Office         | 03/27/2019   |
+|  55 | Luiz Colen          | 128747 | Office         | 03/27/2019   |
+|  56 | Luiz Colen          | 128745 | On-board HW    | 03/26/2019   |
+|  57 | Romulo Lopes        | 128744 | On-board SW    | 03/26/2019   |
+|  58 | Romulo Lopes        | 128743 | On-board SW    | 03/26/2019   |
+|  59 | Romulo Lopes        | 128742 | On-board SW    | 03/26/2019   |
+|  60 | Romulo Lopes        | 128741 | Communications | 03/26/2019   |
+|  61 | Romulo Lopes        | 128740 | Office         | 03/26/2019   |
+|  62 | Romulo Lopes        | 128739 | On-board HW    | 03/26/2019   |
+|  63 | Romulo Lopes        | 128738 | On-board SW    | 03/26/2019   |
+|  64 | Romulo Lopes        | 128737 | On-board SW    | 03/26/2019   |
+|  65 | Romulo Lopes        | 128736 | Office         | 03/26/2019   |
+|  66 | Romulo Lopes        | 128735 | Office         | 03/26/2019   |
+|  67 | Romulo Lopes        | 128734 | On-board SW    | 03/26/2019   |
+|  68 | Romulo Lopes        | 128733 | On-board SW    | 03/26/2019   |
+|  69 | Romulo Lopes        | 128732 | Office         | 03/26/2019   |
+|  70 | Romulo Lopes        | 128729 | Office         | 03/26/2019   |
+|  71 | Romulo Lopes        | 128728 | Signalling     | 03/26/2019   |
+|  72 | Romulo Lopes        | 128727 | Office         | 03/26/2019   |
+|  73 | Romulo Lopes        | 128726 | Office         | 03/26/2019   |
+|  74 | Romulo Lopes        | 128725 | On-board HW    | 03/26/2019   |
+|  75 | Romulo Lopes        | 128723 | On-board HW    | 03/26/2019   |
+|  76 | Romulo Lopes        | 128722 | Communications | 03/26/2019   |
+|  77 | Romulo Lopes        | 128721 | Office         | 03/26/2019   |
+|  78 | Romulo Lopes        | 128720 | On-board SW    | 03/26/2019   |
+|  79 | Romulo Lopes        | 128719 | On-board SW    | 03/26/2019   |
+|  80 | Daniel Tavares      | 128718 | On-board SW    | 03/26/2019   |
+|  81 | Daniel Tavares      | 128717 | On-board HW    | 03/25/2019   |
+|  82 | Cristiano Roth      | 128716 | On-board SW    | 03/25/2019   |
+|  83 | Cristiano Roth      | 128715 | On-board SW    | 03/25/2019   |
+|  84 | Cristiano Roth      | 128714 | Office         | 03/25/2019   |
+|  85 | Cristiano Roth      | 128711 | Office         | 03/12/2019   |
+|  86 | Cristiano Roth      | 128710 | On-board SW    | 03/25/2019   |
+|  87 | Cristiano Roth      | 128708 | On-board SW    | 03/25/2019   |
+|  88 | Cristiano Roth      | 128706 | On-board SW    | 03/25/2019   |
+|  89 | Cristiano Roth      | 128705 | Signalling     | 03/25/2019   |
+|  90 | Cristiano Roth      | 128703 | Signalling     | 03/25/2019   |
+|  91 | Cristiano Roth      | 128702 | Signalling     | 03/25/2019   |
+|  92 | Romulo Lopes        | 128701 | Office         | 03/25/2019   |
+|  93 | Romulo Lopes        | 128700 | On-board SW    | 03/25/2019   |
+|  94 | Romulo Lopes        | 128699 | On-board SW    | 03/25/2019   |
+|  95 | Romulo Lopes        | 128698 | On-board HW    | 03/25/2019   |
+|  96 | Romulo Lopes        | 128697 | Signalling     | 03/25/2019   |
+|  97 | Romulo Lopes        | 128696 | Office         | 03/25/2019   |
+|  98 | Romulo Lopes        | 128695 | On-board SW    | 03/24/2019   |
+|  99 | Romulo Lopes        | 128694 | On-board SW    | 03/24/2019   |
+| 100 | Luiz Colen          | 128692 | On-board HW    | 03/24/2019   |
+| 101 | Luiz Colen          | 128691 | On-board SW    | 03/24/2019   |
+| 102 | Cristiano Roth      | 128690 | Office         | 03/24/2019   |
+| 103 | Cristiano Roth      | 128689 | On-board SW    | 03/24/2019   |
+| 104 | Daniel Tavares      | 128688 | On-board SW    | 03/23/2019   |
+| 105 | Daniel Tavares      | 128687 | Office         | 03/23/2019   |
+| 106 | Daniel Tavares      | 128685 | On-board HW    | 03/23/2019   |
+| 107 | Luiz Colen          | 128684 | On-board SW    | 03/23/2019   |
+| 108 | Luiz Colen          | 128683 | On-board HW    | 03/23/2019   |
+| 109 | Luiz Colen          | 128682 | Communications | 03/22/2019   |
+| 110 | Luiz Colen          | 128681 | On-board SW    | 03/22/2019   |
+| 111 | Romulo Lopes        | 128680 | Office         | 03/22/2019   |
+| 112 | Romulo Lopes        | 128679 | Office         | 03/22/2019   |
+| 113 | Romulo Lopes        | 128673 | On-board SW    | 03/22/2019   |
+| 114 | Romulo Lopes        | 128672 | Office         | 03/22/2019   |
+| 115 | Romulo Lopes        | 128671 | On-board SW    | 03/22/2019   |
+| 116 | Romulo Lopes        | 128670 | Communications | 03/22/2019   |
+| 117 | Romulo Lopes        | 128669 | On-board HW    | 03/22/2019   |
+| 118 | Romulo Lopes        | 128668 | Office         | 03/22/2019   |
+| 119 | Romulo Lopes        | 128667 | Office         | 03/22/2019   |
+| 120 | Romulo Lopes        | 128666 | On-board SW    | 03/22/2019   |
+| 121 | Romulo Lopes        | 128665 | On-board SW    | 03/22/2019   |
+| 122 | Daniel Tavares      | 128663 | On-board SW    | 03/22/2019   |
+| 123 | Daniel Tavares      | 128662 | On-board SW    | 03/22/2019   |
+| 124 | Daniel Tavares      | 128661 | On-board SW    | 03/21/2019   |
+| 125 | Daniel Tavares      | 128659 | On-board SW    | 03/21/2019   |
+| 126 | Alan Davydson Alves | 128658 | On-board SW    | 03/21/2019   |
+| 127 | Alan Davydson Alves | 128657 | Office         | 03/21/2019   |
+| 128 | Alan Davydson Alves | 128651 | Office         | 03/21/2019   |
+| 129 | Alan Davydson Alves | 128650 | On-board SW    | 03/21/2019   |
+| 130 | Alan Davydson Alves | 128649 | Office         | 03/21/2019   |
+| 131 | Romulo Lopes        | 128648 | Signalling     | 03/21/2019   |
+| 132 | Romulo Lopes        | 128647 | Office         | 03/21/2019   |
+| 133 | Romulo Lopes        | 128646 | Office         | 03/20/2019   |
+| 134 | Romulo Lopes        | 128645 | On-board SW    | 03/20/2019   |
+| 135 | Romulo Lopes        | 128644 | On-board SW    | 03/20/2019   |
+| 136 | Romulo Lopes        | 128643 | On-board SW    | 03/20/2019   |
+| 137 | Luiz Colen          | 128640 | Office         | 03/20/2019   |
+| 138 | Luiz Colen          | 128639 | Signalling     | 03/20/2019   |
+| 139 | Luiz Colen          | 128638 | Office         | 03/20/2019   |
+| 140 | Luiz Colen          | 128637 | Office         | 03/20/2019   |
+| 141 | Luiz Colen          | 128636 | On-board SW    | 03/20/2019   |
+| 142 | Cristiano Roth      | 128634 | On-board SW    | 03/20/2019   |
+| 143 | Cristiano Roth      | 128633 | On-board SW    | 03/19/2019   |
+| 144 | Cristiano Roth      | 128632 | On-board SW    | 03/19/2019   |
+| 145 | Cristiano Roth      | 128631 | Office         | 03/20/2019   |
+| 146 | Cristiano Roth      | 128630 | Communications | 03/19/2019   |
+| 147 | Cristiano Roth      | 128628 | On-board HW    | 03/19/2019   |
+| 148 | Daniel Tavares      | 128627 | On-board SW    | 03/19/2019   |
+| 149 | Daniel Tavares      | 128626 | On-board SW    | 03/19/2019   |
+| 150 | Daniel Tavares      | 128625 | Signalling     | 03/19/2019   |
+| 151 | Daniel Tavares      | 128624 | On-board HW    | 03/19/2019   |
+| 152 | Daniel Tavares      | 128623 | On-board SW    | 03/19/2019   |
+| 153 | Daniel Tavares      | 128622 | Communications | 03/19/2019   |
+| 154 | Daniel Tavares      | 128621 | On-board SW    | 03/19/2019   |
+| 155 | Daniel Tavares      | 128620 | On-board SW    | 03/19/2019   |
+| 156 | Daniel Tavares      | 128619 | Signalling     | 03/19/2019   |
+| 157 | Alan Davydson Alves | 128618 | Office         | 03/19/2019   |
+| 158 | Alan Davydson Alves | 128617 | On-board SW    | 03/19/2019   |
+| 159 | Alan Davydson Alves | 128616 | On-board SW    | 03/19/2019   |
+| 160 | Alan Davydson Alves | 128615 | Communications | 03/19/2019   |
+| 161 | Alan Davydson Alves | 128614 | On-board HW    | 03/19/2019   |
+| 162 | Alan Davydson Alves | 128613 | On-board SW    | 03/18/2019   |
+| 163 | Alan Davydson Alves | 128612 | On-board SW    | 03/18/2019   |
+| 164 | Alan Davydson Alves | 128611 | On-board SW    | 03/18/2019   |
+| 165 | Romulo Lopes        | 128610 | Communications | 03/18/2019   |
+| 166 | Romulo Lopes        | 128609 | Office         | 03/18/2019   |
+| 167 | Romulo Lopes        | 128608 | Office         | 03/18/2019   |
+| 168 | Romulo Lopes        | 128607 | Office         | 03/18/2019   |
+| 169 | Romulo Lopes        | 128606 | Office         | 03/18/2019   |
+| 170 | Romulo Lopes        | 128605 | On-board SW    | 03/18/2019   |
+| 171 | Romulo Lopes        | 128604 | Communications | 03/18/2019   |
+| 172 | Romulo Lopes        | 128603 | Communications | 03/18/2019   |
+| 173 | Romulo Lopes        | 128602 | On-board SW    | 03/18/2019   |
+| 174 | Romulo Lopes        | 128600 | Office         | 03/18/2019   |
+| 175 | Romulo Lopes        | 128599 | On-board SW    | 03/18/2019   |
+| 176 | Daniel Tavares      | 128598 | On-board SW    | 03/18/2019   |
+| 177 | Daniel Tavares      | 128597 | Communications | 03/18/2019   |
+| 178 | Daniel Tavares      | 128596 | Communications | 03/18/2019   |
+| 179 | Daniel Tavares      | 128595 | Communications | 03/17/2019   |
+| 180 | Daniel Tavares      | 128593 | On-board HW    | 03/17/2019   |
+| 181 | Daniel Tavares      | 128592 | Communications | 03/17/2019   |
+| 182 | Daniel Tavares      | 128590 | On-board HW    | 03/17/2019   |
+| 183 | Daniel Tavares      | 128589 | Communications | 03/17/2019   |
+| 184 | Daniel Tavares      | 128588 | On-board SW    | 03/17/2019   |
+| 185 | Alan Davydson Alves | 128586 | On-board HW    | 03/17/2019   |
+| 186 | Alan Davydson Alves | 128585 | On-board SW    | 03/17/2019   |
+| 187 | Alan Davydson Alves | 128584 | On-board SW    | 03/17/2019   |
+| 188 | Alan Davydson Alves | 128583 | On-board SW    | 03/17/2019   |
+| 189 | Alan Davydson Alves | 128582 | Communications | 03/17/2019   |
+| 190 | Alan Davydson Alves | 128581 | Office         | 03/17/2019   |
+| 191 | Alan Davydson Alves | 128580 | On-board SW    | 03/17/2019   |
+| 192 | Romulo Lopes        | 128579 | On-board SW    | 03/17/2019   |
+| 193 | Romulo Lopes        | 128578 | On-board SW    | 03/17/2019   |
+| 194 | Romulo Lopes        | 128577 | On-board SW    | 03/17/2019   |
+| 195 | Romulo Lopes        | 128575 | On-board HW    | 03/16/2019   |
+| 196 | Romulo Lopes        | 128574 | WBJ PMO        | 03/16/2019   |
+| 197 | Romulo Lopes        | 128573 | On-board SW    | 03/17/2019   |
+| 198 | Romulo Lopes        | 128572 | Signalling     | 03/16/2019   |
+| 199 | Romulo Lopes        | 128571 | On-board SW    | 03/16/2019   |
+| 200 | Cristiano Roth      | 128570 | Signalling     | 03/16/2019   |
+| 201 | Cristiano Roth      | 128569 | On-board SW    | 03/16/2019   |
+| 202 | Alan Davydson Alves | 128568 | On-board SW    | 03/16/2019   |
+| 203 | Alan Davydson Alves | 128567 | Communications | 03/16/2019   |
+| 204 | Alan Davydson Alves | 128566 | Communications | 03/16/2019   |
+| 205 | Alan Davydson Alves | 128565 | On-board SW    | 03/15/2019   |
+| 206 | Alan Davydson Alves | 128564 | Signalling     | 03/15/2019   |
+| 207 | Alan Davydson Alves | 128563 | On-board SW    | 03/15/2019   |
+| 208 | Alan Davydson Alves | 128562 | On-board SW    | 03/15/2019   |
+| 209 | Alan Davydson Alves | 128560 | On-board HW    | 03/15/2019   |
+| 210 | Alan Davydson Alves | 128559 | Signalling     | 03/15/2019   |
+| 211 | Alan Davydson Alves | 128558 | On-board SW    | 03/15/2019   |
+| 212 | Daniel Tavares      | 128557 | Signalling     | 03/15/2019   |
+| 213 | Daniel Tavares      | 128556 | Signalling     | 03/15/2019   |
+| 214 | Daniel Tavares      | 128554 | Signalling     | 03/15/2019   |
+| 215 | Daniel Tavares      | 128553 | Office         | 03/15/2019   |
+| 216 | Daniel Tavares      | 128552 | Communications | 03/15/2019   |
+| 217 | Daniel Tavares      | 128550 | Office         | 03/15/2019   |
+| 218 | Daniel Tavares      | 128549 | Office         | 03/15/2019   |
+| 219 | Daniel Tavares      | 128548 | On-board SW    | 03/15/2019   |
+| 220 | Daniel Tavares      | 128547 | Office         | 03/15/2019   |
+| 221 | Daniel Tavares      | 128546 | Office         | 03/15/2019   |
+| 222 | Daniel Tavares      | 128545 | On-board SW    | 03/15/2019   |
+| 223 | Daniel Tavares      | 128544 | On-board SW    | 03/15/2019   |
+| 224 | Daniel Tavares      | 128543 | Office         | 03/15/2019   |
+| 225 | Cristiano Roth      | 128542 | Office         | 03/15/2019   |
+| 226 | Cristiano Roth      | 128541 | On-board SW    | 03/15/2019   |
+| 227 | Cristiano Roth      | 128540 | On-board SW    | 03/15/2019   |
+| 228 | Cristiano Roth      | 128539 | Communications | 03/14/2019   |
+| 229 | Cristiano Roth      | 128538 | Office         | 03/15/2019   |
+| 230 | Cristiano Roth      | 128537 | Office         | 03/14/2019   |
+| 231 | Cristiano Roth      | 128536 | On-board SW    | 03/14/2019   |
+| 232 | Cristiano Roth      | 128535 | On-board SW    | 03/14/2019   |
+| 233 | Cristiano Roth      | 128534 | On-board SW    | 03/14/2019   |
+| 234 | Cristiano Roth      | 128533 | Signalling     | 03/14/2019   |
+| 235 | Romulo Lopes        | 128532 | Communications | 03/14/2019   |
+| 236 | Romulo Lopes        | 128531 | On-board SW    | 03/14/2019   |
+| 237 | Romulo Lopes        | 128529 | Communications | 03/14/2019   |
+| 238 | Romulo Lopes        | 128528 | Signalling     | 03/14/2019   |
+| 239 | Romulo Lopes        | 128527 | On-board SW    | 03/14/2019   |
+| 240 | Romulo Lopes        | 128526 | On-board SW    | 03/14/2019   |
+| 241 | Romulo Lopes        | 128525 | Office         | 03/14/2019   |
+| 242 | Romulo Lopes        | 128521 | On-board HW    | 03/14/2019   |
+| 243 | Daniel Tavares      | 128520 | On-board SW    | 03/14/2019   |
+| 244 | Daniel Tavares      | 128519 | Office         | 03/14/2019   |
+| 245 | Daniel Tavares      | 128518 | Office         | 03/14/2019   |
+| 246 | Daniel Tavares      | 128516 | On-board HW    | 03/13/2019   |
+| 247 | Alan Davydson Alves | 128515 | Office         | 03/13/2019   |
+| 248 | Alan Davydson Alves | 128514 | Communications | 03/13/2019   |
+| 249 | Alan Davydson Alves | 128513 | Signalling     | 03/13/2019   |
+| 250 | Alan Davydson Alves | 128512 | Communications | 03/13/2019   |
+| 251 | Alan Davydson Alves | 128511 | On-board HW    | 03/13/2019   |
+| 252 | Alan Davydson Alves | 128510 | On-board SW    | 03/13/2019   |
+| 253 | Alan Davydson Alves | 128509 | Office         | 03/13/2019   |
+| 254 | Alan Davydson Alves | 128508 | Office         | 03/13/2019   |
+| 255 | Alan Davydson Alves | 128507 | Communications | 03/13/2019   |
+| 256 | Alan Davydson Alves | 128505 | On-board SW    | 03/13/2019   |
+| 257 | Alan Davydson Alves | 128503 | On-board SW    | 03/13/2019   |
+| 258 | Alan Davydson Alves | 128502 | Signalling     | 03/13/2019   |
+| 259 | Alan Davydson Alves | 128501 | On-board SW    | 03/13/2019   |
+| 260 | Romulo Lopes        | 128500 | Office         | 03/13/2019   |
+| 261 | Romulo Lopes        | 128499 | Communications | 03/13/2019   |
+| 262 | Romulo Lopes        | 128498 | On-board SW    | 03/12/2019   |
+| 263 | Romulo Lopes        | 128497 | Office         | 03/12/2019   |
+| 264 | Romulo Lopes        | 128496 | On-board SW    | 03/12/2019   |
+| 265 | Romulo Lopes        | 128495 | Signalling     | 03/12/2019   |
+| 266 | Romulo Lopes        | 128494 | On-board SW    | 03/12/2019   |
+| 267 | Romulo Lopes        | 128493 | Office         | 03/12/2019   |
+| 268 | Romulo Lopes        | 128492 | Office         | 03/12/2019   |
+| 269 | Luiz Colen          | 128490 | On-board HW    | 03/12/2019   |
+| 270 | Luiz Colen          | 128489 | Signalling     | 03/12/2019   |
+| 271 | Luiz Colen          | 128487 | On-board SW    | 03/12/2019   |
+| 272 | Luiz Colen          | 128483 | Office         | 03/12/2019   |
+| 273 | Luiz Colen          | 128481 | Signalling     | 03/12/2019   |
+| 274 | Luiz Colen          | 128480 | Signalling     | 03/12/2019   |
+| 275 | Romulo Lopes        | 128479 | Office         | 03/12/2019   |
+| 276 | Romulo Lopes        | 128478 | Signalling     | 03/12/2019   |
+| 277 | Romulo Lopes        | 128477 | Office         | 03/12/2019   |
+| 278 | Romulo Lopes        | 128476 | On-board SW    | 03/12/2019   |
+| 279 | Romulo Lopes        | 128475 | Office         | 03/11/2019   |
+| 280 | Romulo Lopes        | 128474 | Signalling     | 03/11/2019   |
+| 281 | Romulo Lopes        | 128473 | Signalling     | 03/12/2019   |
+| 282 | Romulo Lopes        | 128472 | Office         | 03/11/2019   |
+| 283 | Romulo Lopes        | 128471 | On-board SW    | 03/11/2019   |
+| 284 | Daniel Tavares      | 128470 | Signalling     | 03/11/2019   |
+| 285 | Daniel Tavares      | 128469 | Signalling     | 03/11/2019   |
+| 286 | Daniel Tavares      | 128468 | Communications | 03/11/2019   |
+| 287 | Daniel Tavares      | 128467 | On-board SW    | 03/11/2019   |
+| 288 | Daniel Tavares      | 128466 | Office         | 03/11/2019   |
+| 289 | Daniel Tavares      | 128465 | Office         | 03/11/2019   |
+| 290 | Daniel Tavares      | 128464 | Signalling     | 03/11/2019   |
+| 291 | Daniel Tavares      | 128463 | On-board SW    | 03/11/2019   |
+| 292 | Daniel Tavares      | 128462 | On-board SW    | 03/11/2019   |
+| 293 | Daniel Tavares      | 128461 | On-board SW    | 03/11/2019   |
+| 294 | Daniel Tavares      | 128460 | On-board SW    | 03/11/2019   |
+| 295 | Daniel Tavares      | 128459 | On-board SW    | 03/11/2019   |
+| 296 | Daniel Tavares      | 128458 | Office         | 03/11/2019   |
+| 297 | Daniel Tavares      | 128457 | On-board SW    | 03/11/2019   |
+| 298 | Daniel Tavares      | 128454 | On-board SW    | 03/11/2019   |
+| 299 | Daniel Tavares      | 128453 | On-board SW    | 03/11/2019   |
+| 300 | Daniel Tavares      | 128452 | Communications | 03/11/2019   |
+| 301 | Luiz Colen          | 128451 | Office         | 03/10/2019   |
+| 302 | Luiz Colen          | 128450 | Office         | 03/10/2019   |
+| 303 | Luiz Colen          | 128449 | On-board SW    | 03/10/2019   |
+| 304 | Luiz Colen          | 128448 | On-board SW    | 03/10/2019   |
+| 305 | Luiz Colen          | 128447 | Office         | 03/10/2019   |
+| 306 | Luiz Colen          | 128446 | Signalling     | 03/10/2019   |
+| 307 | Luiz Colen          | 128445 | Signalling     | 03/10/2019   |
+| 308 | Luiz Colen          | 128444 | Signalling     | 03/10/2019   |
+| 309 | Luiz Colen          | 128443 | Signalling     | 03/10/2019   |
+| 310 | Alan Davydson Alves | 128442 | On-board HW    | 03/10/2019   |
+| 311 | Alan Davydson Alves | 128441 | Office         | 03/10/2019   |
+| 312 | Daniel Tavares      | 128440 | On-board SW    | 03/10/2019   |
+| 313 | Daniel Tavares      | 128439 | On-board SW    | 03/10/2019   |
+| 314 | Daniel Tavares      | 128438 | On-board SW    | 03/10/2019   |
+| 315 | Daniel Tavares      | 128437 | On-board SW    | 03/09/2019   |
+| 316 | Alan Davydson Alves | 128436 | On-board SW    | 03/09/2019   |
+| 317 | Alan Davydson Alves | 128435 | On-board SW    | 03/09/2019   |
+| 318 | Alan Davydson Alves | 128434 | Communications | 03/09/2019   |
+| 319 | Alan Davydson Alves | 128432 | On-board HW    | 03/09/2019   |
+| 320 | Alan Davydson Alves | 128431 | Office         | 03/09/2019   |
+| 321 | Alan Davydson Alves | 128430 | On-board SW    | 03/09/2019   |
+| 322 | Alan Davydson Alves | 128429 | On-board SW    | 03/09/2019   |
+| 323 | Daniel Tavares      | 128428 | On-board SW    | 03/09/2019   |
+| 324 | Daniel Tavares      | 128427 | Office         | 03/09/2019   |
+| 325 | Daniel Tavares      | 128426 | On-board SW    | 03/09/2019   |
+| 326 | Daniel Tavares      | 128425 | On-board SW    | 03/08/2019   |
+| 327 | Daniel Tavares      | 128424 | Office         | 03/08/2019   |
+| 328 | Daniel Tavares      | 128423 | Office         | 03/08/2019   |
+| 329 | Daniel Tavares      | 128422 | Office         | 03/08/2019   |
+| 330 | Luiz Colen          | 128421 | On-board SW    | 03/08/2019   |
+| 331 | Luiz Colen          | 128420 | On-board SW    | 03/08/2019   |
+| 332 | Luiz Colen          | 128419 | Office         | 03/08/2019   |
+| 333 | Luiz Colen          | 128418 | Office         | 03/08/2019   |
+| 334 | Luiz Colen          | 128416 | On-board HW    | 03/08/2019   |
+| 335 | Luiz Colen          | 128415 | Office         | 03/08/2019   |
+| 336 | Luiz Colen          | 128414 | Office         | 03/07/2019   |
+| 337 | Alan Davydson Alves | 128412 | Communications | 03/08/2019   |
+| 338 | Alan Davydson Alves | 128411 | Office         | 03/08/2019   |
+| 339 | Alan Davydson Alves | 128410 | On-board SW    | 03/08/2019   |
+| 340 | Alan Davydson Alves | 128409 | On-board SW    | 03/08/2019   |
+| 341 | Alan Davydson Alves | 128408 | On-board HW    | 03/07/2019   |
+| 342 | Alan Davydson Alves | 128407 | On-board SW    | 03/07/2019   |
+| 343 | Alan Davydson Alves | 128406 | On-board SW    | 03/07/2019   |
+| 344 | Alan Davydson Alves | 128405 | Communications | 03/07/2019   |
+| 345 | Alan Davydson Alves | 128404 | On-board SW    | 03/07/2019   |
+| 346 | Alan Davydson Alves | 128403 | On-board SW    | 03/07/2019   |
+| 347 | Alan Davydson Alves | 128402 | Communications | 03/07/2019   |
+| 348 | Daniel Tavares      | 128401 | On-board SW    | 03/07/2019   |
+| 349 | Daniel Tavares      | 128400 | Communications | 03/07/2019   |
+| 350 | Daniel Tavares      | 128399 | On-board SW    | 03/07/2019   |
+| 351 | Daniel Tavares      | 128398 | On-board SW    | 03/07/2019   |
+| 352 | Daniel Tavares      | 128397 | On-board HW    | 03/07/2019   |
+| 353 | Daniel Tavares      | 128395 | On-board HW    | 03/07/2019   |
+| 354 | Daniel Tavares      | 128394 | On-board SW    | 03/07/2019   |
+| 355 | Daniel Tavares      | 128393 | On-board SW    | 03/07/2019   |
+| 356 | Daniel Tavares      | 128392 | On-board SW    | 03/07/2019   |
+| 357 | Daniel Tavares      | 128391 | On-board SW    | 03/07/2019   |
+| 358 | Daniel Tavares      | 128386 | On-board SW    | 03/07/2019   |
+| 359 | Daniel Tavares      | 128385 | On-board SW    | 03/07/2019   |
+| 360 | Daniel Tavares      | 128383 | On-board HW    | 03/07/2019   |
+| 361 | Daniel Tavares      | 128378 | Office         | 03/07/2019   |
+| 362 | Luiz Colen          | 128376 | Office         | 03/07/2019   |
+| 363 | Luiz Colen          | 128375 | On-board SW    | 03/07/2019   |
+| 364 | Luiz Colen          | 128374 | On-board SW    | 03/07/2019   |
+| 365 | Luiz Colen          | 128373 | Communications | 03/07/2019   |
+| 366 | Luiz Colen          | 128372 | On-board SW    | 03/06/2019   |
+| 367 | Luiz Colen          | 128371 | Signalling     | 03/06/2019   |
+| 368 | Daniel Tavares      | 128370 | On-board SW    | 03/06/2019   |
+| 369 | Daniel Tavares      | 128369 | Office         | 03/06/2019   |
+| 370 | Daniel Tavares      | 128368 | On-board SW    | 03/06/2019   |
+| 371 | Daniel Tavares      | 128367 | On-board SW    | 03/06/2019   |
+| 372 | Daniel Tavares      | 128366 | Signalling     | 03/06/2019   |
+| 373 | Daniel Tavares      | 128365 | Office         | 03/06/2019   |
+| 374 | Daniel Tavares      | 128364 | On-board SW    | 03/06/2019   |
+| 375 | Romulo Lopes        | 128363 | On-board SW    | 03/05/2019   |
+| 376 | Romulo Lopes        | 128362 | Office         | 03/05/2019   |
+| 377 | Romulo Lopes        | 128361 | Office         | 03/05/2019   |
+| 378 | Alan Davydson Alves | 128360 | Communications | 03/05/2019   |
+| 379 | Alan Davydson Alves | 128359 | Signalling     | 03/05/2019   |
+| 380 | Alan Davydson Alves | 128358 | On-board SW    | 03/05/2019   |
+| 381 | Romulo Lopes        | 128357 | On-board SW    | 03/04/2019   |
+| 382 | Romulo Lopes        | 128356 | Communications | 03/04/2019   |
+| 383 | Luiz Colen          | 128355 | Office         | 03/04/2019   |
+| 384 | Luiz Colen          | 128353 | On-board HW    | 03/04/2019   |
+| 385 | Luiz Colen          | 128352 | On-board SW    | 03/04/2019   |
+| 386 | Luiz Colen          | 128351 | Communications | 03/04/2019   |
+| 387 | Alan Davydson Alves | 128350 | On-board SW    | 03/03/2019   |
+| 388 | Alan Davydson Alves | 128349 | On-board SW    | 03/03/2019   |
+| 389 | Alan Davydson Alves | 128348 | On-board SW    | 03/03/2019   |
+| 390 | Alan Davydson Alves | 128347 | Office         | 03/03/2019   |
+| 391 | Alan Davydson Alves | 128346 | Office         | 03/03/2019   |
+| 392 | Romulo Lopes        | 128345 | On-board SW    | 03/03/2019   |
+| 393 | Romulo Lopes        | 128344 | Office         | 03/03/2019   |
+| 394 | Romulo Lopes        | 128343 | Signalling     | 03/03/2019   |
+| 395 | Romulo Lopes        | 128342 | On-board SW    | 03/03/2019   |
+| 396 | Romulo Lopes        | 128341 | On-board SW    | 03/03/2019   |
+| 397 | Luiz Colen          | 128340 | Office         | 03/03/2019   |
+| 398 | Luiz Colen          | 128339 | Office         | 03/03/2019   |
+| 399 | Luiz Colen          | 128338 | On-board SW    | 03/03/2019   |
+| 400 | Luiz Colen          | 128336 | On-board HW    | 03/02/2019   |
+| 401 | Luiz Colen          | 128335 | On-board SW    | 03/02/2019   |
+| 402 | Luiz Colen          | 128334 | Communications | 03/02/2019   |
+| 403 | Romulo Lopes        | 128333 | On-board SW    | 03/02/2019   |
+| 404 | Romulo Lopes        | 128332 | Communications | 03/02/2019   |
+| 405 | Romulo Lopes        | 128331 | On-board SW    | 03/02/2019   |
+| 406 | Romulo Lopes        | 128330 | On-board SW    | 03/02/2019   |
+| 407 | Romulo Lopes        | 128329 | Communications | 03/02/2019   |
+| 408 | Romulo Lopes        | 128328 | Signalling     | 03/02/2019   |
+| 409 | Romulo Lopes        | 128327 | Office         | 03/02/2019   |
+| 410 | Romulo Lopes        | 128326 | On-board SW    | 03/02/2019   |
+| 411 | Romulo Lopes        | 128325 | Communications | 03/02/2019   |
+| 412 | Romulo Lopes        | 128324 | Office         | 03/02/2019   |
+| 413 | Romulo Lopes        | 128323 | Signalling     | 03/02/2019   |
+| 414 | Romulo Lopes        | 128322 | On-board SW    | 03/02/2019   |
+| 415 | Romulo Lopes        | 128321 | On-board SW    | 03/02/2019   |
+| 416 | Romulo Lopes        | 128320 | On-board SW    | 03/02/2019   |
+| 417 | Daniel Tavares      | 128318 | On-board HW    | 03/02/2019   |
+| 418 | Daniel Tavares      | 128317 | Communications | 03/02/2019   |
+| 419 | Daniel Tavares      | 128316 | Signalling     | 03/01/2019   |
+| 420 | Alan Davydson Alves | 128315 | On-board SW    | 03/01/2019   |
+| 421 | Alan Davydson Alves | 128314 | On-board SW    | 03/01/2019   |
+| 422 | Alan Davydson Alves | 128313 | On-board SW    | 03/01/2019   |
+| 423 | Alan Davydson Alves | 128312 | On-board SW    | 03/01/2019   |
+| 424 | Alan Davydson Alves | 128311 | On-board SW    | 03/01/2019   |
+| 425 | Alan Davydson Alves | 128310 | Signalling     | 03/01/2019   |
+| 426 | Alan Davydson Alves | 128309 | Office         | 03/01/2019   |
+| 427 | Alan Davydson Alves | 128307 | On-board SW    | 03/01/2019   |
+| 428 | Alan Davydson Alves | 128306 | On-board SW    | 03/01/2019   |
+| 429 | Alan Davydson Alves | 128305 | On-board SW    | 03/01/2019   |
+| 430 | Alan Davydson Alves | 128304 | On-board SW    | 03/01/2019   |
+| 431 | Alan Davydson Alves | 128303 | On-board SW    | 03/01/2019   |
+| 432 | Alan Davydson Alves | 128302 | On-board SW    | 03/01/2019   |
+| 433 | Alan Davydson Alves | 128300 | On-board SW    | 03/01/2019   |
+| 434 | Alan Davydson Alves | 128299 | On-board SW    | 03/01/2019   |
+| 435 | Alan Davydson Alves | 128298 | On-board SW    | 03/01/2019   |
+| 436 | Romulo Lopes        | 128297 | On-board SW    | 03/01/2019   |
+| 437 | Romulo Lopes        | 128296 | Office         | 03/01/2019   |
+| 438 | Romulo Lopes        | 128295 | On-board SW    | 03/01/2019   |
+| 439 | Romulo Lopes        | 128294 | Communications | 03/01/2019   |
+| 440 | Romulo Lopes        | 128293 | On-board SW    | 03/01/2019   |
+| 441 | Romulo Lopes        | 128292 | Office         | 03/01/2019   |
+| 442 | Romulo Lopes        | 128291 | Office         | 03/01/2019   |
++-----+---------------------+--------+----------------+--------------+
