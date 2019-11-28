@@ -1,0 +1,38 @@
+28/11/2019 14:56:41 - INFO - ###########################################
+28/11/2019 14:56:41 - INFO - ## Relatório - Indicadores de Desempenho ##
+28/11/2019 14:56:41 - INFO - ###########################################
+28/11/2019 14:56:41 - INFO - Configuração e verificação de dados
+28/11/2019 14:56:41 - INFO - => Total de arquivos carregados: 4
+28/11/2019 14:56:41 - INFO - 
+28/11/2019 14:56:41 - INFO - Projetos obrigatórios: 4
+28/11/2019 14:56:41 - INFO - => Projetos obrigatórios (4): ['MSA Defect Management', 'MSA Field Trouble Report (FTR)', 'MSA Observations', 'MSA Preliminary Defect']
+28/11/2019 14:56:41 - INFO - 
+28/11/2019 14:56:41 - INFO - Projetos encontrados (4):
+28/11/2019 14:56:41 - INFO - => Projetos obrigatórios faltantes (0): Nenhum
+28/11/2019 14:56:41 - INFO - => Equipe de Confiabilidade configurada (10): ['Rogerio Campos', 'Nubia Silva', 'Anderson Tavares', 'Romulo Lopes', 'Laudelino Neto', 'Cristiano Roth', 'Joao Rodrigues', 'Luiz Colen', 'Alan Davydson Alves', 'Daniel Tavares']
+28/11/2019 14:56:41 - INFO - => Equipe de Help Desk configurada (5): ['Alan Davydson Alves', 'Cristiano Roth', 'Daniel Tavares', 'Luiz Colen', 'Romulo Lopes']
+28/11/2019 14:56:42 - WARNING - posx and posy should be finite values
+28/11/2019 14:56:42 - WARNING - posx and posy should be finite values
+28/11/2019 14:56:42 - WARNING - posx and posy should be finite values
+28/11/2019 14:56:42 - WARNING - posx and posy should be finite values
+28/11/2019 14:56:42 - WARNING - posx and posy should be finite values
+28/11/2019 14:56:42 - WARNING - posx and posy should be finite values
+28/11/2019 14:56:42 - WARNING - posx and posy should be finite values
+28/11/2019 14:56:42 - WARNING - posx and posy should be finite values
+28/11/2019 14:56:42 - WARNING - posx and posy should be finite values
+28/11/2019 14:56:42 - WARNING - posx and posy should be finite values
+28/11/2019 14:56:42 - ERROR - Tempo de atendimento
+Traceback (most recent call last):
+  File "c:/Users/nsilva/Desktop/TESTE/main.py", line 207, in main
+    generate_chart_9(df_observations, teamNames, df_field_trouble_report, help_desk_team)
+  File "c:/Users/nsilva/Desktop/TESTE/main.py", line 74, in generate_chart_9
+    df_obs_opened_has_ftr_related_grouped_team = df_field_trouble_report[['Author', '#','HasFTR','Start date']]
+  File "C:\Users\nsilva\AppData\Local\Programs\Python\Python37\lib\site-packages\pandas\core\frame.py", line 2986, in __getitem__
+    indexer = self.loc._convert_to_indexer(key, axis=1, raise_missing=True)
+  File "C:\Users\nsilva\AppData\Local\Programs\Python\Python37\lib\site-packages\pandas\core\indexing.py", line 1285, in _convert_to_indexer
+    return self._get_listlike_indexer(obj, axis, **kwargs)[1]
+  File "C:\Users\nsilva\AppData\Local\Programs\Python\Python37\lib\site-packages\pandas\core\indexing.py", line 1092, in _get_listlike_indexer
+    keyarr, indexer, o._get_axis_number(axis), raise_missing=raise_missing
+  File "C:\Users\nsilva\AppData\Local\Programs\Python\Python37\lib\site-packages\pandas\core\indexing.py", line 1177, in _validate_read_indexer
+    key=key, axis=self.obj._get_axis_name(axis)
+KeyError: "None of [Index(['Author', '#', 'HasFTR', 'Start date'], dtype='object', name='HasFTR')] are in the [columns]"

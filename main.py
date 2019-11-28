@@ -64,18 +64,15 @@ def generate_chart_9(df_observations, teamNames, df_field_trouble_report, help_d
     plt.savefig(f'output/FTR Associado à observação.png', bbox_inches = "tight")
 
     # Create a Pandas dataframe from some data.
-    
-
-    
-    df_field_trouble_report = df_field_trouble_report.groupby(['Author', 'HasFTR'])['HasFTR'].count().unstack()
-    indexes = df_field_trouble_report.index
+    #df_field_trouble_report = df_field_trouble_report.groupby(['Author', 'HasFTR'])['HasFTR'].count().unstack()
+    #indexes = df_field_trouble_report.index
    
-    for idx in indexes:
-        if(idx.lower() not in [n.lower() for n in help_desk_team]):
-            df_field_trouble_report.drop(idx, inplace=True)
-    
-    if True in df_field_trouble_report.columns:
-        df_obs_opened_has_ftr_related_grouped_team = df_field_trouble_report[['Author','HasFTR','Related issues','Start date']]
+    #for idx in indexes:
+    #    if(idx.lower() not in [n.lower() for n in help_desk_team]):
+    #        df_field_trouble_report.drop(idx, inplace=True)
+    #df_field_trouble_report[['HasFTR','Author']] = df_obs_opened_has_ftr_related_grouped_team[['HasFTR','Author']]
+    df_obs_opened_has_ftr_related_grouped_team = df_field_trouble_report[['Author', '#','Start date','HasFTR','Related issues']]
+    #df_obs_opened_has_ftr_related_grouped_team = df_obs_opened_has_ftr_related_grouped_team[['Author', '#','HasFTR','Start date']]
 
     logging.info('FTR Associado à observação \n' + tabulate(df_obs_opened_has_ftr_related_grouped_team, headers='keys', tablefmt='psql'))
     today = datetime.today()
