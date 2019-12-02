@@ -14,91 +14,29 @@ from datetime import datetime
 import matplotlib.patheffects as pe
 sns.set_style("darkgrid")
 
-def generate_chart_4(df_observations, teamNames, df_defect_managment, df_preliminary_defect):
-    # 4. Gráfico - Observações fechadas (OK/NOK) por funcionario da coordenação
+def generate_chart_3(df_observations, teamNames):
+        # 3. Gráfico - Observações fechadas e aproveitamento
     print('')
-    print(f'Gerando gráfico - Observações fechadas (OK/NOK) por funcionario da coordenação')
-    
-    observations_quality = pd.read_csv('observations-quality.csv', sep=';', encoding='latin-1')
-    wabtec_responsibility = pd.read_csv('wabtec-responsibility.csv', sep=';', encoding='latin-1')
+    print(f'Gerando gráfico - Observações fechadas e aproveitamento')
 
-    def is_wabtec(row):
-        # verifica se observação é de responsabilidade wabtec
-        if (row['Assignee'] in wabtec_responsibility.columns):
-            for v in wabtec_responsibility[row['Assignee']].dropna():
-                if (str(v).lower() == row['Responsible Segment'].lower()):
-                    return True
-            return False
-        return False
+    df_observations_closed_reviews_grouped = df_observations[['Analista 1', 'Analista 2', 'Analista 3', 'Analista 4']].apply(lambda x: x.value_counts())
+    df_observations_closed_reviews_grouped['Reviews'] = df_observations_closed_reviews_grouped[['Analista 1', 'Analista 2', 'Analista 3', 'Analista 4']].sum(axis=1)
+    df_observations_closed_reviews_grouped['Closed'] = df_observations.groupby('Analista Final')['#'].count()
 
-    def update_status_wabtec_responsibility(row):
-        if (row['IsWabtec']):
-        # verifica related issue com as tabelas de defeito e pré-defeito
-            related_issues = row['Related issues'].lower()
-            related_issues = related_issues.split(",")
-            related_issues_list = []
-            for issue in related_issues:
-                issue = issue.strip()
-                if(issue.startswith("related to")):
-                    issue = issue.strip('related to #')
-                    related_issues_list.append(issue)
-            
-            if (len(related_issues_list) == 0):
-                # NOK - sem defeito ou pré-defeito associado
-                return False
-            else:
-                # verificar tabelas defeito e pré-defeito
-                for related_issue in related_issues_list:
-                    if not(df_defect_managment[df_defect_managment['#']==int(related_issue)].shape[0] > 0 or df_preliminary_defect[df_preliminary_defect['#']==int(related_issue)].shape[0] > 0):
-                        #print(f'{row["#"]} - Wabtec - {related_issues_list}, related issues não encontrados nas tabelas de defeito ou pré-defeito')
-                        return False
-                return row['IsOK']
-        else:
-            return row['IsOK']
-
-    def check_status(row):  
-        if (pd.notna(row['Conciliação Técnica'])):
-            # observação NOK devido a conciliação técnica
-            print('NOK por Conciliação Técnica')
-            return False
-        else:
-            # avalia qualidade da observação pelo assignee corresponde ao responsible segment
-            if (row['Assignee'] in observations_quality.columns):
-                for v in observations_quality[row['Assignee']].dropna():
-                    if (str(v).lower() == row['Responsible Segment'].lower()):
-                        return True
-                return False
-            else:
-                return False
-
-    #Verifica qualidade das observações com base na tabela observations-quality
-    df_observations['IsOK'] = df_observations.apply(check_status, axis=1)
-    # Verifica quais observações são de responsabilidade da Wabtec com base na tabela wabtec-responsibility
-    df_observations['IsWabtec'] = df_observations.apply(is_wabtec, axis=1)
-    df_observations['IsOK'] = df_observations.apply(update_status_wabtec_responsibility, axis=1)
-    #df_observations[df_observations['IsOK']==False][['#', 'Analista Final']]
-    #df_observations[df_observations['IsOK']==False].groupby(['Analista Final'])['#'].count()
-
-    #Preparação do DataFrame para construção do gráfico de observações fechadas e aproveitamento
-    #novo dataframe com a contagem de observações fechadas OK(True) e NOK(False) para cada analista
-    df_observations_closed_isok_grouped = df_observations.groupby(['Analista Final', 'IsOK'])['IsOK'].count().unstack()
-    #muda a ordem das colunas
-    df_observations_closed_isok_grouped = df_observations_closed_isok_grouped.reindex(columns=[True, False])
-    df_observations_closed_isok_grouped_team = df_observations_closed_isok_grouped.copy()
-    indexes = df_observations_closed_isok_grouped_team.index
-    
+    df_observations_closed_reviews_grouped_team = df_observations_closed_reviews_grouped.copy()
+    indexes = df_observations_closed_reviews_grouped_team.index
     for idx in indexes:
         if(idx.lower() not in [n.lower() for n in teamNames]):
-            df_observations_closed_isok_grouped_team.drop(idx, inplace=True)
+            df_observations_closed_reviews_grouped_team.drop(idx, inplace=True)
 
-    count_team = df_observations_closed_isok_grouped_team.sum()
-    count_all = df_observations_closed_isok_grouped.sum()
+    count_team = df_observations_closed_reviews_grouped_team[['Reviews', 'Closed']].sum()
+    count_all = df_observations_closed_reviews_grouped[['Reviews', 'Closed']].sum()
     count_others = count_all-count_team
-    df_observations_closed_isok_grouped_team.loc['Outros'] = count_others
+    df_observations_closed_reviews_grouped_team.loc['Outros'] = count_others
 
-    ax = df_observations_closed_isok_grouped_team.plot(kind='bar', stacked=True, figsize=(15,7))
-    ax.legend(labels=["OK", "NOK"], loc='center left', bbox_to_anchor=(1, 0.5))
-    ax.set_title("QUALIDADE DAS OBSERVAÇÕES FECHADAS POR FUNCIONÁRIO DA COORDENAÇÃO")
+    ax = df_observations_closed_reviews_grouped_team[['Reviews', 'Closed']].plot(kind='bar', figsize=(15,7))
+    ax.legend(labels=["Analisado", "Fechado"], loc='center left', bbox_to_anchor=(1, 0.5))
+    ax.set_title("APROVEITAMENTO DE FECHAMENTO DE OBSERVAÇÕES")
 
     for p in ax.patches:
         height = p.get_height()
@@ -106,30 +44,27 @@ def generate_chart_4(df_observations, teamNames, df_defect_managment, df_prelimi
             x = p.get_x() + p.get_width() / 2
             y = p.get_y() + height / 2
             ax.text(x,y, '{:.0f}'.format(height), ha='center', fontsize=16, color='black', rotation=30, path_effects=[pe.withStroke(linewidth=3, foreground="white")])
+            
+    analist_exploitation = df_observations_closed_reviews_grouped_team['Closed']/df_observations_closed_reviews_grouped_team['Reviews'] * 100
+    analist_exploitation_higher_y = df_observations_closed_reviews_grouped_team[['Reviews', 'Closed']].max(axis=1)
+
+    for i, count in enumerate(zip(analist_exploitation,analist_exploitation_higher_y)):
+        if (count[0] != 0):
+            x = i
+            y = count[1] + 3.5
+            ax.text(x,y, '{:.2f}%'.format(count[0]), ha='center', va='center', fontsize=18, color='black', rotation=0, path_effects=[pe.withStroke(linewidth=3, foreground="white")])
 
     # Save chart in output folder
-    plt.savefig(f'output/Qualidade das observações fechadas por funcionário da coordenação.png', bbox_inches = "tight")
+    plt.savefig(f'output/Observações fechadas e aproveitamento.png', bbox_inches = "tight") 
 
-    #create a Pandas dataframe from some data.
-    #teste1 = df_observations.groupby(['Analista Final']).count()
-    #teste2 = teste1.copy()
-    #indexes = teste2.index
-    #for idx in indexes:
-    #    if(idx.lower() not in [n.lower() for n in teamNames]):
-    #        teste2 = teste2.drop(idx)
-
-    #teste2 = teste2.sum()
-    #df_observations['Analista Final'] = teste2['Analista Final']
-    #df_observations[['Analista Final']] = df_observations_closed_responsible_grouped_team[['Analista Final']]
-
-    df_observations_closed_isok_grouped = df_observations[['Analista Final','#','IsOK','Start date',]]
-    logging.info('Observações fechadas por Assignee e funcionário da coordenação \n' + tabulate(df_observations_closed_isok_grouped, headers='keys', tablefmt='psql'))
+    df_observations_closed_reviews = df_observations[['Analista 1', 'Analista 2', 'Analista 3', 'Analista 4','Analista Final','Nivel Analista Final','#','Start date','Assignee','Responsible Segment']]
+    logging.info('Observações fechadas e aproveitamento \n' + tabulate(df_observations_closed_reviews, headers='keys', tablefmt='psql'))
     today = datetime.today()
     today = today.strftime("%d-%m-%YT%H-%M-%S")
     # Create a Pandas Excel writer using XlsxWriter as the engine.
-    writer = pd.ExcelWriter('help-desk/Observações fechadas por Assignee e funcionário da coordenação.xlsx', engine='xlsxwriter')
+    writer = pd.ExcelWriter('help-desk/Observações fechadas e aproveitamento.xlsx', engine='xlsxwriter')
     # Convert the dataframe to an XlsxWriter Excel object.
-    df_observations_closed_isok_grouped.to_excel(writer, sheet_name='Analisadas por Assignee')
+    df_observations_closed_reviews.to_excel(writer, sheet_name='Fechadas e aproveitamento')
     # Close the Pandas Excel writer and output the Excel file.
     writer.save()
 
@@ -252,7 +187,7 @@ def main():
 
     # 8. Gráfico - Observações analisadas por Assignee e funcionário da coordenação
     try:
-        generate_chart_4(df_observations, teamNames, df_defect_managment, df_preliminary_defect)
+        generate_chart_3(df_observations, teamNames)
     except:
         logging.exception('Tempo de atendimento')
         logging.DEBUG
