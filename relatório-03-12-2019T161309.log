@@ -1,0 +1,13 @@
+03/12/2019 16:13:09 - INFO - ###########################################
+03/12/2019 16:13:09 - INFO - ## Relatório - Indicadores de Desempenho ##
+03/12/2019 16:13:09 - INFO - ###########################################
+03/12/2019 16:13:09 - INFO - Configuração e verificação de dados
+03/12/2019 16:13:10 - INFO - => Total de arquivos carregados: 4
+03/12/2019 16:13:10 - INFO - 
+03/12/2019 16:13:10 - INFO - Projetos obrigatórios: 4
+03/12/2019 16:13:10 - INFO - => Projetos obrigatórios (4): ['MSA Defect Management', 'MSA Field Trouble Report (FTR)', 'MSA Observations', 'MSA Preliminary Defect']
+03/12/2019 16:13:10 - INFO - 
+03/12/2019 16:13:10 - INFO - Projetos encontrados (4):
+03/12/2019 16:13:10 - INFO - => Projetos obrigatórios faltantes (0): Nenhum
+03/12/2019 16:13:10 - INFO - => Equipe de Confiabilidade configurada (10): ['Rogerio Campos', 'Nubia Silva', 'Anderson Tavares', 'Romulo Lopes', 'Laudelino Neto', 'Cristiano Roth', 'Joao Rodrigues', 'Luiz Colen', 'Alan Davydson Alves', 'Daniel Tavares']
+03/12/2019 16:13:10 - INFO - => Equipe de Help Desk configurada (5): ['Alan Davydson Alves', 'Cristiano Roth', 'Daniel Tavares', 'Luiz Colen', 'Romulo Lopes']

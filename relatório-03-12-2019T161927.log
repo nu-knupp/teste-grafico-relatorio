@@ -1,0 +1,37 @@
+03/12/2019 16:19:27 - INFO - ###########################################
+03/12/2019 16:19:27 - INFO - ## Relatório - Indicadores de Desempenho ##
+03/12/2019 16:19:27 - INFO - ###########################################
+03/12/2019 16:19:27 - INFO - Configuração e verificação de dados
+03/12/2019 16:19:27 - INFO - => Total de arquivos carregados: 4
+03/12/2019 16:19:27 - INFO - 
+03/12/2019 16:19:27 - INFO - Projetos obrigatórios: 4
+03/12/2019 16:19:27 - INFO - => Projetos obrigatórios (4): ['MSA Defect Management', 'MSA Field Trouble Report (FTR)', 'MSA Observations', 'MSA Preliminary Defect']
+03/12/2019 16:19:27 - INFO - 
+03/12/2019 16:19:27 - INFO - Projetos encontrados (4):
+03/12/2019 16:19:27 - INFO - => Projetos obrigatórios faltantes (0): Nenhum
+03/12/2019 16:19:27 - INFO - => Equipe de Confiabilidade configurada (10): ['Rogerio Campos', 'Nubia Silva', 'Anderson Tavares', 'Romulo Lopes', 'Laudelino Neto', 'Cristiano Roth', 'Joao Rodrigues', 'Luiz Colen', 'Alan Davydson Alves', 'Daniel Tavares']
+03/12/2019 16:19:27 - INFO - => Equipe de Help Desk configurada (5): ['Alan Davydson Alves', 'Cristiano Roth', 'Daniel Tavares', 'Luiz Colen', 'Romulo Lopes']
+03/12/2019 16:19:35 - ERROR - Tempo de atendimento
+Traceback (most recent call last):
+  File "C:\Users\nsilva\AppData\Local\Programs\Python\Python37\lib\site-packages\xlsxwriter\workbook.py", line 315, in close
+    self._store_workbook()
+  File "C:\Users\nsilva\AppData\Local\Programs\Python\Python37\lib\site-packages\xlsxwriter\workbook.py", line 631, in _store_workbook
+    raise e
+  File "C:\Users\nsilva\AppData\Local\Programs\Python\Python37\lib\site-packages\xlsxwriter\workbook.py", line 629, in _store_workbook
+    allowZip64=self.allow_zip64)
+  File "C:\Users\nsilva\AppData\Local\Programs\Python\Python37\lib\zipfile.py", line 1207, in __init__
+    self.fp = io.open(file, filemode)
+PermissionError: [Errno 13] Permission denied: 'output/Relatórios/HelpDesk - 04 -Tempo de atendimento.xlsx'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:/Users/nsilva/Desktop/TESTE/main.py", line 208, in main
+    generate_chart_8(df_observations, teamNames)
+  File "c:/Users/nsilva/Desktop/TESTE/main.py", line 87, in generate_chart_8
+    writer.save()
+  File "C:\Users\nsilva\AppData\Local\Programs\Python\Python37\lib\site-packages\pandas\io\excel\_xlsxwriter.py", line 195, in save
+    return self.book.close()
+  File "C:\Users\nsilva\AppData\Local\Programs\Python\Python37\lib\site-packages\xlsxwriter\workbook.py", line 317, in close
+    raise FileCreateError(e)
+xlsxwriter.exceptions.FileCreateError: [Errno 13] Permission denied: 'output/Relatórios/HelpDesk - 04 -Tempo de atendimento.xlsx'
