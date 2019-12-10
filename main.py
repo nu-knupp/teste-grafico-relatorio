@@ -14,53 +14,18 @@ from datetime import datetime
 import matplotlib.patheffects as pe
 sns.set_style("darkgrid")
 
-def generate_chart_8(df_observations, teamNames):
-    # 8. Gráfico - Tempo de atendimento
+def generate_chart_5(df_observations, teamNames):
+    # 5. Gráfico - Observações abertas por Assignee e funcionário do Help Desk
     print('')
-    print(f'Gerando gráfico - Tempo de atendimento')
+    print(f'Gerando gráfico - Observações abertas por Assignee e funcionário do Help Desk')
 
-    def is_solution_lower_than_activation(activation_time, solution_time):
-        if(solution_time[0] < activation_time[0]):
-            return True      
-        elif(solution_time[0] == activation_time[0]):
-            if (solution_time[1] < activation_time[1]):
-                True
-        else:
-            return False
+    df_observations_opened_assignee_grouped = df_observations.groupby(['Author','Assignee'])['Assignee'].count()
+    df_observations_opened_assignee_grouped = df_observations_opened_assignee_grouped.unstack()
 
-    def duration_time(row):
-        if (row['Atendido por Wabtec?'] == 'Yes'):
-            if (row['Horário de Acionamento (hh:mm)'].find(':') != -1 and row['Horário de Solução (hh:mm)'].find(':') != -1):    
-                activation_time = list(map(int, row['Horário de Acionamento (hh:mm)'].split(':')))
-                solution_time = list(map(int, row['Horário de Solução (hh:mm)'].split(':')))
-            
-                activation_hours = activation_time[0] 
-                activation_minutes = activation_time[1]
-                solution_hours = 24 if activation_time[0] != solution_time[0] and solution_time[0] == 0 else solution_time[0]
-                solution_minutes = solution_time[1]
-            
-                if (activation_hours != solution_hours and solution_hours == 0):
-                        solution_hours = 24 
-            
-                t1 = timedelta(hours = activation_hours, minutes = activation_minutes)
-                t2 = timedelta(hours = solution_hours, minutes = solution_minutes)
-                duration = abs(t2-t1)
-            
-                return duration.total_seconds()/60
-            else:
-                return np.nan
-        else:
-            return -1        
-
-    df_observations['Duration Time'] = df_observations.apply(duration_time, axis=1)
-    # gerar relatório com essas observações onde o horários de acionamento e solução são inválidos
-    df_observations_no_missing_duration = df_observations[df_observations['Atendido por Wabtec?']=='Yes'].dropna(subset=['Duration Time'])
-    
-    df_duration_opened_grouped = df_observations_no_missing_duration.groupby('Author').agg({'Duration Time':['min','max','mean']})
-
-    ax = df_duration_opened_grouped.plot(kind='bar', stacked=False, figsize=(15,7))
-    ax.legend(labels=['Mínimo', 'Máximo', 'Médio'],loc='center left', bbox_to_anchor=(1, 0.5))
-    ax.set_title("TEMPO DE ATENDIMENTO")
+    sns.set(context='poster')
+    ax = df_observations_opened_assignee_grouped.plot(kind='bar', stacked=True, figsize=(15,7))
+    ax.legend(loc='center left', bbox_to_anchor=(1, 0.5))
+    ax.set_title("OBSERVAÇÕES ABERTAS POR ASSIGNEE E FUNCIONÁRIO DO HELP DESK")
 
     for p in ax.patches:
         height = p.get_height()
@@ -69,21 +34,41 @@ def generate_chart_8(df_observations, teamNames):
             y = p.get_y() + height / 2
             ax.text(x,y, '{:.0f}'.format(height), ha='center', fontsize=16, color='black', rotation=30, path_effects=[pe.withStroke(linewidth=3, foreground="white")])
 
-    # Save chart in output folder
-    plt.savefig(f'output/Gráficos/HelpDesk - 04 - Tempo de atendimento.png', bbox_inches = "tight")
+    author_sum_total = df_observations_opened_assignee_grouped.sum(axis=1)
+    for i, count in enumerate(author_sum_total):
+        if (count != 0):
+            x = i
+            y = count + 3
+            ax.text(x,y, '{:.0f}'.format(count), ha='center', fontsize=18, color='black', rotation=0, path_effects=[pe.withStroke(linewidth=3, foreground="white")])
 
+    # Save chart in output folder
+    plt.savefig(f'output/Gráficos/HelpDesk - 01 - Observações abertas por Assignee e funcionário do Help Desk.png', bbox_inches = "tight")
 
     # Create a Pandas dataframe from some data.
-    df_observations = df_observations[df_observations['Atendido por Wabtec?']=='Yes']
-    df_observations_no_missing_duration = df_observations[['Author','#','Start date','Atendido por Wabtec?','Horário de Acionamento (hh:mm)','Horário de Solução (hh:mm)', 'Duration Time']]
-    logging.info('Tempo de atendimento \n' + tabulate(df_observations_no_missing_duration, headers='keys', tablefmt='psql'))
+    df_observations_opened_assignee_grouped = df_observations[['Author','#','Assignee','Start date']]
+    ###logging.info('Observações abertas por Assignee e funcionário do Help Desk \n' + tabulate(df_observations_opened_assignee_grouped, headers='keys', tablefmt='psql'))
     today = datetime.today()
     today = today.strftime("%d-%m-%YT%H-%M-%S")
     # Create a Pandas Excel writer using XlsxWriter as the engine.
-    writer = pd.ExcelWriter('output/Relatórios/HelpDesk - 04 -Tempo de atendimento.xlsx', engine='xlsxwriter')
+    writer = pd.ExcelWriter('output/Relatórios/HelpDesk - 01 - Observações abertas por Assignee e funcionário do Help Desk.xlsx', engine='xlsxwriter')
     # Convert the dataframe to an XlsxWriter Excel object.
-    df_observations_no_missing_duration.to_excel(writer, sheet_name='Tempo de atendimento')
+    df_observations_opened_assignee_grouped.to_excel(writer, sheet_name='Abertas por Assigne')
     # Close the Pandas Excel writer and output the Excel file.
+    writer.save()
+
+    #relatório com a razão do número de obs abertas por dias trabalhados por cada colaborador
+    df_observations_opened_grouped = df_observations[['Author','Start date']]
+    df_observations_opened_grouped = df_observations_opened_grouped.groupby(['Author','Start date'])['Author'].count()
+    df_observations_opened_grouped = df_observations_opened_grouped.unstack()
+    df_observations_opened_grouped['Total'] = df_observations_opened_grouped.sum(axis=1)
+    num_of_days = df_observations_opened_grouped.groupby(['Author']).count()
+    df_observations_opened_grouped['Dias'] = num_of_days.sum(axis=1)
+    df_observations_opened_grouped['Razão'] = df_observations_opened_grouped['Total']/df_observations_opened_grouped['Dias']
+    logging.info('Quantidade de observações fechadas por assignee, por funcionário da coordenação \n' + tabulate(df_observations_opened_grouped, headers='keys', tablefmt='psql'))
+    today = datetime.today()
+    today = today.strftime("%d-%m-%YT%H-%M-%S")
+    writer = pd.ExcelWriter('output/Relatórios/HelpDesk - 01 - Relatório com a razão do número de obs abertas por dias trabalhados por cada colaborador.xlsx', engine='xlsxwriter')
+    df_observations_opened_grouped.to_excel(writer, sheet_name='Fechadas por Assignee')
     writer.save()
 
 def main():
@@ -205,9 +190,9 @@ def main():
 
     # 8. Gráfico - Observações analisadas por Assignee e funcionário da coordenação
     try:
-        generate_chart_8(df_observations, teamNames)
+        generate_chart_5(df_observations, teamNames)
     except:
-        logging.exception('Tempo de atendimento')
+        logging.exception('Fechadas por Assignee')
         logging.DEBUG
     
 if __name__ == "__main__":
