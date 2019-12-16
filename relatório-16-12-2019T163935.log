@@ -1,0 +1,36 @@
+16/12/2019 16:39:35 - INFO - ###########################################
+16/12/2019 16:39:35 - INFO - ## Relatório - Indicadores de Desempenho ##
+16/12/2019 16:39:35 - INFO - ###########################################
+16/12/2019 16:39:35 - INFO - Configuração e verificação de dados
+16/12/2019 16:39:35 - INFO - => Total de arquivos carregados: 4
+16/12/2019 16:39:35 - INFO - 
+16/12/2019 16:39:35 - INFO - Projetos obrigatórios: 4
+16/12/2019 16:39:35 - INFO - => Projetos obrigatórios (4): ['MSA Defect Management', 'MSA Field Trouble Report (FTR)', 'MSA Observations', 'MSA Preliminary Defect']
+16/12/2019 16:39:35 - INFO - 
+16/12/2019 16:39:35 - INFO - Projetos encontrados (4):
+16/12/2019 16:39:35 - INFO - => Projetos obrigatórios faltantes (0): Nenhum
+16/12/2019 16:39:35 - INFO - => Equipe de Confiabilidade configurada (10): ['Rogerio Campos', 'Nubia Silva', 'Anderson Tavares', 'Romulo Lopes', 'Laudelino Neto', 'Cristiano Roth', 'Joao Rodrigues', 'Luiz Colen', 'Alan Davydson Alves', 'Daniel Tavares']
+16/12/2019 16:39:35 - INFO - => Equipe de Help Desk configurada (5): ['Alan Davydson Alves', 'Cristiano Roth', 'Daniel Tavares', 'Luiz Colen', 'Romulo Lopes']
+16/12/2019 16:39:35 - ERROR - Analisadas por Assignee
+Traceback (most recent call last):
+  File "c:/Users/nsilva/Desktop/TESTE/main.py", line 244, in main
+    generate_chart_10(df_observations, teamNames)
+  File "c:/Users/nsilva/Desktop/TESTE/main.py", line 50, in generate_chart_10
+    df_observations[['Analistas']] = df_observations.apply(Analist, axis=1)
+  File "C:\Users\nsilva\AppData\Local\Programs\Python\Python37\lib\site-packages\pandas\core\frame.py", line 6913, in apply
+    return op.get_result()
+  File "C:\Users\nsilva\AppData\Local\Programs\Python\Python37\lib\site-packages\pandas\core\apply.py", line 186, in get_result
+    return self.apply_standard()
+  File "C:\Users\nsilva\AppData\Local\Programs\Python\Python37\lib\site-packages\pandas\core\apply.py", line 292, in apply_standard
+    self.apply_series_generator()
+  File "C:\Users\nsilva\AppData\Local\Programs\Python\Python37\lib\site-packages\pandas\core\apply.py", line 321, in apply_series_generator
+    results[i] = self.f(v)
+  File "c:/Users/nsilva/Desktop/TESTE/main.py", line 44, in Analist
+    for i, analist in enumerate([row[['Analista']],row[['Analista']],row[['Analista'],row[['Analista']]]]):
+  File "C:\Users\nsilva\AppData\Local\Programs\Python\Python37\lib\site-packages\pandas\core\series.py", line 1110, in __getitem__
+    return self._get_with(key)
+  File "C:\Users\nsilva\AppData\Local\Programs\Python\Python37\lib\site-packages\pandas\core\series.py", line 1124, in _get_with
+    return self._get_values_tuple(key)
+  File "C:\Users\nsilva\AppData\Local\Programs\Python\Python37\lib\site-packages\pandas\core\series.py", line 1169, in _get_values_tuple
+    raise ValueError("Can only tuple-index with a MultiIndex")
+ValueError: ('Can only tuple-index with a MultiIndex', 'occurred at index 0')

@@ -1,0 +1,1202 @@
+16/12/2019 16:50:35 - INFO - ###########################################
+16/12/2019 16:50:35 - INFO - ## Relatório - Indicadores de Desempenho ##
+16/12/2019 16:50:35 - INFO - ###########################################
+16/12/2019 16:50:35 - INFO - Configuração e verificação de dados
+16/12/2019 16:50:35 - INFO - => Total de arquivos carregados: 4
+16/12/2019 16:50:35 - INFO - 
+16/12/2019 16:50:35 - INFO - Projetos obrigatórios: 4
+16/12/2019 16:50:35 - INFO - => Projetos obrigatórios (4): ['MSA Defect Management', 'MSA Field Trouble Report (FTR)', 'MSA Observations', 'MSA Preliminary Defect']
+16/12/2019 16:50:35 - INFO - 
+16/12/2019 16:50:35 - INFO - Projetos encontrados (4):
+16/12/2019 16:50:35 - INFO - => Projetos obrigatórios faltantes (0): Nenhum
+16/12/2019 16:50:35 - INFO - => Equipe de Confiabilidade configurada (10): ['Rogerio Campos', 'Nubia Silva', 'Anderson Tavares', 'Romulo Lopes', 'Laudelino Neto', 'Cristiano Roth', 'Joao Rodrigues', 'Luiz Colen', 'Alan Davydson Alves', 'Daniel Tavares']
+16/12/2019 16:50:35 - INFO - => Equipe de Help Desk configurada (5): ['Alan Davydson Alves', 'Cristiano Roth', 'Daniel Tavares', 'Luiz Colen', 'Romulo Lopes']
+16/12/2019 16:50:37 - INFO - Observações fechadas por Assignee e funcionário da coordenação 
++-----+---------------------+--------+----------------+-----------------------+--------------+
+|     | Analistas           |      # | Assignee       | Responsible Segment   | Start date   |
+|-----+---------------------+--------+----------------+-----------------------+--------------|
+|   0 | Daniel Tavares      | 132967 | Office         | MRS                   | 11/01/2019   |
+|   1 | Nubia Silva         | 132968 | On-board SW    | MRS                   | 11/01/2019   |
+|   2 | Junei Mendes        | 132974 | Office         | OFFICE SW             | 11/01/2019   |
+|   3 | Cristiano Roth      | 132980 | Office         | MRS                   | 11/01/2019   |
+|   4 | Laudelino Neto      | 132981 | On-board SW    | ONBOARD SW - LOCO     | 11/02/2019   |
+|   5 | Laudelino Neto      | 132982 | On-board SW    | ONBOARD SW - LOCO     | 11/02/2019   |
+|   6 | Laudelino Neto      | 132984 | On-board SW    | MRS                   | 11/02/2019   |
+|   7 | Laudelino Neto      | 132985 | On-board SW    | MRS                   | 11/02/2019   |
+|   8 | Laudelino Neto      | 132986 | Communications | COMMUNICATIONS SW     | 11/02/2019   |
+|   9 | Anderson Tavares    | 132987 | Office         | OFFICE SW             | 11/02/2019   |
+|  10 | Laudelino Neto      | 132988 | Signalling     | SIGNALING             | 11/02/2019   |
+|  11 | Laudelino Neto      | 132989 | Communications | COMMUNICATIONS HW     | 11/02/2019   |
+|  12 | Anderson Tavares    | 132992 | On-board SW    | MRS                   | 11/03/2019   |
+|  13 | Anderson Tavares    | 132993 | Office         | MRS                   | 11/03/2019   |
+|  14 | Laudelino Neto      | 132994 | On-board SW    | MRS                   | 11/03/2019   |
+|  15 | Laudelino Neto      | 132995 | On-board SW    | MRS                   | 11/03/2019   |
+|  16 | Daniel Tavares      | 132996 | Communications | COMMUNICATIONS HW     | 11/04/2019   |
+|  17 | Daniel Tavares      | 132998 | Communications | COMMUNICATIONS HW     | 11/04/2019   |
+|  18 | Anderson Tavares    | 133000 | Office         | OFFICE SW             | 11/04/2019   |
+|  19 | Laudelino Neto      | 133002 | On-board SW    | ONBOARD SW - LOCO     | 11/04/2019   |
+|  20 | Anderson Tavares    | 133003 | Office         | OFFICE SW             | 11/04/2019   |
+|  21 | Laudelino Neto      | 133014 | On-board SW    | MRS                   | 11/04/2019   |
+|  22 | Laudelino Neto      | 133015 | On-board SW    | ONBOARD SW - LOCO     | 11/04/2019   |
+|  23 | Anderson Tavares    | 133016 | Office         | OFFICE SW             | 11/05/2019   |
+|  24 | Anderson Tavares    | 133017 | Communications | COMMUNICATIONS HW     | 11/05/2019   |
+|  25 | Laudelino Neto      | 133018 | On-board SW    | ONBOARD SW - LOCO     | 11/05/2019   |
+|  26 | Anderson Tavares    | 133022 | Office         | OFFICE SW             | 11/05/2019   |
+|  27 | Laudelino Neto      | 133032 | On-board SW    | ONBOARD SW - LOCO     | 11/05/2019   |
+|  28 | Anderson Tavares    | 133041 | Office         | MRS                   | 11/05/2019   |
+|  29 | Romulo Lopes        | 133042 | On-board SW    | MRS                   | 11/05/2019   |
+|  30 | Anderson Tavares    | 133044 | Office         | MRS                   | 11/05/2019   |
+|  31 | Laudelino Neto      | 133050 | Communications | COMMUNICATIONS HW     | 11/06/2019   |
+|  32 | Anderson Tavares    | 133051 | Office         | MRS                   | 11/06/2019   |
+|  33 | Anderson Tavares    | 133052 | Office         | OFFICE SW             | 11/06/2019   |
+|  34 | Laudelino Neto      | 133053 | On-board SW    | MRS                   | 11/06/2019   |
+|  35 | Laudelino Neto      | 133054 | On-board SW    | ONBOARD SW - LOCO     | 11/06/2019   |
+|  36 | Anderson Tavares    | 133057 | Communications | COMMUNICATIONS HW     | 11/06/2019   |
+|  37 | Philippe Hygino     | 133058 | Office         | OFFICE SW             | 11/06/2019   |
+|  38 | Laudelino Neto      | 133059 | On-board SW    | MRS                   | 11/06/2019   |
+|  39 | Laudelino Neto      | 133060 | On-board SW    | MRS                   | 11/06/2019   |
+|  40 | Nubia Silva         | 133061 | On-board SW    | ONBOARD SW - LOCO     | 11/06/2019   |
+|  41 | Philippe Hygino     | 133062 | Office         | OFFICE SW             | 11/06/2019   |
+|  42 | Anderson Tavares    | 133063 | Office         | OFFICE SW             | 11/06/2019   |
+|  43 | Philippe Hygino     | 133064 | Office         | OFFICE SW             | 11/06/2019   |
+|  44 | Alan Davydson Alves | 133065 | Signalling     | SIGNALING             | 11/06/2019   |
+|  45 | Alan Davydson Alves | 133066 | Signalling     | SIGNALING             | 11/06/2019   |
+|  46 | Anderson Tavares    | 133072 | Office         | MRS                   | 11/07/2019   |
+|  47 | Laudelino Neto      | 133073 | On-board SW    | ONBOARD SW - LOCO     | 11/07/2019   |
+|  48 | Nubia Silva         | 133074 | Communications | COMMUNICATIONS HW     | 11/07/2019   |
+|  49 | Anderson Tavares    | 133075 | Office         | OFFICE SW             | 11/07/2019   |
+|  50 | Anderson Tavares    | 133079 | Communications | COMMUNICATIONS HW     | 11/07/2019   |
+|  51 | Alan Davydson Alves | 133080 | Communications | COMMUNICATIONS HW     | 11/07/2019   |
+|  52 | Anderson Tavares    | 133082 | On-board SW    | MRS                   | 11/07/2019   |
+|  53 | Cristiano Roth      | 133089 | Office         | MRS                   | 11/07/2019   |
+|  54 | Anderson Tavares    | 133090 | Office         | OFFICE SW             | 11/07/2019   |
+|  55 | Nubia Silva         | 133095 | On-board SW    | ONBOARD SW - LOCO     | 11/07/2019   |
+|  56 | Anderson Tavares    | 133096 | Communications | COMMUNICATIONS HW     | 11/07/2019   |
+|  57 | Nubia Silva         | 133112 | On-board SW    | MRS                   | 11/07/2019   |
+|  58 | Anderson Tavares    | 133099 | On-board SW    | ONBOARD SW - LOCO     | 11/07/2019   |
+|  59 | Laudelino Neto      | 133100 | Communications | COMMUNICATIONS HW     | 11/08/2019   |
+|  60 | Cristiano Roth      | 133101 | Communications | COMMUNICATIONS HW     | 11/08/2019   |
+|  61 | Nubia Silva         | 133104 | On-board SW    | ONBOARD SW - LOCO     | 11/08/2019   |
+|  62 | Nubia Silva         | 133106 | On-board SW    | ONBOARD SW - LOCO     | 11/08/2019   |
+|  63 | Laudelino Neto      | 133107 | Office         | OFFICE SW             | 11/08/2019   |
+|  64 | Nubia Silva         | 133108 | Office         | MRS                   | 11/08/2019   |
+|  65 | Laudelino Neto      | 133109 | On-board SW    | MRS                   | 11/08/2019   |
+|  66 | Laudelino Neto      | 133110 | Office         | MRS                   | 11/08/2019   |
+|  67 | Romulo Lopes        | 133111 | Signalling     | SIGNALING             | 11/08/2019   |
+|  68 | Daniel Tavares      | 133120 | Signalling     | SIGNALING             | 11/09/2019   |
+|  69 | Laudelino Neto      | 133121 | Communications | COMMUNICATIONS SW     | 11/09/2019   |
+|  70 | Laudelino Neto      | 133122 | On-board SW    | ONBOARD SW - LOCO     | 11/09/2019   |
+|  71 | Romulo Lopes        | 133125 | Signalling     | SIGNALING             | 11/09/2019   |
+|  72 | Anderson Tavares    | 133127 | Office         | OFFICE SW             | 11/09/2019   |
+|  73 | Anderson Tavares    | 133128 | Office         | OFFICE SW             | 11/09/2019   |
+|  74 | Nubia Silva         | 133129 | Office         | OFFICE SW             | 11/09/2019   |
+|  75 | Nubia Silva         | 133116 | On-board SW    | ONBOARD SW - LOCO     | 11/09/2019   |
+|  76 | Laudelino Neto      | 133117 | On-board SW    | ONBOARD SW - LOCO     | 11/09/2019   |
+|  77 | Daniel Tavares      | 133118 | Signalling     | COMMUNICATIONS HW     | 11/09/2019   |
+|  78 | Nubia Silva         | 133119 | On-board SW    | MRS                   | 11/09/2019   |
+|  79 | Nubia Silva         | 133130 | On-board SW    | MRS                   | 11/10/2019   |
+|  80 | Anderson Tavares    | 133131 | Office         | OFFICE SW             | 11/10/2019   |
+|  81 | Laudelino Neto      | 133132 | Communications | COMMUNICATIONS HW     | 11/10/2019   |
+|  82 | Laudelino Neto      | 133133 | On-board SW    | ONBOARD SW - LOCO     | 11/10/2019   |
+|  83 | Anderson Tavares    | 133134 | Office         | OFFICE SW             | 11/10/2019   |
+|  84 | Laudelino Neto      | 133136 | On-board SW    | ONBOARD SW - LOCO     | 11/10/2019   |
+|  85 | Laudelino Neto      | 133137 | On-board SW    | ONBOARD SW - LOCO     | 11/10/2019   |
+|  86 | Alan Davydson Alves | 133138 | Communications | COMMUNICATIONS HW     | 11/10/2019   |
+|  87 | Alan Davydson Alves | 133139 | On-board SW    | MRS                   | 11/11/2019   |
+|  88 | Nubia Silva         | 133140 | On-board SW    | ONBOARD SW - LOCO     | 11/11/2019   |
+|  89 | Cristiano Roth      | 133141 | On-board SW    | MRS                   | 11/11/2019   |
+|  90 | Nubia Silva         | 133142 | On-board SW    | MRS                   | 11/11/2019   |
+|  91 | Nubia Silva         | 133143 | On-board SW    | ONBOARD SW - LOCO     | 11/11/2019   |
+|  92 | Anderson Tavares    | 133144 | Communications | COMMUNICATIONS HW     | 11/11/2019   |
+|  93 | Laudelino Neto      | 133148 | On-board SW    | ONBOARD SW - LOCO     | 11/11/2019   |
+|  94 | Nubia Silva         | 133151 | On-board SW    | MRS                   | 11/11/2019   |
+|  95 | Romulo Lopes        | 133152 | Signalling     | SIGNALING             | 11/11/2019   |
+|  96 | Daniel Tavares      | 133154 | Communications | COMMUNICATIONS HW     | 11/11/2019   |
+|  97 | Nubia Silva         | 133156 | On-board SW    | ONBOARD SW - LOCO     | 11/11/2019   |
+|  98 | Nubia Silva         | 133157 | Office         | OFFICE SW             | 11/11/2019   |
+|  99 | Anderson Tavares    | 133158 | Office         | OFFICE SW             | 11/11/2019   |
+| 100 | Anderson Tavares    | 133159 | Office         | MRS                   | 11/11/2019   |
+| 101 | Anderson Tavares    | 133160 | Signalling     | SIGNALING             | 11/11/2019   |
+| 102 | Romulo Lopes        | 133161 | Office         | MRS                   | 11/12/2019   |
+| 103 | Nubia Silva         | 133163 | Office         | OFFICE SW             | 11/12/2019   |
+| 104 | Nubia Silva         | 133167 | On-board SW    | MRS                   | 11/12/2019   |
+| 105 | Cristiano Roth      | 133168 | Office         | MRS                   | 11/12/2019   |
+| 106 | Nubia Silva         | 133169 | On-board SW    | MRS                   | 11/12/2019   |
+| 107 | Nubia Silva         | 133170 | Office         | OFFICE SW             | 11/12/2019   |
+| 108 | Luiz Colen          | 133172 | On-board SW    | ONBOARD SW - LOCO     | 11/12/2019   |
+| 109 | Anderson Tavares    | 133173 | Office         | OFFICE SW             | 11/12/2019   |
+| 110 | Luiz Colen          | 133174 | On-board SW    | MRS                   | 11/12/2019   |
+| 111 | Luiz Colen          | 133175 | On-board SW    | ONBOARD SW - LOCO     | 11/13/2019   |
+| 112 | Laudelino Neto      | 133176 | On-board SW    | MRS                   | 11/13/2019   |
+| 113 | Nubia Silva         | 133177 | Office         | OFFICE SW             | 11/13/2019   |
+| 114 | Laudelino Neto      | 133180 | Communications | COMMUNICATIONS HW     | 11/13/2019   |
+| 115 | Anderson Tavares    | 133184 | On-board SW    | MRS                   | 11/13/2019   |
+| 116 | Anderson Tavares    | 133185 | Office         | OFFICE SW             | 11/13/2019   |
+| 117 | Laudelino Neto      | 133186 | On-board SW    | MRS                   | 11/13/2019   |
+| 118 | Nubia Silva         | 133190 | Communications | COMMUNICATIONS SW     | 11/13/2019   |
+| 119 | Daniel Tavares      | 133191 | On-board SW    | MRS                   | 11/13/2019   |
+| 120 | Nubia Silva         | 133192 | On-board SW    | ONBOARD SW - LOCO     | 11/13/2019   |
+| 121 | Nubia Silva         | 133193 | On-board SW    | MRS                   | 11/13/2019   |
+| 122 | Nubia Silva         | 133197 | On-board SW    | ONBOARD SW - LOCO     | 11/14/2019   |
+| 123 | Nubia Silva         | 133198 | Communications | COMMUNICATIONS HW     | 11/14/2019   |
+| 124 | Daniel Tavares      | 133199 | Communications | COMMUNICATIONS HW     | 11/14/2019   |
+| 125 | Anderson Tavares    | 133200 | Office         | OFFICE SW             | 11/14/2019   |
+| 126 | Cristiano Roth      | 133201 | On-board SW    | ONBOARD SW - LOCO     | 11/14/2019   |
+| 127 | Daniel Tavares      | 133202 | Communications | COMMUNICATIONS HW     | 11/14/2019   |
+| 128 | Nubia Silva         | 133203 | Office         | MRS                   | 11/14/2019   |
+| 129 | Nubia Silva         | 133204 | Signalling     | SIGNALING             | 11/14/2019   |
+| 130 | Nubia Silva         | 133205 | On-board SW    | ONBOARD SW - LOCO     | 11/14/2019   |
+| 131 | Nubia Silva         | 133206 | Office         | MRS                   | 11/14/2019   |
+| 132 | Nubia Silva         | 133207 | Office         | MRS                   | 11/14/2019   |
+| 133 | Nubia Silva         | 133208 | Office         | MRS                   | 11/14/2019   |
+| 134 | Daniel Tavares      | 133209 | Signalling     | SIGNALING             | 11/14/2019   |
+| 135 | Laudelino Neto      | 133210 | On-board SW    | MRS                   | 11/14/2019   |
+| 136 | Cristiano Roth      | 133211 | Office         | MRS                   | 11/14/2019   |
+| 137 | Nubia Silva         | 133213 | Communications | COMMUNICATIONS HW     | 11/15/2019   |
+| 138 | Nubia Silva         | 133214 | Office         | OFFICE SW             | 11/15/2019   |
+| 139 | Romulo Lopes        | 133215 | On-board SW    | ONBOARD SW - LOCO     | 11/15/2019   |
+| 140 | Nubia Silva         | 133216 | Office         | OFFICE SW             | 11/15/2019   |
+| 141 | Laudelino Neto      | 133217 | Communications | COMMUNICATIONS HW     | 11/16/2019   |
+| 142 | Nubia Silva         | 133218 | On-board SW    | ONBOARD SW - LOCO     | 11/16/2019   |
+| 143 | Laudelino Neto      | 133221 | Signalling     | SIGNALING             | 11/16/2019   |
+| 144 | Laudelino Neto      | 133222 | On-board SW    | ONBOARD SW - LOCO     | 11/16/2019   |
+| 145 | Cristiano Roth      | 133223 | On-board SW    | ONBOARD SW - LOCO     | 11/16/2019   |
+| 146 | Romulo Lopes        | 133224 | Signalling     | SIGNALING             | 11/16/2019   |
+| 147 | Alan Davydson Alves | 133225 | Communications | COMMUNICATIONS HW     | 11/17/2019   |
+| 148 | Daniel Tavares      | 133226 | Communications | COMMUNICATIONS HW     | 11/17/2019   |
+| 149 | Nubia Silva         | 133227 | Signalling     | SIGNALING             | 11/17/2019   |
+| 150 | Anderson Tavares    | 133228 | Office         | MRS                   | 11/17/2019   |
+| 151 | Laudelino Neto      | 133229 | Office         | OFFICE SW             | 11/17/2019   |
+| 152 | Alan Davydson Alves | 133230 | Communications | COMMUNICATIONS HW     | 11/17/2019   |
+| 153 | Romulo Lopes        | 133231 | On-board SW    | ONBOARD SW - LOCO     | 11/17/2019   |
+| 154 | Alan Davydson Alves | 133232 | Communications | COMMUNICATIONS HW     | 11/17/2019   |
+| 155 | Nubia Silva         | 133233 | Office         | OFFICE SW             | 11/17/2019   |
+| 156 | Luiz Colen          | 133234 | On-board SW    | MRS                   | 11/17/2019   |
+| 157 | Cristiano Roth      | 133235 | On-board SW    | ONBOARD SW - LOCO     | 11/17/2019   |
+| 158 | Cristiano Roth      | 133236 | On-board SW    | ONBOARD SW - LOCO     | 11/18/2019   |
+| 159 | Nubia Silva         | 133237 | Office         | OFFICE SW             | 11/18/2019   |
+| 160 | Nubia Silva         | 133238 | Office         | OFFICE SW             | 11/18/2019   |
+| 161 | Cristiano Roth      | 133241 | Office         | OFFICE SW             | 11/18/2019   |
+| 162 | Cristiano Roth      | 133242 | Office         | MRS                   | 11/18/2019   |
+| 163 | Laudelino Neto      | 133244 | Communications | COMMUNICATIONS SW     | 11/18/2019   |
+| 164 | Nubia Silva         | 133245 | Signalling     | SIGNALING             | 11/18/2019   |
+| 165 | Philippe Hygino     | 133246 | Office         | OFFICE SW             | 11/18/2019   |
+| 166 | Cristiano Roth      | 133247 | Office         | OFFICE SW             | 11/18/2019   |
+| 167 | Philippe Hygino     | 133248 | Office         | OFFICE SW             | 11/18/2019   |
+| 168 | Anderson Tavares    | 133249 | Office         | OFFICE SW             | 11/18/2019   |
+| 169 | Cristiano Roth      | 133250 | Office         | MRS                   | 11/18/2019   |
+| 170 | Philippe Hygino     | 133251 | Office         | OFFICE SW             | 11/18/2019   |
+| 171 | Cristiano Roth      | 133252 | On-board SW    | ONBOARD SW - LOCO     | 11/19/2019   |
+| 172 | Laudelino Neto      | 133253 | On-board SW    | MRS                   | 11/19/2019   |
+| 173 | Alan Davydson Alves | 133254 | Signalling     | SIGNALING             | 11/19/2019   |
+| 174 | Laudelino Neto      | 133255 | Office         | OFFICE SW             | 11/19/2019   |
+| 175 | Anderson Tavares    | 133257 | Office         | OFFICE SW             | 11/19/2019   |
+| 176 | Luiz Colen          | 133267 | On-board SW    | MRS                   | 11/19/2019   |
+| 177 | Cristiano Roth      | 133272 | Signalling     | SIGNALING             | 11/19/2019   |
+| 178 | Anderson Tavares    | 133273 | Office         | OFFICE SW             | 11/19/2019   |
+| 179 | Luiz Colen          | 133275 | On-board SW    | MRS                   | 11/19/2019   |
+| 180 | Philippe Hygino     | 133276 | Office         | OFFICE SW             | 11/19/2019   |
+| 181 | Cristiano Roth      | 133277 | On-board SW    | MRS                   | 11/20/2019   |
+| 182 | Laudelino Neto      | 133278 | Communications | COMMUNICATIONS HW     | 11/20/2019   |
+| 183 | Nubia Silva         | 133279 | On-board SW    | ONBOARD SW - LOCO     | 11/20/2019   |
+| 184 | Alan Davydson Alves | 133280 | On-board SW    | ONBOARD SW - LOCO     | 11/20/2019   |
+| 185 | Alan Davydson Alves | 133283 | Office         | MRS                   | 11/20/2019   |
+| 186 | Cristiano Roth      | 133315 | On-board SW    | ONBOARD SW - LOCO     | 11/20/2019   |
+| 187 | Nubia Silva         | 133316 | On-board SW    | MRS                   | 11/20/2019   |
+| 188 | Philippe Hygino     | 133318 | Office         | OFFICE SW             | 11/20/2019   |
+| 189 | Philippe Hygino     | 133319 | Office         | OFFICE SW             | 11/20/2019   |
+| 190 | Cristiano Roth      | 133320 | Office         | OFFICE SW             | 11/20/2019   |
+| 191 | Philippe Hygino     | 133321 | Office         | OFFICE SW             | 11/20/2019   |
+| 192 | Cristiano Roth      | 133322 | Communications | COMMUNICATIONS HW     | 11/20/2019   |
+| 193 | Philippe Hygino     | 133323 | Office         | OFFICE SW             | 11/20/2019   |
+| 194 | Laudelino Neto      | 133324 | Communications | COMMUNICATIONS HW     | 11/20/2019   |
+| 195 | Nubia Silva         | 133325 | Communications | COMMUNICATIONS HW     | 11/20/2019   |
+| 196 | Junei Mendes        | 133326 | Office         | OFFICE SW             | 11/21/2019   |
+| 197 | Philippe Hygino     | 133327 | Office         | OFFICE SW             | 11/21/2019   |
+| 198 | Cristiano Roth      | 133328 | Office         | OFFICE SW             | 11/21/2019   |
+| 199 | Junei Mendes        | 133329 | Office         | OFFICE SW             | 11/21/2019   |
+| 200 | Laudelino Neto      | 133334 | On-board SW    | ONBOARD SW - LOCO     | 11/21/2019   |
+| 201 | Laudelino Neto      | 133335 | On-board SW    | MRS                   | 11/21/2019   |
+| 202 | Nubia Silva         | 133336 | Communications | COMMUNICATIONS HW     | 11/21/2019   |
+| 203 | Cristiano Roth      | 133339 | On-board SW    | MRS                   | 11/21/2019   |
+| 204 | Cristiano Roth      | 133341 | Office         | MRS                   | 11/21/2019   |
+| 205 | Nubia Silva         | 133343 | Office         | OFFICE SW             | 11/21/2019   |
+| 206 | Laudelino Neto      | 133345 | Office         | OFFICE SW             | 11/21/2019   |
+| 207 | Anderson Tavares    | 133347 | Office         | OFFICE SW             | 11/21/2019   |
+| 208 | Cristiano Roth      | 133348 | On-board SW    | MRS                   | 11/21/2019   |
+| 209 | Alan Davydson Alves | 133350 | Communications | COMMUNICATIONS HW     | 11/22/2019   |
+| 210 | Nubia Silva         | 133351 | Office         | OFFICE SW             | 11/22/2019   |
+| 211 | Cristiano Roth      | 133352 | On-board SW    | ONBOARD SW - LOCO     | 11/22/2019   |
+| 212 | Anderson Tavares    | 133360 | Office         | MRS                   | 11/22/2019   |
+| 213 | Laudelino Neto      | 133361 | On-board SW    | ONBOARD SW - LOCO     | 11/22/2019   |
+| 214 | Laudelino Neto      | 133362 | Office         | OFFICE SW             | 11/22/2019   |
+| 215 | Alan Davydson Alves | 133363 | On-board SW    | MRS                   | 11/22/2019   |
+| 216 | Nubia Silva         | 133364 | Office         | MRS                   | 11/22/2019   |
+| 217 | Laudelino Neto      | 133367 | On-board SW    | MRS                   | 11/22/2019   |
+| 218 | Alan Davydson Alves | 133376 | Signalling     | SIGNALING             | 11/23/2019   |
+| 219 | Nubia Silva         | 133377 | On-board SW    | ONBOARD SW - LOCO     | 11/23/2019   |
+| 220 | Anderson Tavares    | 133378 | Office         | OFFICE SW             | 11/23/2019   |
+| 221 | Cristiano Roth      | 133379 | Office         | MRS                   | 11/23/2019   |
+| 222 | Laudelino Neto      | 133380 | Signalling     | SIGNALING             | 11/23/2019   |
+| 223 | Anderson Tavares    | 133366 | Office         | OFFICE SW             | 11/23/2019   |
+| 224 | Luiz Colen          | 133368 | Communications | COMMUNICATIONS HW     | 11/23/2019   |
+| 225 | Luiz Colen          | 133369 | On-board SW    | MRS                   | 11/23/2019   |
+| 226 | Cristiano Roth      | 133370 | Office         | OFFICE SW             | 11/23/2019   |
+| 227 | Luiz Colen          | 133371 | On-board SW    | MRS                   | 11/23/2019   |
+| 228 | Nubia Silva         | 133372 | Signalling     | SIGNALING             | 11/23/2019   |
+| 229 | Luiz Colen          | 133373 | Communications | COMMUNICATIONS HW     | 11/23/2019   |
+| 230 | Luiz Colen          | 133374 | Communications | COMMUNICATIONS HW     | 11/23/2019   |
+| 231 | Daniel Tavares      | 133375 | On-board SW    | SIGNALING             | 11/23/2019   |
+| 232 | Romulo Lopes        | 133381 | On-board SW    | MRS                   | 11/24/2019   |
+| 233 | Nubia Silva         | 133382 | Office         | OFFICE SW             | 11/24/2019   |
+| 234 | Nubia Silva         | 133383 | Office         | OFFICE SW             | 11/24/2019   |
+| 235 | Laudelino Neto      | 133384 | Office         | OFFICE SW             | 11/24/2019   |
+| 236 | Laudelino Neto      | 133385 | Communications | COMMUNICATIONS HW     | 11/24/2019   |
+| 237 | Laudelino Neto      | 133386 | On-board SW    | MRS                   | 11/24/2019   |
+| 238 | Laudelino Neto      | 133387 | Communications | COMMUNICATIONS HW     | 11/24/2019   |
+| 239 | Laudelino Neto      | 133388 | Office         | OFFICE SW             | 11/24/2019   |
+| 240 | Laudelino Neto      | 133389 | On-board SW    | ONBOARD SW - LOCO     | 11/24/2019   |
+| 241 | Laudelino Neto      | 133390 | On-board SW    | ONBOARD SW - LOCO     | 11/24/2019   |
+| 242 | Laudelino Neto      | 133391 | Office         | MRS                   | 11/24/2019   |
+| 243 | Nubia Silva         | 133392 | Office         | OFFICE SW             | 11/24/2019   |
+| 244 | Daniel Tavares      | 133394 | Office         | MRS                   | 11/25/2019   |
+| 245 | Romulo Lopes        | 133396 | On-board SW    | MRS                   | 11/25/2019   |
+| 246 | Nubia Silva         | 133404 | Office         | OFFICE SW             | 11/25/2019   |
+| 247 | Laudelino Neto      | 133410 | Communications | COMMUNICATIONS SW     | 11/25/2019   |
+| 248 | Laudelino Neto      | 133411 | On-board SW    | ONBOARD SW - LOCO     | 11/25/2019   |
+| 249 | Luiz Colen          | 133412 | On-board SW    | MRS                   | 11/25/2019   |
+| 250 | Laudelino Neto      | 133414 | Office         | MRS                   | 11/26/2019   |
+| 251 | Nubia Silva         | 133416 | Office         | OFFICE SW             | 11/26/2019   |
+| 252 | Nubia Silva         | 133417 | Office         | OFFICE SW             | 11/26/2019   |
+| 253 | Luiz Colen          | 133418 | On-board SW    | ONBOARD SW - LOCO     | 11/26/2019   |
+| 254 | Laudelino Neto      | 133419 | On-board SW    | MRS                   | 11/26/2019   |
+| 255 | Laudelino Neto      | 133420 | On-board SW    | ONBOARD SW - LOCO     | 11/26/2019   |
+| 256 | Nubia Silva         | 133423 | On-board SW    | ONBOARD SW - LOCO     | 11/26/2019   |
+| 257 | Nubia Silva         | 133425 | On-board SW    | ONBOARD SW - LOCO     | 11/26/2019   |
+| 258 | Laudelino Neto      | 133428 | On-board SW    | ONBOARD SW - LOCO     | 11/26/2019   |
+| 259 | Laudelino Neto      | 133429 | Communications | COMMUNICATIONS HW     | 11/26/2019   |
+| 260 | Nubia Silva         | 133430 | Office         | OFFICE SW             | 11/26/2019   |
+| 261 | Cristiano Roth      | 133431 | On-board SW    | MRS                   | 11/26/2019   |
+| 262 | Nubia Silva         | 133432 | Office         | MRS                   | 11/26/2019   |
+| 263 | Laudelino Neto      | 133434 | Office         | OFFICE SW             | 11/26/2019   |
+| 264 | Cristiano Roth      | 133435 | Office         | OFFICE SW             | 11/26/2019   |
+| 265 | Nubia Silva         | 133436 | Office         | OFFICE SW             | 11/26/2019   |
+| 266 | Alan Davydson Alves | 133437 | Communications | COMMUNICATIONS HW     | 11/26/2019   |
+| 267 | Anderson Tavares    | 133438 | Office         | OFFICE SW             | 11/27/2019   |
+| 268 | Cristiano Roth      | 133439 | On-board SW    | MRS                   | 11/27/2019   |
+| 269 | Laudelino Neto      | 133445 | On-board SW    | ONBOARD SW - LOCO     | 11/27/2019   |
+| 270 | Nubia Silva         | 133448 | Office         | OFFICE SW             | 11/27/2019   |
+| 271 | Romulo Lopes        | 133449 | On-board SW    | ONBOARD SW - LOCO     | 11/27/2019   |
+| 272 | Nubia Silva         | 133450 | Office         | OFFICE SW             | 11/27/2019   |
+| 273 | Cristiano Roth      | 133451 | On-board SW    | ONBOARD SW - LOCO     | 11/27/2019   |
+| 274 | Nubia Silva         | 133452 | Office         | OFFICE SW             | 11/27/2019   |
+| 275 | Laudelino Neto      | 133455 | On-board SW    | MRS                   | 11/28/2019   |
+| 276 | Laudelino Neto      | 133456 | On-board SW    | ONBOARD SW - LOCO     | 11/28/2019   |
+| 277 | Cristiano Roth      | 133458 | Signalling     | SIGNALING             | 11/28/2019   |
+| 278 | Cristiano Roth      | 133459 | On-board SW    | ONBOARD SW - LOCO     | 11/28/2019   |
+| 279 | Laudelino Neto      | 133460 | Office         | OFFICE SW             | 11/28/2019   |
+| 280 | Laudelino Neto      | 133461 | Office         | OFFICE SW             | 11/28/2019   |
+| 281 | Anderson Tavares    | 133463 | Office         | MRS                   | 11/28/2019   |
+| 282 | Daniel Tavares      | 133465 | Office         | MRS                   | 11/28/2019   |
+| 283 | Nubia Silva         | 133466 | Office         | OFFICE SW             | 11/28/2019   |
+| 284 | Nubia Silva         | 133467 | Office         | OFFICE SW             | 11/29/2019   |
+| 285 | Anderson Tavares    | 133470 | Office         | MRS                   | 11/29/2019   |
+| 286 | Romulo Lopes        | 133473 | Office         | MRS                   | 11/29/2019   |
+| 287 | Nubia Silva         | 133474 | Office         | OFFICE SW             | 11/29/2019   |
+| 288 | Alan Davydson Alves | 133477 | Communications | COMMUNICATIONS HW     | 11/29/2019   |
+| 289 | Nubia Silva         | 133486 | Office         | OFFICE SW             | 11/29/2019   |
+| 290 | Laudelino Neto      | 133487 | On-board SW    | ONBOARD SW - LOCO     | 11/29/2019   |
+| 291 | Nubia Silva         | 133488 | Office         | OFFICE SW             | 11/29/2019   |
+| 292 | Anderson Tavares    | 133489 | Signalling     | SIGNALING             | 11/30/2019   |
+| 293 | Nubia Silva         | 133490 | On-board SW    | MRS                   | 11/30/2019   |
+| 294 | Laudelino Neto      | 133491 | On-board SW    | ONBOARD SW - LOCO     | 11/30/2019   |
+| 295 | Nubia Silva         | 133492 | Office         | MRS                   | 11/30/2019   |
+|   0 |                     | 132967 | Office         | MRS                   | 11/01/2019   |
+|   1 |                     | 132968 | On-board SW    | MRS                   | 11/01/2019   |
+|   2 |                     | 132974 | Office         | OFFICE SW             | 11/01/2019   |
+|   3 |                     | 132980 | Office         | MRS                   | 11/01/2019   |
+|   4 |                     | 132981 | On-board SW    | ONBOARD SW - LOCO     | 11/02/2019   |
+|   5 |                     | 132982 | On-board SW    | ONBOARD SW - LOCO     | 11/02/2019   |
+|   6 |                     | 132984 | On-board SW    | MRS                   | 11/02/2019   |
+|   7 |                     | 132985 | On-board SW    | MRS                   | 11/02/2019   |
+|   8 |                     | 132986 | Communications | COMMUNICATIONS SW     | 11/02/2019   |
+|   9 |                     | 132987 | Office         | OFFICE SW             | 11/02/2019   |
+|  10 |                     | 132988 | Signalling     | SIGNALING             | 11/02/2019   |
+|  11 |                     | 132989 | Communications | COMMUNICATIONS HW     | 11/02/2019   |
+|  12 | Laudelino Neto      | 132992 | On-board SW    | MRS                   | 11/03/2019   |
+|  13 |                     | 132993 | Office         | MRS                   | 11/03/2019   |
+|  14 |                     | 132994 | On-board SW    | MRS                   | 11/03/2019   |
+|  15 |                     | 132995 | On-board SW    | MRS                   | 11/03/2019   |
+|  16 |                     | 132996 | Communications | COMMUNICATIONS HW     | 11/04/2019   |
+|  17 |                     | 132998 | Communications | COMMUNICATIONS HW     | 11/04/2019   |
+|  18 |                     | 133000 | Office         | OFFICE SW             | 11/04/2019   |
+|  19 |                     | 133002 | On-board SW    | ONBOARD SW - LOCO     | 11/04/2019   |
+|  20 |                     | 133003 | Office         | OFFICE SW             | 11/04/2019   |
+|  21 |                     | 133014 | On-board SW    | MRS                   | 11/04/2019   |
+|  22 |                     | 133015 | On-board SW    | ONBOARD SW - LOCO     | 11/04/2019   |
+|  23 |                     | 133016 | Office         | OFFICE SW             | 11/05/2019   |
+|  24 |                     | 133017 | Communications | COMMUNICATIONS HW     | 11/05/2019   |
+|  25 |                     | 133018 | On-board SW    | ONBOARD SW - LOCO     | 11/05/2019   |
+|  26 |                     | 133022 | Office         | OFFICE SW             | 11/05/2019   |
+|  27 |                     | 133032 | On-board SW    | ONBOARD SW - LOCO     | 11/05/2019   |
+|  28 |                     | 133041 | Office         | MRS                   | 11/05/2019   |
+|  29 |                     | 133042 | On-board SW    | MRS                   | 11/05/2019   |
+|  30 |                     | 133044 | Office         | MRS                   | 11/05/2019   |
+|  31 |                     | 133050 | Communications | COMMUNICATIONS HW     | 11/06/2019   |
+|  32 |                     | 133051 | Office         | MRS                   | 11/06/2019   |
+|  33 | Junei Mendes        | 133052 | Office         | OFFICE SW             | 11/06/2019   |
+|  34 |                     | 133053 | On-board SW    | MRS                   | 11/06/2019   |
+|  35 |                     | 133054 | On-board SW    | ONBOARD SW - LOCO     | 11/06/2019   |
+|  36 |                     | 133057 | Communications | COMMUNICATIONS HW     | 11/06/2019   |
+|  37 |                     | 133058 | Office         | OFFICE SW             | 11/06/2019   |
+|  38 |                     | 133059 | On-board SW    | MRS                   | 11/06/2019   |
+|  39 |                     | 133060 | On-board SW    | MRS                   | 11/06/2019   |
+|  40 |                     | 133061 | On-board SW    | ONBOARD SW - LOCO     | 11/06/2019   |
+|  41 |                     | 133062 | Office         | OFFICE SW             | 11/06/2019   |
+|  42 |                     | 133063 | Office         | OFFICE SW             | 11/06/2019   |
+|  43 |                     | 133064 | Office         | OFFICE SW             | 11/06/2019   |
+|  44 |                     | 133065 | Signalling     | SIGNALING             | 11/06/2019   |
+|  45 |                     | 133066 | Signalling     | SIGNALING             | 11/06/2019   |
+|  46 |                     | 133072 | Office         | MRS                   | 11/07/2019   |
+|  47 |                     | 133073 | On-board SW    | ONBOARD SW - LOCO     | 11/07/2019   |
+|  48 |                     | 133074 | Communications | COMMUNICATIONS HW     | 11/07/2019   |
+|  49 | Anderson Tavares    | 133075 | Office         | OFFICE SW             | 11/07/2019   |
+|  50 |                     | 133079 | Communications | COMMUNICATIONS HW     | 11/07/2019   |
+|  51 |                     | 133080 | Communications | COMMUNICATIONS HW     | 11/07/2019   |
+|  52 |                     | 133082 | On-board SW    | MRS                   | 11/07/2019   |
+|  53 |                     | 133089 | Office         | MRS                   | 11/07/2019   |
+|  54 |                     | 133090 | Office         | OFFICE SW             | 11/07/2019   |
+|  55 |                     | 133095 | On-board SW    | ONBOARD SW - LOCO     | 11/07/2019   |
+|  56 |                     | 133096 | Communications | COMMUNICATIONS HW     | 11/07/2019   |
+|  57 |                     | 133112 | On-board SW    | MRS                   | 11/07/2019   |
+|  58 |                     | 133099 | On-board SW    | ONBOARD SW - LOCO     | 11/07/2019   |
+|  59 |                     | 133100 | Communications | COMMUNICATIONS HW     | 11/08/2019   |
+|  60 |                     | 133101 | Communications | COMMUNICATIONS HW     | 11/08/2019   |
+|  61 |                     | 133104 | On-board SW    | ONBOARD SW - LOCO     | 11/08/2019   |
+|  62 |                     | 133106 | On-board SW    | ONBOARD SW - LOCO     | 11/08/2019   |
+|  63 |                     | 133107 | Office         | OFFICE SW             | 11/08/2019   |
+|  64 |                     | 133108 | Office         | MRS                   | 11/08/2019   |
+|  65 |                     | 133109 | On-board SW    | MRS                   | 11/08/2019   |
+|  66 |                     | 133110 | Office         | MRS                   | 11/08/2019   |
+|  67 |                     | 133111 | Signalling     | SIGNALING             | 11/08/2019   |
+|  68 |                     | 133120 | Signalling     | SIGNALING             | 11/09/2019   |
+|  69 |                     | 133121 | Communications | COMMUNICATIONS SW     | 11/09/2019   |
+|  70 |                     | 133122 | On-board SW    | ONBOARD SW - LOCO     | 11/09/2019   |
+|  71 |                     | 133125 | Signalling     | SIGNALING             | 11/09/2019   |
+|  72 |                     | 133127 | Office         | OFFICE SW             | 11/09/2019   |
+|  73 |                     | 133128 | Office         | OFFICE SW             | 11/09/2019   |
+|  74 |                     | 133129 | Office         | OFFICE SW             | 11/09/2019   |
+|  75 |                     | 133116 | On-board SW    | ONBOARD SW - LOCO     | 11/09/2019   |
+|  76 |                     | 133117 | On-board SW    | ONBOARD SW - LOCO     | 11/09/2019   |
+|  77 |                     | 133118 | Signalling     | COMMUNICATIONS HW     | 11/09/2019   |
+|  78 |                     | 133119 | On-board SW    | MRS                   | 11/09/2019   |
+|  79 |                     | 133130 | On-board SW    | MRS                   | 11/10/2019   |
+|  80 |                     | 133131 | Office         | OFFICE SW             | 11/10/2019   |
+|  81 |                     | 133132 | Communications | COMMUNICATIONS HW     | 11/10/2019   |
+|  82 |                     | 133133 | On-board SW    | ONBOARD SW - LOCO     | 11/10/2019   |
+|  83 |                     | 133134 | Office         | OFFICE SW             | 11/10/2019   |
+|  84 |                     | 133136 | On-board SW    | ONBOARD SW - LOCO     | 11/10/2019   |
+|  85 |                     | 133137 | On-board SW    | ONBOARD SW - LOCO     | 11/10/2019   |
+|  86 |                     | 133138 | Communications | COMMUNICATIONS HW     | 11/10/2019   |
+|  87 |                     | 133139 | On-board SW    | MRS                   | 11/11/2019   |
+|  88 |                     | 133140 | On-board SW    | ONBOARD SW - LOCO     | 11/11/2019   |
+|  89 |                     | 133141 | On-board SW    | MRS                   | 11/11/2019   |
+|  90 |                     | 133142 | On-board SW    | MRS                   | 11/11/2019   |
+|  91 |                     | 133143 | On-board SW    | ONBOARD SW - LOCO     | 11/11/2019   |
+|  92 |                     | 133144 | Communications | COMMUNICATIONS HW     | 11/11/2019   |
+|  93 |                     | 133148 | On-board SW    | ONBOARD SW - LOCO     | 11/11/2019   |
+|  94 |                     | 133151 | On-board SW    | MRS                   | 11/11/2019   |
+|  95 |                     | 133152 | Signalling     | SIGNALING             | 11/11/2019   |
+|  96 |                     | 133154 | Communications | COMMUNICATIONS HW     | 11/11/2019   |
+|  97 |                     | 133156 | On-board SW    | ONBOARD SW - LOCO     | 11/11/2019   |
+|  98 | Anderson Tavares    | 133157 | Office         | OFFICE SW             | 11/11/2019   |
+|  99 |                     | 133158 | Office         | OFFICE SW             | 11/11/2019   |
+| 100 | Rogerio Tostes      | 133159 | Office         | MRS                   | 11/11/2019   |
+| 101 |                     | 133160 | Signalling     | SIGNALING             | 11/11/2019   |
+| 102 |                     | 133161 | Office         | MRS                   | 11/12/2019   |
+| 103 |                     | 133163 | Office         | OFFICE SW             | 11/12/2019   |
+| 104 |                     | 133167 | On-board SW    | MRS                   | 11/12/2019   |
+| 105 |                     | 133168 | Office         | MRS                   | 11/12/2019   |
+| 106 |                     | 133169 | On-board SW    | MRS                   | 11/12/2019   |
+| 107 |                     | 133170 | Office         | OFFICE SW             | 11/12/2019   |
+| 108 |                     | 133172 | On-board SW    | ONBOARD SW - LOCO     | 11/12/2019   |
+| 109 |                     | 133173 | Office         | OFFICE SW             | 11/12/2019   |
+| 110 |                     | 133174 | On-board SW    | MRS                   | 11/12/2019   |
+| 111 |                     | 133175 | On-board SW    | ONBOARD SW - LOCO     | 11/13/2019   |
+| 112 |                     | 133176 | On-board SW    | MRS                   | 11/13/2019   |
+| 113 |                     | 133177 | Office         | OFFICE SW             | 11/13/2019   |
+| 114 |                     | 133180 | Communications | COMMUNICATIONS HW     | 11/13/2019   |
+| 115 |                     | 133184 | On-board SW    | MRS                   | 11/13/2019   |
+| 116 |                     | 133185 | Office         | OFFICE SW             | 11/13/2019   |
+| 117 |                     | 133186 | On-board SW    | MRS                   | 11/13/2019   |
+| 118 |                     | 133190 | Communications | COMMUNICATIONS SW     | 11/13/2019   |
+| 119 |                     | 133191 | On-board SW    | MRS                   | 11/13/2019   |
+| 120 |                     | 133192 | On-board SW    | ONBOARD SW - LOCO     | 11/13/2019   |
+| 121 |                     | 133193 | On-board SW    | MRS                   | 11/13/2019   |
+| 122 |                     | 133197 | On-board SW    | ONBOARD SW - LOCO     | 11/14/2019   |
+| 123 |                     | 133198 | Communications | COMMUNICATIONS HW     | 11/14/2019   |
+| 124 |                     | 133199 | Communications | COMMUNICATIONS HW     | 11/14/2019   |
+| 125 |                     | 133200 | Office         | OFFICE SW             | 11/14/2019   |
+| 126 |                     | 133201 | On-board SW    | ONBOARD SW - LOCO     | 11/14/2019   |
+| 127 |                     | 133202 | Communications | COMMUNICATIONS HW     | 11/14/2019   |
+| 128 |                     | 133203 | Office         | MRS                   | 11/14/2019   |
+| 129 |                     | 133204 | Signalling     | SIGNALING             | 11/14/2019   |
+| 130 |                     | 133205 | On-board SW    | ONBOARD SW - LOCO     | 11/14/2019   |
+| 131 |                     | 133206 | Office         | MRS                   | 11/14/2019   |
+| 132 |                     | 133207 | Office         | MRS                   | 11/14/2019   |
+| 133 |                     | 133208 | Office         | MRS                   | 11/14/2019   |
+| 134 |                     | 133209 | Signalling     | SIGNALING             | 11/14/2019   |
+| 135 | Nubia Silva         | 133210 | On-board SW    | MRS                   | 11/14/2019   |
+| 136 | Laudelino Neto      | 133211 | Office         | MRS                   | 11/14/2019   |
+| 137 |                     | 133213 | Communications | COMMUNICATIONS HW     | 11/15/2019   |
+| 138 |                     | 133214 | Office         | OFFICE SW             | 11/15/2019   |
+| 139 | Cristiano Roth      | 133215 | On-board SW    | ONBOARD SW - LOCO     | 11/15/2019   |
+| 140 | Laudelino Neto      | 133216 | Office         | OFFICE SW             | 11/15/2019   |
+| 141 |                     | 133217 | Communications | COMMUNICATIONS HW     | 11/16/2019   |
+| 142 |                     | 133218 | On-board SW    | ONBOARD SW - LOCO     | 11/16/2019   |
+| 143 |                     | 133221 | Signalling     | SIGNALING             | 11/16/2019   |
+| 144 |                     | 133222 | On-board SW    | ONBOARD SW - LOCO     | 11/16/2019   |
+| 145 |                     | 133223 | On-board SW    | ONBOARD SW - LOCO     | 11/16/2019   |
+| 146 |                     | 133224 | Signalling     | SIGNALING             | 11/16/2019   |
+| 147 |                     | 133225 | Communications | COMMUNICATIONS HW     | 11/17/2019   |
+| 148 |                     | 133226 | Communications | COMMUNICATIONS HW     | 11/17/2019   |
+| 149 |                     | 133227 | Signalling     | SIGNALING             | 11/17/2019   |
+| 150 | Nubia Silva         | 133228 | Office         | MRS                   | 11/17/2019   |
+| 151 |                     | 133229 | Office         | OFFICE SW             | 11/17/2019   |
+| 152 |                     | 133230 | Communications | COMMUNICATIONS HW     | 11/17/2019   |
+| 153 | Laudelino Neto      | 133231 | On-board SW    | ONBOARD SW - LOCO     | 11/17/2019   |
+| 154 |                     | 133232 | Communications | COMMUNICATIONS HW     | 11/17/2019   |
+| 155 |                     | 133233 | Office         | OFFICE SW             | 11/17/2019   |
+| 156 |                     | 133234 | On-board SW    | MRS                   | 11/17/2019   |
+| 157 |                     | 133235 | On-board SW    | ONBOARD SW - LOCO     | 11/17/2019   |
+| 158 |                     | 133236 | On-board SW    | ONBOARD SW - LOCO     | 11/18/2019   |
+| 159 |                     | 133237 | Office         | OFFICE SW             | 11/18/2019   |
+| 160 |                     | 133238 | Office         | OFFICE SW             | 11/18/2019   |
+| 161 |                     | 133241 | Office         | OFFICE SW             | 11/18/2019   |
+| 162 |                     | 133242 | Office         | MRS                   | 11/18/2019   |
+| 163 |                     | 133244 | Communications | COMMUNICATIONS SW     | 11/18/2019   |
+| 164 |                     | 133245 | Signalling     | SIGNALING             | 11/18/2019   |
+| 165 |                     | 133246 | Office         | OFFICE SW             | 11/18/2019   |
+| 166 |                     | 133247 | Office         | OFFICE SW             | 11/18/2019   |
+| 167 |                     | 133248 | Office         | OFFICE SW             | 11/18/2019   |
+| 168 |                     | 133249 | Office         | OFFICE SW             | 11/18/2019   |
+| 169 |                     | 133250 | Office         | MRS                   | 11/18/2019   |
+| 170 |                     | 133251 | Office         | OFFICE SW             | 11/18/2019   |
+| 171 |                     | 133252 | On-board SW    | ONBOARD SW - LOCO     | 11/19/2019   |
+| 172 |                     | 133253 | On-board SW    | MRS                   | 11/19/2019   |
+| 173 |                     | 133254 | Signalling     | SIGNALING             | 11/19/2019   |
+| 174 | Nubia Silva         | 133255 | Office         | OFFICE SW             | 11/19/2019   |
+| 175 |                     | 133257 | Office         | OFFICE SW             | 11/19/2019   |
+| 176 |                     | 133267 | On-board SW    | MRS                   | 11/19/2019   |
+| 177 |                     | 133272 | Signalling     | SIGNALING             | 11/19/2019   |
+| 178 |                     | 133273 | Office         | OFFICE SW             | 11/19/2019   |
+| 179 |                     | 133275 | On-board SW    | MRS                   | 11/19/2019   |
+| 180 |                     | 133276 | Office         | OFFICE SW             | 11/19/2019   |
+| 181 |                     | 133277 | On-board SW    | MRS                   | 11/20/2019   |
+| 182 |                     | 133278 | Communications | COMMUNICATIONS HW     | 11/20/2019   |
+| 183 | Laudelino Neto      | 133279 | On-board SW    | ONBOARD SW - LOCO     | 11/20/2019   |
+| 184 |                     | 133280 | On-board SW    | ONBOARD SW - LOCO     | 11/20/2019   |
+| 185 |                     | 133283 | Office         | MRS                   | 11/20/2019   |
+| 186 |                     | 133315 | On-board SW    | ONBOARD SW - LOCO     | 11/20/2019   |
+| 187 |                     | 133316 | On-board SW    | MRS                   | 11/20/2019   |
+| 188 |                     | 133318 | Office         | OFFICE SW             | 11/20/2019   |
+| 189 |                     | 133319 | Office         | OFFICE SW             | 11/20/2019   |
+| 190 |                     | 133320 | Office         | OFFICE SW             | 11/20/2019   |
+| 191 |                     | 133321 | Office         | OFFICE SW             | 11/20/2019   |
+| 192 |                     | 133322 | Communications | COMMUNICATIONS HW     | 11/20/2019   |
+| 193 |                     | 133323 | Office         | OFFICE SW             | 11/20/2019   |
+| 194 |                     | 133324 | Communications | COMMUNICATIONS HW     | 11/20/2019   |
+| 195 |                     | 133325 | Communications | COMMUNICATIONS HW     | 11/20/2019   |
+| 196 |                     | 133326 | Office         | OFFICE SW             | 11/21/2019   |
+| 197 |                     | 133327 | Office         | OFFICE SW             | 11/21/2019   |
+| 198 |                     | 133328 | Office         | OFFICE SW             | 11/21/2019   |
+| 199 | Jucelio Amaral      | 133329 | Office         | OFFICE SW             | 11/21/2019   |
+| 200 |                     | 133334 | On-board SW    | ONBOARD SW - LOCO     | 11/21/2019   |
+| 201 |                     | 133335 | On-board SW    | MRS                   | 11/21/2019   |
+| 202 |                     | 133336 | Communications | COMMUNICATIONS HW     | 11/21/2019   |
+| 203 |                     | 133339 | On-board SW    | MRS                   | 11/21/2019   |
+| 204 |                     | 133341 | Office         | MRS                   | 11/21/2019   |
+| 205 |                     | 133343 | Office         | OFFICE SW             | 11/21/2019   |
+| 206 |                     | 133345 | Office         | OFFICE SW             | 11/21/2019   |
+| 207 |                     | 133347 | Office         | OFFICE SW             | 11/21/2019   |
+| 208 |                     | 133348 | On-board SW    | MRS                   | 11/21/2019   |
+| 209 |                     | 133350 | Communications | COMMUNICATIONS HW     | 11/22/2019   |
+| 210 |                     | 133351 | Office         | OFFICE SW             | 11/22/2019   |
+| 211 |                     | 133352 | On-board SW    | ONBOARD SW - LOCO     | 11/22/2019   |
+| 212 |                     | 133360 | Office         | MRS                   | 11/22/2019   |
+| 213 |                     | 133361 | On-board SW    | ONBOARD SW - LOCO     | 11/22/2019   |
+| 214 |                     | 133362 | Office         | OFFICE SW             | 11/22/2019   |
+| 215 |                     | 133363 | On-board SW    | MRS                   | 11/22/2019   |
+| 216 |                     | 133364 | Office         | MRS                   | 11/22/2019   |
+| 217 |                     | 133367 | On-board SW    | MRS                   | 11/22/2019   |
+| 218 |                     | 133376 | Signalling     | SIGNALING             | 11/23/2019   |
+| 219 |                     | 133377 | On-board SW    | ONBOARD SW - LOCO     | 11/23/2019   |
+| 220 |                     | 133378 | Office         | OFFICE SW             | 11/23/2019   |
+| 221 |                     | 133379 | Office         | MRS                   | 11/23/2019   |
+| 222 |                     | 133380 | Signalling     | SIGNALING             | 11/23/2019   |
+| 223 |                     | 133366 | Office         | OFFICE SW             | 11/23/2019   |
+| 224 |                     | 133368 | Communications | COMMUNICATIONS HW     | 11/23/2019   |
+| 225 |                     | 133369 | On-board SW    | MRS                   | 11/23/2019   |
+| 226 |                     | 133370 | Office         | OFFICE SW             | 11/23/2019   |
+| 227 |                     | 133371 | On-board SW    | MRS                   | 11/23/2019   |
+| 228 |                     | 133372 | Signalling     | SIGNALING             | 11/23/2019   |
+| 229 |                     | 133373 | Communications | COMMUNICATIONS HW     | 11/23/2019   |
+| 230 |                     | 133374 | Communications | COMMUNICATIONS HW     | 11/23/2019   |
+| 231 |                     | 133375 | On-board SW    | SIGNALING             | 11/23/2019   |
+| 232 |                     | 133381 | On-board SW    | MRS                   | 11/24/2019   |
+| 233 |                     | 133382 | Office         | OFFICE SW             | 11/24/2019   |
+| 234 |                     | 133383 | Office         | OFFICE SW             | 11/24/2019   |
+| 235 |                     | 133384 | Office         | OFFICE SW             | 11/24/2019   |
+| 236 |                     | 133385 | Communications | COMMUNICATIONS HW     | 11/24/2019   |
+| 237 |                     | 133386 | On-board SW    | MRS                   | 11/24/2019   |
+| 238 |                     | 133387 | Communications | COMMUNICATIONS HW     | 11/24/2019   |
+| 239 |                     | 133388 | Office         | OFFICE SW             | 11/24/2019   |
+| 240 |                     | 133389 | On-board SW    | ONBOARD SW - LOCO     | 11/24/2019   |
+| 241 |                     | 133390 | On-board SW    | ONBOARD SW - LOCO     | 11/24/2019   |
+| 242 | Nubia Silva         | 133391 | Office         | MRS                   | 11/24/2019   |
+| 243 |                     | 133392 | Office         | OFFICE SW             | 11/24/2019   |
+| 244 |                     | 133394 | Office         | MRS                   | 11/25/2019   |
+| 245 |                     | 133396 | On-board SW    | MRS                   | 11/25/2019   |
+| 246 |                     | 133404 | Office         | OFFICE SW             | 11/25/2019   |
+| 247 |                     | 133410 | Communications | COMMUNICATIONS SW     | 11/25/2019   |
+| 248 |                     | 133411 | On-board SW    | ONBOARD SW - LOCO     | 11/25/2019   |
+| 249 |                     | 133412 | On-board SW    | MRS                   | 11/25/2019   |
+| 250 |                     | 133414 | Office         | MRS                   | 11/26/2019   |
+| 251 |                     | 133416 | Office         | OFFICE SW             | 11/26/2019   |
+| 252 |                     | 133417 | Office         | OFFICE SW             | 11/26/2019   |
+| 253 |                     | 133418 | On-board SW    | ONBOARD SW - LOCO     | 11/26/2019   |
+| 254 |                     | 133419 | On-board SW    | MRS                   | 11/26/2019   |
+| 255 |                     | 133420 | On-board SW    | ONBOARD SW - LOCO     | 11/26/2019   |
+| 256 |                     | 133423 | On-board SW    | ONBOARD SW - LOCO     | 11/26/2019   |
+| 257 |                     | 133425 | On-board SW    | ONBOARD SW - LOCO     | 11/26/2019   |
+| 258 |                     | 133428 | On-board SW    | ONBOARD SW - LOCO     | 11/26/2019   |
+| 259 |                     | 133429 | Communications | COMMUNICATIONS HW     | 11/26/2019   |
+| 260 |                     | 133430 | Office         | OFFICE SW             | 11/26/2019   |
+| 261 |                     | 133431 | On-board SW    | MRS                   | 11/26/2019   |
+| 262 |                     | 133432 | Office         | MRS                   | 11/26/2019   |
+| 263 |                     | 133434 | Office         | OFFICE SW             | 11/26/2019   |
+| 264 | Nubia Silva         | 133435 | Office         | OFFICE SW             | 11/26/2019   |
+| 265 |                     | 133436 | Office         | OFFICE SW             | 11/26/2019   |
+| 266 |                     | 133437 | Communications | COMMUNICATIONS HW     | 11/26/2019   |
+| 267 |                     | 133438 | Office         | OFFICE SW             | 11/27/2019   |
+| 268 |                     | 133439 | On-board SW    | MRS                   | 11/27/2019   |
+| 269 |                     | 133445 | On-board SW    | ONBOARD SW - LOCO     | 11/27/2019   |
+| 270 |                     | 133448 | Office         | OFFICE SW             | 11/27/2019   |
+| 271 | Laudelino Neto      | 133449 | On-board SW    | ONBOARD SW - LOCO     | 11/27/2019   |
+| 272 |                     | 133450 | Office         | OFFICE SW             | 11/27/2019   |
+| 273 |                     | 133451 | On-board SW    | ONBOARD SW - LOCO     | 11/27/2019   |
+| 274 |                     | 133452 | Office         | OFFICE SW             | 11/27/2019   |
+| 275 |                     | 133455 | On-board SW    | MRS                   | 11/28/2019   |
+| 276 |                     | 133456 | On-board SW    | ONBOARD SW - LOCO     | 11/28/2019   |
+| 277 |                     | 133458 | Signalling     | SIGNALING             | 11/28/2019   |
+| 278 |                     | 133459 | On-board SW    | ONBOARD SW - LOCO     | 11/28/2019   |
+| 279 | Nubia Silva         | 133460 | Office         | OFFICE SW             | 11/28/2019   |
+| 280 | Nubia Silva         | 133461 | Office         | OFFICE SW             | 11/28/2019   |
+| 281 |                     | 133463 | Office         | MRS                   | 11/28/2019   |
+| 282 |                     | 133465 | Office         | MRS                   | 11/28/2019   |
+| 283 |                     | 133466 | Office         | OFFICE SW             | 11/28/2019   |
+| 284 |                     | 133467 | Office         | OFFICE SW             | 11/29/2019   |
+| 285 |                     | 133470 | Office         | MRS                   | 11/29/2019   |
+| 286 |                     | 133473 | Office         | MRS                   | 11/29/2019   |
+| 287 |                     | 133474 | Office         | OFFICE SW             | 11/29/2019   |
+| 288 |                     | 133477 | Communications | COMMUNICATIONS HW     | 11/29/2019   |
+| 289 |                     | 133486 | Office         | OFFICE SW             | 11/29/2019   |
+| 290 |                     | 133487 | On-board SW    | ONBOARD SW - LOCO     | 11/29/2019   |
+| 291 |                     | 133488 | Office         | OFFICE SW             | 11/29/2019   |
+| 292 |                     | 133489 | Signalling     | SIGNALING             | 11/30/2019   |
+| 293 |                     | 133490 | On-board SW    | MRS                   | 11/30/2019   |
+| 294 |                     | 133491 | On-board SW    | ONBOARD SW - LOCO     | 11/30/2019   |
+| 295 |                     | 133492 | Office         | MRS                   | 11/30/2019   |
+|   0 |                     | 132967 | Office         | MRS                   | 11/01/2019   |
+|   1 |                     | 132968 | On-board SW    | MRS                   | 11/01/2019   |
+|   2 |                     | 132974 | Office         | OFFICE SW             | 11/01/2019   |
+|   3 |                     | 132980 | Office         | MRS                   | 11/01/2019   |
+|   4 |                     | 132981 | On-board SW    | ONBOARD SW - LOCO     | 11/02/2019   |
+|   5 |                     | 132982 | On-board SW    | ONBOARD SW - LOCO     | 11/02/2019   |
+|   6 |                     | 132984 | On-board SW    | MRS                   | 11/02/2019   |
+|   7 |                     | 132985 | On-board SW    | MRS                   | 11/02/2019   |
+|   8 |                     | 132986 | Communications | COMMUNICATIONS SW     | 11/02/2019   |
+|   9 |                     | 132987 | Office         | OFFICE SW             | 11/02/2019   |
+|  10 |                     | 132988 | Signalling     | SIGNALING             | 11/02/2019   |
+|  11 |                     | 132989 | Communications | COMMUNICATIONS HW     | 11/02/2019   |
+|  12 |                     | 132992 | On-board SW    | MRS                   | 11/03/2019   |
+|  13 |                     | 132993 | Office         | MRS                   | 11/03/2019   |
+|  14 |                     | 132994 | On-board SW    | MRS                   | 11/03/2019   |
+|  15 |                     | 132995 | On-board SW    | MRS                   | 11/03/2019   |
+|  16 |                     | 132996 | Communications | COMMUNICATIONS HW     | 11/04/2019   |
+|  17 |                     | 132998 | Communications | COMMUNICATIONS HW     | 11/04/2019   |
+|  18 |                     | 133000 | Office         | OFFICE SW             | 11/04/2019   |
+|  19 |                     | 133002 | On-board SW    | ONBOARD SW - LOCO     | 11/04/2019   |
+|  20 |                     | 133003 | Office         | OFFICE SW             | 11/04/2019   |
+|  21 |                     | 133014 | On-board SW    | MRS                   | 11/04/2019   |
+|  22 |                     | 133015 | On-board SW    | ONBOARD SW - LOCO     | 11/04/2019   |
+|  23 |                     | 133016 | Office         | OFFICE SW             | 11/05/2019   |
+|  24 |                     | 133017 | Communications | COMMUNICATIONS HW     | 11/05/2019   |
+|  25 |                     | 133018 | On-board SW    | ONBOARD SW - LOCO     | 11/05/2019   |
+|  26 |                     | 133022 | Office         | OFFICE SW             | 11/05/2019   |
+|  27 |                     | 133032 | On-board SW    | ONBOARD SW - LOCO     | 11/05/2019   |
+|  28 |                     | 133041 | Office         | MRS                   | 11/05/2019   |
+|  29 |                     | 133042 | On-board SW    | MRS                   | 11/05/2019   |
+|  30 |                     | 133044 | Office         | MRS                   | 11/05/2019   |
+|  31 |                     | 133050 | Communications | COMMUNICATIONS HW     | 11/06/2019   |
+|  32 |                     | 133051 | Office         | MRS                   | 11/06/2019   |
+|  33 |                     | 133052 | Office         | OFFICE SW             | 11/06/2019   |
+|  34 |                     | 133053 | On-board SW    | MRS                   | 11/06/2019   |
+|  35 |                     | 133054 | On-board SW    | ONBOARD SW - LOCO     | 11/06/2019   |
+|  36 |                     | 133057 | Communications | COMMUNICATIONS HW     | 11/06/2019   |
+|  37 |                     | 133058 | Office         | OFFICE SW             | 11/06/2019   |
+|  38 |                     | 133059 | On-board SW    | MRS                   | 11/06/2019   |
+|  39 |                     | 133060 | On-board SW    | MRS                   | 11/06/2019   |
+|  40 |                     | 133061 | On-board SW    | ONBOARD SW - LOCO     | 11/06/2019   |
+|  41 |                     | 133062 | Office         | OFFICE SW             | 11/06/2019   |
+|  42 |                     | 133063 | Office         | OFFICE SW             | 11/06/2019   |
+|  43 |                     | 133064 | Office         | OFFICE SW             | 11/06/2019   |
+|  44 |                     | 133065 | Signalling     | SIGNALING             | 11/06/2019   |
+|  45 |                     | 133066 | Signalling     | SIGNALING             | 11/06/2019   |
+|  46 |                     | 133072 | Office         | MRS                   | 11/07/2019   |
+|  47 |                     | 133073 | On-board SW    | ONBOARD SW - LOCO     | 11/07/2019   |
+|  48 |                     | 133074 | Communications | COMMUNICATIONS HW     | 11/07/2019   |
+|  49 | Nubia Silva         | 133075 | Office         | OFFICE SW             | 11/07/2019   |
+|  50 |                     | 133079 | Communications | COMMUNICATIONS HW     | 11/07/2019   |
+|  51 |                     | 133080 | Communications | COMMUNICATIONS HW     | 11/07/2019   |
+|  52 |                     | 133082 | On-board SW    | MRS                   | 11/07/2019   |
+|  53 |                     | 133089 | Office         | MRS                   | 11/07/2019   |
+|  54 |                     | 133090 | Office         | OFFICE SW             | 11/07/2019   |
+|  55 |                     | 133095 | On-board SW    | ONBOARD SW - LOCO     | 11/07/2019   |
+|  56 |                     | 133096 | Communications | COMMUNICATIONS HW     | 11/07/2019   |
+|  57 |                     | 133112 | On-board SW    | MRS                   | 11/07/2019   |
+|  58 |                     | 133099 | On-board SW    | ONBOARD SW - LOCO     | 11/07/2019   |
+|  59 |                     | 133100 | Communications | COMMUNICATIONS HW     | 11/08/2019   |
+|  60 |                     | 133101 | Communications | COMMUNICATIONS HW     | 11/08/2019   |
+|  61 |                     | 133104 | On-board SW    | ONBOARD SW - LOCO     | 11/08/2019   |
+|  62 |                     | 133106 | On-board SW    | ONBOARD SW - LOCO     | 11/08/2019   |
+|  63 |                     | 133107 | Office         | OFFICE SW             | 11/08/2019   |
+|  64 |                     | 133108 | Office         | MRS                   | 11/08/2019   |
+|  65 |                     | 133109 | On-board SW    | MRS                   | 11/08/2019   |
+|  66 |                     | 133110 | Office         | MRS                   | 11/08/2019   |
+|  67 |                     | 133111 | Signalling     | SIGNALING             | 11/08/2019   |
+|  68 |                     | 133120 | Signalling     | SIGNALING             | 11/09/2019   |
+|  69 |                     | 133121 | Communications | COMMUNICATIONS SW     | 11/09/2019   |
+|  70 |                     | 133122 | On-board SW    | ONBOARD SW - LOCO     | 11/09/2019   |
+|  71 |                     | 133125 | Signalling     | SIGNALING             | 11/09/2019   |
+|  72 |                     | 133127 | Office         | OFFICE SW             | 11/09/2019   |
+|  73 |                     | 133128 | Office         | OFFICE SW             | 11/09/2019   |
+|  74 |                     | 133129 | Office         | OFFICE SW             | 11/09/2019   |
+|  75 |                     | 133116 | On-board SW    | ONBOARD SW - LOCO     | 11/09/2019   |
+|  76 |                     | 133117 | On-board SW    | ONBOARD SW - LOCO     | 11/09/2019   |
+|  77 |                     | 133118 | Signalling     | COMMUNICATIONS HW     | 11/09/2019   |
+|  78 |                     | 133119 | On-board SW    | MRS                   | 11/09/2019   |
+|  79 |                     | 133130 | On-board SW    | MRS                   | 11/10/2019   |
+|  80 |                     | 133131 | Office         | OFFICE SW             | 11/10/2019   |
+|  81 |                     | 133132 | Communications | COMMUNICATIONS HW     | 11/10/2019   |
+|  82 |                     | 133133 | On-board SW    | ONBOARD SW - LOCO     | 11/10/2019   |
+|  83 |                     | 133134 | Office         | OFFICE SW             | 11/10/2019   |
+|  84 |                     | 133136 | On-board SW    | ONBOARD SW - LOCO     | 11/10/2019   |
+|  85 |                     | 133137 | On-board SW    | ONBOARD SW - LOCO     | 11/10/2019   |
+|  86 |                     | 133138 | Communications | COMMUNICATIONS HW     | 11/10/2019   |
+|  87 |                     | 133139 | On-board SW    | MRS                   | 11/11/2019   |
+|  88 |                     | 133140 | On-board SW    | ONBOARD SW - LOCO     | 11/11/2019   |
+|  89 |                     | 133141 | On-board SW    | MRS                   | 11/11/2019   |
+|  90 |                     | 133142 | On-board SW    | MRS                   | 11/11/2019   |
+|  91 |                     | 133143 | On-board SW    | ONBOARD SW - LOCO     | 11/11/2019   |
+|  92 |                     | 133144 | Communications | COMMUNICATIONS HW     | 11/11/2019   |
+|  93 |                     | 133148 | On-board SW    | ONBOARD SW - LOCO     | 11/11/2019   |
+|  94 |                     | 133151 | On-board SW    | MRS                   | 11/11/2019   |
+|  95 |                     | 133152 | Signalling     | SIGNALING             | 11/11/2019   |
+|  96 |                     | 133154 | Communications | COMMUNICATIONS HW     | 11/11/2019   |
+|  97 |                     | 133156 | On-board SW    | ONBOARD SW - LOCO     | 11/11/2019   |
+|  98 | Junei Mendes        | 133157 | Office         | OFFICE SW             | 11/11/2019   |
+|  99 |                     | 133158 | Office         | OFFICE SW             | 11/11/2019   |
+| 100 |                     | 133159 | Office         | MRS                   | 11/11/2019   |
+| 101 |                     | 133160 | Signalling     | SIGNALING             | 11/11/2019   |
+| 102 |                     | 133161 | Office         | MRS                   | 11/12/2019   |
+| 103 |                     | 133163 | Office         | OFFICE SW             | 11/12/2019   |
+| 104 |                     | 133167 | On-board SW    | MRS                   | 11/12/2019   |
+| 105 |                     | 133168 | Office         | MRS                   | 11/12/2019   |
+| 106 |                     | 133169 | On-board SW    | MRS                   | 11/12/2019   |
+| 107 |                     | 133170 | Office         | OFFICE SW             | 11/12/2019   |
+| 108 |                     | 133172 | On-board SW    | ONBOARD SW - LOCO     | 11/12/2019   |
+| 109 |                     | 133173 | Office         | OFFICE SW             | 11/12/2019   |
+| 110 |                     | 133174 | On-board SW    | MRS                   | 11/12/2019   |
+| 111 |                     | 133175 | On-board SW    | ONBOARD SW - LOCO     | 11/13/2019   |
+| 112 |                     | 133176 | On-board SW    | MRS                   | 11/13/2019   |
+| 113 |                     | 133177 | Office         | OFFICE SW             | 11/13/2019   |
+| 114 |                     | 133180 | Communications | COMMUNICATIONS HW     | 11/13/2019   |
+| 115 |                     | 133184 | On-board SW    | MRS                   | 11/13/2019   |
+| 116 |                     | 133185 | Office         | OFFICE SW             | 11/13/2019   |
+| 117 |                     | 133186 | On-board SW    | MRS                   | 11/13/2019   |
+| 118 |                     | 133190 | Communications | COMMUNICATIONS SW     | 11/13/2019   |
+| 119 |                     | 133191 | On-board SW    | MRS                   | 11/13/2019   |
+| 120 |                     | 133192 | On-board SW    | ONBOARD SW - LOCO     | 11/13/2019   |
+| 121 |                     | 133193 | On-board SW    | MRS                   | 11/13/2019   |
+| 122 |                     | 133197 | On-board SW    | ONBOARD SW - LOCO     | 11/14/2019   |
+| 123 |                     | 133198 | Communications | COMMUNICATIONS HW     | 11/14/2019   |
+| 124 |                     | 133199 | Communications | COMMUNICATIONS HW     | 11/14/2019   |
+| 125 |                     | 133200 | Office         | OFFICE SW             | 11/14/2019   |
+| 126 |                     | 133201 | On-board SW    | ONBOARD SW - LOCO     | 11/14/2019   |
+| 127 |                     | 133202 | Communications | COMMUNICATIONS HW     | 11/14/2019   |
+| 128 |                     | 133203 | Office         | MRS                   | 11/14/2019   |
+| 129 |                     | 133204 | Signalling     | SIGNALING             | 11/14/2019   |
+| 130 |                     | 133205 | On-board SW    | ONBOARD SW - LOCO     | 11/14/2019   |
+| 131 |                     | 133206 | Office         | MRS                   | 11/14/2019   |
+| 132 |                     | 133207 | Office         | MRS                   | 11/14/2019   |
+| 133 |                     | 133208 | Office         | MRS                   | 11/14/2019   |
+| 134 |                     | 133209 | Signalling     | SIGNALING             | 11/14/2019   |
+| 135 | Alexandre Rossmann  | 133210 | On-board SW    | MRS                   | 11/14/2019   |
+| 136 |                     | 133211 | Office         | MRS                   | 11/14/2019   |
+| 137 |                     | 133213 | Communications | COMMUNICATIONS HW     | 11/15/2019   |
+| 138 |                     | 133214 | Office         | OFFICE SW             | 11/15/2019   |
+| 139 |                     | 133215 | On-board SW    | ONBOARD SW - LOCO     | 11/15/2019   |
+| 140 | Junei Mendes        | 133216 | Office         | OFFICE SW             | 11/15/2019   |
+| 141 |                     | 133217 | Communications | COMMUNICATIONS HW     | 11/16/2019   |
+| 142 |                     | 133218 | On-board SW    | ONBOARD SW - LOCO     | 11/16/2019   |
+| 143 |                     | 133221 | Signalling     | SIGNALING             | 11/16/2019   |
+| 144 |                     | 133222 | On-board SW    | ONBOARD SW - LOCO     | 11/16/2019   |
+| 145 |                     | 133223 | On-board SW    | ONBOARD SW - LOCO     | 11/16/2019   |
+| 146 |                     | 133224 | Signalling     | SIGNALING             | 11/16/2019   |
+| 147 |                     | 133225 | Communications | COMMUNICATIONS HW     | 11/17/2019   |
+| 148 |                     | 133226 | Communications | COMMUNICATIONS HW     | 11/17/2019   |
+| 149 |                     | 133227 | Signalling     | SIGNALING             | 11/17/2019   |
+| 150 |                     | 133228 | Office         | MRS                   | 11/17/2019   |
+| 151 |                     | 133229 | Office         | OFFICE SW             | 11/17/2019   |
+| 152 |                     | 133230 | Communications | COMMUNICATIONS HW     | 11/17/2019   |
+| 153 |                     | 133231 | On-board SW    | ONBOARD SW - LOCO     | 11/17/2019   |
+| 154 |                     | 133232 | Communications | COMMUNICATIONS HW     | 11/17/2019   |
+| 155 |                     | 133233 | Office         | OFFICE SW             | 11/17/2019   |
+| 156 |                     | 133234 | On-board SW    | MRS                   | 11/17/2019   |
+| 157 |                     | 133235 | On-board SW    | ONBOARD SW - LOCO     | 11/17/2019   |
+| 158 |                     | 133236 | On-board SW    | ONBOARD SW - LOCO     | 11/18/2019   |
+| 159 |                     | 133237 | Office         | OFFICE SW             | 11/18/2019   |
+| 160 |                     | 133238 | Office         | OFFICE SW             | 11/18/2019   |
+| 161 |                     | 133241 | Office         | OFFICE SW             | 11/18/2019   |
+| 162 |                     | 133242 | Office         | MRS                   | 11/18/2019   |
+| 163 |                     | 133244 | Communications | COMMUNICATIONS SW     | 11/18/2019   |
+| 164 |                     | 133245 | Signalling     | SIGNALING             | 11/18/2019   |
+| 165 |                     | 133246 | Office         | OFFICE SW             | 11/18/2019   |
+| 166 |                     | 133247 | Office         | OFFICE SW             | 11/18/2019   |
+| 167 |                     | 133248 | Office         | OFFICE SW             | 11/18/2019   |
+| 168 |                     | 133249 | Office         | OFFICE SW             | 11/18/2019   |
+| 169 |                     | 133250 | Office         | MRS                   | 11/18/2019   |
+| 170 |                     | 133251 | Office         | OFFICE SW             | 11/18/2019   |
+| 171 |                     | 133252 | On-board SW    | ONBOARD SW - LOCO     | 11/19/2019   |
+| 172 |                     | 133253 | On-board SW    | MRS                   | 11/19/2019   |
+| 173 |                     | 133254 | Signalling     | SIGNALING             | 11/19/2019   |
+| 174 | Alexandre Rossmann  | 133255 | Office         | OFFICE SW             | 11/19/2019   |
+| 175 |                     | 133257 | Office         | OFFICE SW             | 11/19/2019   |
+| 176 |                     | 133267 | On-board SW    | MRS                   | 11/19/2019   |
+| 177 |                     | 133272 | Signalling     | SIGNALING             | 11/19/2019   |
+| 178 |                     | 133273 | Office         | OFFICE SW             | 11/19/2019   |
+| 179 |                     | 133275 | On-board SW    | MRS                   | 11/19/2019   |
+| 180 |                     | 133276 | Office         | OFFICE SW             | 11/19/2019   |
+| 181 |                     | 133277 | On-board SW    | MRS                   | 11/20/2019   |
+| 182 |                     | 133278 | Communications | COMMUNICATIONS HW     | 11/20/2019   |
+| 183 |                     | 133279 | On-board SW    | ONBOARD SW - LOCO     | 11/20/2019   |
+| 184 |                     | 133280 | On-board SW    | ONBOARD SW - LOCO     | 11/20/2019   |
+| 185 |                     | 133283 | Office         | MRS                   | 11/20/2019   |
+| 186 |                     | 133315 | On-board SW    | ONBOARD SW - LOCO     | 11/20/2019   |
+| 187 |                     | 133316 | On-board SW    | MRS                   | 11/20/2019   |
+| 188 |                     | 133318 | Office         | OFFICE SW             | 11/20/2019   |
+| 189 |                     | 133319 | Office         | OFFICE SW             | 11/20/2019   |
+| 190 |                     | 133320 | Office         | OFFICE SW             | 11/20/2019   |
+| 191 |                     | 133321 | Office         | OFFICE SW             | 11/20/2019   |
+| 192 |                     | 133322 | Communications | COMMUNICATIONS HW     | 11/20/2019   |
+| 193 |                     | 133323 | Office         | OFFICE SW             | 11/20/2019   |
+| 194 |                     | 133324 | Communications | COMMUNICATIONS HW     | 11/20/2019   |
+| 195 |                     | 133325 | Communications | COMMUNICATIONS HW     | 11/20/2019   |
+| 196 |                     | 133326 | Office         | OFFICE SW             | 11/21/2019   |
+| 197 |                     | 133327 | Office         | OFFICE SW             | 11/21/2019   |
+| 198 |                     | 133328 | Office         | OFFICE SW             | 11/21/2019   |
+| 199 |                     | 133329 | Office         | OFFICE SW             | 11/21/2019   |
+| 200 |                     | 133334 | On-board SW    | ONBOARD SW - LOCO     | 11/21/2019   |
+| 201 |                     | 133335 | On-board SW    | MRS                   | 11/21/2019   |
+| 202 |                     | 133336 | Communications | COMMUNICATIONS HW     | 11/21/2019   |
+| 203 |                     | 133339 | On-board SW    | MRS                   | 11/21/2019   |
+| 204 |                     | 133341 | Office         | MRS                   | 11/21/2019   |
+| 205 |                     | 133343 | Office         | OFFICE SW             | 11/21/2019   |
+| 206 |                     | 133345 | Office         | OFFICE SW             | 11/21/2019   |
+| 207 |                     | 133347 | Office         | OFFICE SW             | 11/21/2019   |
+| 208 |                     | 133348 | On-board SW    | MRS                   | 11/21/2019   |
+| 209 |                     | 133350 | Communications | COMMUNICATIONS HW     | 11/22/2019   |
+| 210 |                     | 133351 | Office         | OFFICE SW             | 11/22/2019   |
+| 211 |                     | 133352 | On-board SW    | ONBOARD SW - LOCO     | 11/22/2019   |
+| 212 |                     | 133360 | Office         | MRS                   | 11/22/2019   |
+| 213 |                     | 133361 | On-board SW    | ONBOARD SW - LOCO     | 11/22/2019   |
+| 214 |                     | 133362 | Office         | OFFICE SW             | 11/22/2019   |
+| 215 |                     | 133363 | On-board SW    | MRS                   | 11/22/2019   |
+| 216 |                     | 133364 | Office         | MRS                   | 11/22/2019   |
+| 217 |                     | 133367 | On-board SW    | MRS                   | 11/22/2019   |
+| 218 |                     | 133376 | Signalling     | SIGNALING             | 11/23/2019   |
+| 219 |                     | 133377 | On-board SW    | ONBOARD SW - LOCO     | 11/23/2019   |
+| 220 |                     | 133378 | Office         | OFFICE SW             | 11/23/2019   |
+| 221 |                     | 133379 | Office         | MRS                   | 11/23/2019   |
+| 222 |                     | 133380 | Signalling     | SIGNALING             | 11/23/2019   |
+| 223 |                     | 133366 | Office         | OFFICE SW             | 11/23/2019   |
+| 224 |                     | 133368 | Communications | COMMUNICATIONS HW     | 11/23/2019   |
+| 225 |                     | 133369 | On-board SW    | MRS                   | 11/23/2019   |
+| 226 |                     | 133370 | Office         | OFFICE SW             | 11/23/2019   |
+| 227 |                     | 133371 | On-board SW    | MRS                   | 11/23/2019   |
+| 228 |                     | 133372 | Signalling     | SIGNALING             | 11/23/2019   |
+| 229 |                     | 133373 | Communications | COMMUNICATIONS HW     | 11/23/2019   |
+| 230 |                     | 133374 | Communications | COMMUNICATIONS HW     | 11/23/2019   |
+| 231 |                     | 133375 | On-board SW    | SIGNALING             | 11/23/2019   |
+| 232 |                     | 133381 | On-board SW    | MRS                   | 11/24/2019   |
+| 233 |                     | 133382 | Office         | OFFICE SW             | 11/24/2019   |
+| 234 |                     | 133383 | Office         | OFFICE SW             | 11/24/2019   |
+| 235 |                     | 133384 | Office         | OFFICE SW             | 11/24/2019   |
+| 236 |                     | 133385 | Communications | COMMUNICATIONS HW     | 11/24/2019   |
+| 237 |                     | 133386 | On-board SW    | MRS                   | 11/24/2019   |
+| 238 |                     | 133387 | Communications | COMMUNICATIONS HW     | 11/24/2019   |
+| 239 |                     | 133388 | Office         | OFFICE SW             | 11/24/2019   |
+| 240 |                     | 133389 | On-board SW    | ONBOARD SW - LOCO     | 11/24/2019   |
+| 241 |                     | 133390 | On-board SW    | ONBOARD SW - LOCO     | 11/24/2019   |
+| 242 | Junei Mendes        | 133391 | Office         | MRS                   | 11/24/2019   |
+| 243 |                     | 133392 | Office         | OFFICE SW             | 11/24/2019   |
+| 244 |                     | 133394 | Office         | MRS                   | 11/25/2019   |
+| 245 |                     | 133396 | On-board SW    | MRS                   | 11/25/2019   |
+| 246 |                     | 133404 | Office         | OFFICE SW             | 11/25/2019   |
+| 247 |                     | 133410 | Communications | COMMUNICATIONS SW     | 11/25/2019   |
+| 248 |                     | 133411 | On-board SW    | ONBOARD SW - LOCO     | 11/25/2019   |
+| 249 |                     | 133412 | On-board SW    | MRS                   | 11/25/2019   |
+| 250 |                     | 133414 | Office         | MRS                   | 11/26/2019   |
+| 251 |                     | 133416 | Office         | OFFICE SW             | 11/26/2019   |
+| 252 |                     | 133417 | Office         | OFFICE SW             | 11/26/2019   |
+| 253 |                     | 133418 | On-board SW    | ONBOARD SW - LOCO     | 11/26/2019   |
+| 254 |                     | 133419 | On-board SW    | MRS                   | 11/26/2019   |
+| 255 |                     | 133420 | On-board SW    | ONBOARD SW - LOCO     | 11/26/2019   |
+| 256 |                     | 133423 | On-board SW    | ONBOARD SW - LOCO     | 11/26/2019   |
+| 257 |                     | 133425 | On-board SW    | ONBOARD SW - LOCO     | 11/26/2019   |
+| 258 |                     | 133428 | On-board SW    | ONBOARD SW - LOCO     | 11/26/2019   |
+| 259 |                     | 133429 | Communications | COMMUNICATIONS HW     | 11/26/2019   |
+| 260 |                     | 133430 | Office         | OFFICE SW             | 11/26/2019   |
+| 261 |                     | 133431 | On-board SW    | MRS                   | 11/26/2019   |
+| 262 |                     | 133432 | Office         | MRS                   | 11/26/2019   |
+| 263 |                     | 133434 | Office         | OFFICE SW             | 11/26/2019   |
+| 264 |                     | 133435 | Office         | OFFICE SW             | 11/26/2019   |
+| 265 |                     | 133436 | Office         | OFFICE SW             | 11/26/2019   |
+| 266 |                     | 133437 | Communications | COMMUNICATIONS HW     | 11/26/2019   |
+| 267 |                     | 133438 | Office         | OFFICE SW             | 11/27/2019   |
+| 268 |                     | 133439 | On-board SW    | MRS                   | 11/27/2019   |
+| 269 |                     | 133445 | On-board SW    | ONBOARD SW - LOCO     | 11/27/2019   |
+| 270 |                     | 133448 | Office         | OFFICE SW             | 11/27/2019   |
+| 271 |                     | 133449 | On-board SW    | ONBOARD SW - LOCO     | 11/27/2019   |
+| 272 |                     | 133450 | Office         | OFFICE SW             | 11/27/2019   |
+| 273 |                     | 133451 | On-board SW    | ONBOARD SW - LOCO     | 11/27/2019   |
+| 274 |                     | 133452 | Office         | OFFICE SW             | 11/27/2019   |
+| 275 |                     | 133455 | On-board SW    | MRS                   | 11/28/2019   |
+| 276 |                     | 133456 | On-board SW    | ONBOARD SW - LOCO     | 11/28/2019   |
+| 277 |                     | 133458 | Signalling     | SIGNALING             | 11/28/2019   |
+| 278 |                     | 133459 | On-board SW    | ONBOARD SW - LOCO     | 11/28/2019   |
+| 279 | Alexandre Rossmann  | 133460 | Office         | OFFICE SW             | 11/28/2019   |
+| 280 | Alexandre Rossmann  | 133461 | Office         | OFFICE SW             | 11/28/2019   |
+| 281 |                     | 133463 | Office         | MRS                   | 11/28/2019   |
+| 282 |                     | 133465 | Office         | MRS                   | 11/28/2019   |
+| 283 |                     | 133466 | Office         | OFFICE SW             | 11/28/2019   |
+| 284 |                     | 133467 | Office         | OFFICE SW             | 11/29/2019   |
+| 285 |                     | 133470 | Office         | MRS                   | 11/29/2019   |
+| 286 |                     | 133473 | Office         | MRS                   | 11/29/2019   |
+| 287 |                     | 133474 | Office         | OFFICE SW             | 11/29/2019   |
+| 288 |                     | 133477 | Communications | COMMUNICATIONS HW     | 11/29/2019   |
+| 289 |                     | 133486 | Office         | OFFICE SW             | 11/29/2019   |
+| 290 |                     | 133487 | On-board SW    | ONBOARD SW - LOCO     | 11/29/2019   |
+| 291 |                     | 133488 | Office         | OFFICE SW             | 11/29/2019   |
+| 292 |                     | 133489 | Signalling     | SIGNALING             | 11/30/2019   |
+| 293 |                     | 133490 | On-board SW    | MRS                   | 11/30/2019   |
+| 294 |                     | 133491 | On-board SW    | ONBOARD SW - LOCO     | 11/30/2019   |
+| 295 |                     | 133492 | Office         | MRS                   | 11/30/2019   |
+|   0 |                     | 132967 | Office         | MRS                   | 11/01/2019   |
+|   1 |                     | 132968 | On-board SW    | MRS                   | 11/01/2019   |
+|   2 |                     | 132974 | Office         | OFFICE SW             | 11/01/2019   |
+|   3 |                     | 132980 | Office         | MRS                   | 11/01/2019   |
+|   4 |                     | 132981 | On-board SW    | ONBOARD SW - LOCO     | 11/02/2019   |
+|   5 |                     | 132982 | On-board SW    | ONBOARD SW - LOCO     | 11/02/2019   |
+|   6 |                     | 132984 | On-board SW    | MRS                   | 11/02/2019   |
+|   7 |                     | 132985 | On-board SW    | MRS                   | 11/02/2019   |
+|   8 |                     | 132986 | Communications | COMMUNICATIONS SW     | 11/02/2019   |
+|   9 |                     | 132987 | Office         | OFFICE SW             | 11/02/2019   |
+|  10 |                     | 132988 | Signalling     | SIGNALING             | 11/02/2019   |
+|  11 |                     | 132989 | Communications | COMMUNICATIONS HW     | 11/02/2019   |
+|  12 |                     | 132992 | On-board SW    | MRS                   | 11/03/2019   |
+|  13 |                     | 132993 | Office         | MRS                   | 11/03/2019   |
+|  14 |                     | 132994 | On-board SW    | MRS                   | 11/03/2019   |
+|  15 |                     | 132995 | On-board SW    | MRS                   | 11/03/2019   |
+|  16 |                     | 132996 | Communications | COMMUNICATIONS HW     | 11/04/2019   |
+|  17 |                     | 132998 | Communications | COMMUNICATIONS HW     | 11/04/2019   |
+|  18 |                     | 133000 | Office         | OFFICE SW             | 11/04/2019   |
+|  19 |                     | 133002 | On-board SW    | ONBOARD SW - LOCO     | 11/04/2019   |
+|  20 |                     | 133003 | Office         | OFFICE SW             | 11/04/2019   |
+|  21 |                     | 133014 | On-board SW    | MRS                   | 11/04/2019   |
+|  22 |                     | 133015 | On-board SW    | ONBOARD SW - LOCO     | 11/04/2019   |
+|  23 |                     | 133016 | Office         | OFFICE SW             | 11/05/2019   |
+|  24 |                     | 133017 | Communications | COMMUNICATIONS HW     | 11/05/2019   |
+|  25 |                     | 133018 | On-board SW    | ONBOARD SW - LOCO     | 11/05/2019   |
+|  26 |                     | 133022 | Office         | OFFICE SW             | 11/05/2019   |
+|  27 |                     | 133032 | On-board SW    | ONBOARD SW - LOCO     | 11/05/2019   |
+|  28 |                     | 133041 | Office         | MRS                   | 11/05/2019   |
+|  29 |                     | 133042 | On-board SW    | MRS                   | 11/05/2019   |
+|  30 |                     | 133044 | Office         | MRS                   | 11/05/2019   |
+|  31 |                     | 133050 | Communications | COMMUNICATIONS HW     | 11/06/2019   |
+|  32 |                     | 133051 | Office         | MRS                   | 11/06/2019   |
+|  33 |                     | 133052 | Office         | OFFICE SW             | 11/06/2019   |
+|  34 |                     | 133053 | On-board SW    | MRS                   | 11/06/2019   |
+|  35 |                     | 133054 | On-board SW    | ONBOARD SW - LOCO     | 11/06/2019   |
+|  36 |                     | 133057 | Communications | COMMUNICATIONS HW     | 11/06/2019   |
+|  37 |                     | 133058 | Office         | OFFICE SW             | 11/06/2019   |
+|  38 |                     | 133059 | On-board SW    | MRS                   | 11/06/2019   |
+|  39 |                     | 133060 | On-board SW    | MRS                   | 11/06/2019   |
+|  40 |                     | 133061 | On-board SW    | ONBOARD SW - LOCO     | 11/06/2019   |
+|  41 |                     | 133062 | Office         | OFFICE SW             | 11/06/2019   |
+|  42 |                     | 133063 | Office         | OFFICE SW             | 11/06/2019   |
+|  43 |                     | 133064 | Office         | OFFICE SW             | 11/06/2019   |
+|  44 |                     | 133065 | Signalling     | SIGNALING             | 11/06/2019   |
+|  45 |                     | 133066 | Signalling     | SIGNALING             | 11/06/2019   |
+|  46 |                     | 133072 | Office         | MRS                   | 11/07/2019   |
+|  47 |                     | 133073 | On-board SW    | ONBOARD SW - LOCO     | 11/07/2019   |
+|  48 |                     | 133074 | Communications | COMMUNICATIONS HW     | 11/07/2019   |
+|  49 | Junei Mendes        | 133075 | Office         | OFFICE SW             | 11/07/2019   |
+|  50 |                     | 133079 | Communications | COMMUNICATIONS HW     | 11/07/2019   |
+|  51 |                     | 133080 | Communications | COMMUNICATIONS HW     | 11/07/2019   |
+|  52 |                     | 133082 | On-board SW    | MRS                   | 11/07/2019   |
+|  53 |                     | 133089 | Office         | MRS                   | 11/07/2019   |
+|  54 |                     | 133090 | Office         | OFFICE SW             | 11/07/2019   |
+|  55 |                     | 133095 | On-board SW    | ONBOARD SW - LOCO     | 11/07/2019   |
+|  56 |                     | 133096 | Communications | COMMUNICATIONS HW     | 11/07/2019   |
+|  57 |                     | 133112 | On-board SW    | MRS                   | 11/07/2019   |
+|  58 |                     | 133099 | On-board SW    | ONBOARD SW - LOCO     | 11/07/2019   |
+|  59 |                     | 133100 | Communications | COMMUNICATIONS HW     | 11/08/2019   |
+|  60 |                     | 133101 | Communications | COMMUNICATIONS HW     | 11/08/2019   |
+|  61 |                     | 133104 | On-board SW    | ONBOARD SW - LOCO     | 11/08/2019   |
+|  62 |                     | 133106 | On-board SW    | ONBOARD SW - LOCO     | 11/08/2019   |
+|  63 |                     | 133107 | Office         | OFFICE SW             | 11/08/2019   |
+|  64 |                     | 133108 | Office         | MRS                   | 11/08/2019   |
+|  65 |                     | 133109 | On-board SW    | MRS                   | 11/08/2019   |
+|  66 |                     | 133110 | Office         | MRS                   | 11/08/2019   |
+|  67 |                     | 133111 | Signalling     | SIGNALING             | 11/08/2019   |
+|  68 |                     | 133120 | Signalling     | SIGNALING             | 11/09/2019   |
+|  69 |                     | 133121 | Communications | COMMUNICATIONS SW     | 11/09/2019   |
+|  70 |                     | 133122 | On-board SW    | ONBOARD SW - LOCO     | 11/09/2019   |
+|  71 |                     | 133125 | Signalling     | SIGNALING             | 11/09/2019   |
+|  72 |                     | 133127 | Office         | OFFICE SW             | 11/09/2019   |
+|  73 |                     | 133128 | Office         | OFFICE SW             | 11/09/2019   |
+|  74 |                     | 133129 | Office         | OFFICE SW             | 11/09/2019   |
+|  75 |                     | 133116 | On-board SW    | ONBOARD SW - LOCO     | 11/09/2019   |
+|  76 |                     | 133117 | On-board SW    | ONBOARD SW - LOCO     | 11/09/2019   |
+|  77 |                     | 133118 | Signalling     | COMMUNICATIONS HW     | 11/09/2019   |
+|  78 |                     | 133119 | On-board SW    | MRS                   | 11/09/2019   |
+|  79 |                     | 133130 | On-board SW    | MRS                   | 11/10/2019   |
+|  80 |                     | 133131 | Office         | OFFICE SW             | 11/10/2019   |
+|  81 |                     | 133132 | Communications | COMMUNICATIONS HW     | 11/10/2019   |
+|  82 |                     | 133133 | On-board SW    | ONBOARD SW - LOCO     | 11/10/2019   |
+|  83 |                     | 133134 | Office         | OFFICE SW             | 11/10/2019   |
+|  84 |                     | 133136 | On-board SW    | ONBOARD SW - LOCO     | 11/10/2019   |
+|  85 |                     | 133137 | On-board SW    | ONBOARD SW - LOCO     | 11/10/2019   |
+|  86 |                     | 133138 | Communications | COMMUNICATIONS HW     | 11/10/2019   |
+|  87 |                     | 133139 | On-board SW    | MRS                   | 11/11/2019   |
+|  88 |                     | 133140 | On-board SW    | ONBOARD SW - LOCO     | 11/11/2019   |
+|  89 |                     | 133141 | On-board SW    | MRS                   | 11/11/2019   |
+|  90 |                     | 133142 | On-board SW    | MRS                   | 11/11/2019   |
+|  91 |                     | 133143 | On-board SW    | ONBOARD SW - LOCO     | 11/11/2019   |
+|  92 |                     | 133144 | Communications | COMMUNICATIONS HW     | 11/11/2019   |
+|  93 |                     | 133148 | On-board SW    | ONBOARD SW - LOCO     | 11/11/2019   |
+|  94 |                     | 133151 | On-board SW    | MRS                   | 11/11/2019   |
+|  95 |                     | 133152 | Signalling     | SIGNALING             | 11/11/2019   |
+|  96 |                     | 133154 | Communications | COMMUNICATIONS HW     | 11/11/2019   |
+|  97 |                     | 133156 | On-board SW    | ONBOARD SW - LOCO     | 11/11/2019   |
+|  98 |                     | 133157 | Office         | OFFICE SW             | 11/11/2019   |
+|  99 |                     | 133158 | Office         | OFFICE SW             | 11/11/2019   |
+| 100 |                     | 133159 | Office         | MRS                   | 11/11/2019   |
+| 101 |                     | 133160 | Signalling     | SIGNALING             | 11/11/2019   |
+| 102 |                     | 133161 | Office         | MRS                   | 11/12/2019   |
+| 103 |                     | 133163 | Office         | OFFICE SW             | 11/12/2019   |
+| 104 |                     | 133167 | On-board SW    | MRS                   | 11/12/2019   |
+| 105 |                     | 133168 | Office         | MRS                   | 11/12/2019   |
+| 106 |                     | 133169 | On-board SW    | MRS                   | 11/12/2019   |
+| 107 |                     | 133170 | Office         | OFFICE SW             | 11/12/2019   |
+| 108 |                     | 133172 | On-board SW    | ONBOARD SW - LOCO     | 11/12/2019   |
+| 109 |                     | 133173 | Office         | OFFICE SW             | 11/12/2019   |
+| 110 |                     | 133174 | On-board SW    | MRS                   | 11/12/2019   |
+| 111 |                     | 133175 | On-board SW    | ONBOARD SW - LOCO     | 11/13/2019   |
+| 112 |                     | 133176 | On-board SW    | MRS                   | 11/13/2019   |
+| 113 |                     | 133177 | Office         | OFFICE SW             | 11/13/2019   |
+| 114 |                     | 133180 | Communications | COMMUNICATIONS HW     | 11/13/2019   |
+| 115 |                     | 133184 | On-board SW    | MRS                   | 11/13/2019   |
+| 116 |                     | 133185 | Office         | OFFICE SW             | 11/13/2019   |
+| 117 |                     | 133186 | On-board SW    | MRS                   | 11/13/2019   |
+| 118 |                     | 133190 | Communications | COMMUNICATIONS SW     | 11/13/2019   |
+| 119 |                     | 133191 | On-board SW    | MRS                   | 11/13/2019   |
+| 120 |                     | 133192 | On-board SW    | ONBOARD SW - LOCO     | 11/13/2019   |
+| 121 |                     | 133193 | On-board SW    | MRS                   | 11/13/2019   |
+| 122 |                     | 133197 | On-board SW    | ONBOARD SW - LOCO     | 11/14/2019   |
+| 123 |                     | 133198 | Communications | COMMUNICATIONS HW     | 11/14/2019   |
+| 124 |                     | 133199 | Communications | COMMUNICATIONS HW     | 11/14/2019   |
+| 125 |                     | 133200 | Office         | OFFICE SW             | 11/14/2019   |
+| 126 |                     | 133201 | On-board SW    | ONBOARD SW - LOCO     | 11/14/2019   |
+| 127 |                     | 133202 | Communications | COMMUNICATIONS HW     | 11/14/2019   |
+| 128 |                     | 133203 | Office         | MRS                   | 11/14/2019   |
+| 129 |                     | 133204 | Signalling     | SIGNALING             | 11/14/2019   |
+| 130 |                     | 133205 | On-board SW    | ONBOARD SW - LOCO     | 11/14/2019   |
+| 131 |                     | 133206 | Office         | MRS                   | 11/14/2019   |
+| 132 |                     | 133207 | Office         | MRS                   | 11/14/2019   |
+| 133 |                     | 133208 | Office         | MRS                   | 11/14/2019   |
+| 134 |                     | 133209 | Signalling     | SIGNALING             | 11/14/2019   |
+| 135 |                     | 133210 | On-board SW    | MRS                   | 11/14/2019   |
+| 136 |                     | 133211 | Office         | MRS                   | 11/14/2019   |
+| 137 |                     | 133213 | Communications | COMMUNICATIONS HW     | 11/15/2019   |
+| 138 |                     | 133214 | Office         | OFFICE SW             | 11/15/2019   |
+| 139 |                     | 133215 | On-board SW    | ONBOARD SW - LOCO     | 11/15/2019   |
+| 140 |                     | 133216 | Office         | OFFICE SW             | 11/15/2019   |
+| 141 |                     | 133217 | Communications | COMMUNICATIONS HW     | 11/16/2019   |
+| 142 |                     | 133218 | On-board SW    | ONBOARD SW - LOCO     | 11/16/2019   |
+| 143 |                     | 133221 | Signalling     | SIGNALING             | 11/16/2019   |
+| 144 |                     | 133222 | On-board SW    | ONBOARD SW - LOCO     | 11/16/2019   |
+| 145 |                     | 133223 | On-board SW    | ONBOARD SW - LOCO     | 11/16/2019   |
+| 146 |                     | 133224 | Signalling     | SIGNALING             | 11/16/2019   |
+| 147 |                     | 133225 | Communications | COMMUNICATIONS HW     | 11/17/2019   |
+| 148 |                     | 133226 | Communications | COMMUNICATIONS HW     | 11/17/2019   |
+| 149 |                     | 133227 | Signalling     | SIGNALING             | 11/17/2019   |
+| 150 |                     | 133228 | Office         | MRS                   | 11/17/2019   |
+| 151 |                     | 133229 | Office         | OFFICE SW             | 11/17/2019   |
+| 152 |                     | 133230 | Communications | COMMUNICATIONS HW     | 11/17/2019   |
+| 153 |                     | 133231 | On-board SW    | ONBOARD SW - LOCO     | 11/17/2019   |
+| 154 |                     | 133232 | Communications | COMMUNICATIONS HW     | 11/17/2019   |
+| 155 |                     | 133233 | Office         | OFFICE SW             | 11/17/2019   |
+| 156 |                     | 133234 | On-board SW    | MRS                   | 11/17/2019   |
+| 157 |                     | 133235 | On-board SW    | ONBOARD SW - LOCO     | 11/17/2019   |
+| 158 |                     | 133236 | On-board SW    | ONBOARD SW - LOCO     | 11/18/2019   |
+| 159 |                     | 133237 | Office         | OFFICE SW             | 11/18/2019   |
+| 160 |                     | 133238 | Office         | OFFICE SW             | 11/18/2019   |
+| 161 |                     | 133241 | Office         | OFFICE SW             | 11/18/2019   |
+| 162 |                     | 133242 | Office         | MRS                   | 11/18/2019   |
+| 163 |                     | 133244 | Communications | COMMUNICATIONS SW     | 11/18/2019   |
+| 164 |                     | 133245 | Signalling     | SIGNALING             | 11/18/2019   |
+| 165 |                     | 133246 | Office         | OFFICE SW             | 11/18/2019   |
+| 166 |                     | 133247 | Office         | OFFICE SW             | 11/18/2019   |
+| 167 |                     | 133248 | Office         | OFFICE SW             | 11/18/2019   |
+| 168 |                     | 133249 | Office         | OFFICE SW             | 11/18/2019   |
+| 169 |                     | 133250 | Office         | MRS                   | 11/18/2019   |
+| 170 |                     | 133251 | Office         | OFFICE SW             | 11/18/2019   |
+| 171 |                     | 133252 | On-board SW    | ONBOARD SW - LOCO     | 11/19/2019   |
+| 172 |                     | 133253 | On-board SW    | MRS                   | 11/19/2019   |
+| 173 |                     | 133254 | Signalling     | SIGNALING             | 11/19/2019   |
+| 174 | Junei Mendes        | 133255 | Office         | OFFICE SW             | 11/19/2019   |
+| 175 |                     | 133257 | Office         | OFFICE SW             | 11/19/2019   |
+| 176 |                     | 133267 | On-board SW    | MRS                   | 11/19/2019   |
+| 177 |                     | 133272 | Signalling     | SIGNALING             | 11/19/2019   |
+| 178 |                     | 133273 | Office         | OFFICE SW             | 11/19/2019   |
+| 179 |                     | 133275 | On-board SW    | MRS                   | 11/19/2019   |
+| 180 |                     | 133276 | Office         | OFFICE SW             | 11/19/2019   |
+| 181 |                     | 133277 | On-board SW    | MRS                   | 11/20/2019   |
+| 182 |                     | 133278 | Communications | COMMUNICATIONS HW     | 11/20/2019   |
+| 183 |                     | 133279 | On-board SW    | ONBOARD SW - LOCO     | 11/20/2019   |
+| 184 |                     | 133280 | On-board SW    | ONBOARD SW - LOCO     | 11/20/2019   |
+| 185 |                     | 133283 | Office         | MRS                   | 11/20/2019   |
+| 186 |                     | 133315 | On-board SW    | ONBOARD SW - LOCO     | 11/20/2019   |
+| 187 |                     | 133316 | On-board SW    | MRS                   | 11/20/2019   |
+| 188 |                     | 133318 | Office         | OFFICE SW             | 11/20/2019   |
+| 189 |                     | 133319 | Office         | OFFICE SW             | 11/20/2019   |
+| 190 |                     | 133320 | Office         | OFFICE SW             | 11/20/2019   |
+| 191 |                     | 133321 | Office         | OFFICE SW             | 11/20/2019   |
+| 192 |                     | 133322 | Communications | COMMUNICATIONS HW     | 11/20/2019   |
+| 193 |                     | 133323 | Office         | OFFICE SW             | 11/20/2019   |
+| 194 |                     | 133324 | Communications | COMMUNICATIONS HW     | 11/20/2019   |
+| 195 |                     | 133325 | Communications | COMMUNICATIONS HW     | 11/20/2019   |
+| 196 |                     | 133326 | Office         | OFFICE SW             | 11/21/2019   |
+| 197 |                     | 133327 | Office         | OFFICE SW             | 11/21/2019   |
+| 198 |                     | 133328 | Office         | OFFICE SW             | 11/21/2019   |
+| 199 |                     | 133329 | Office         | OFFICE SW             | 11/21/2019   |
+| 200 |                     | 133334 | On-board SW    | ONBOARD SW - LOCO     | 11/21/2019   |
+| 201 |                     | 133335 | On-board SW    | MRS                   | 11/21/2019   |
+| 202 |                     | 133336 | Communications | COMMUNICATIONS HW     | 11/21/2019   |
+| 203 |                     | 133339 | On-board SW    | MRS                   | 11/21/2019   |
+| 204 |                     | 133341 | Office         | MRS                   | 11/21/2019   |
+| 205 |                     | 133343 | Office         | OFFICE SW             | 11/21/2019   |
+| 206 |                     | 133345 | Office         | OFFICE SW             | 11/21/2019   |
+| 207 |                     | 133347 | Office         | OFFICE SW             | 11/21/2019   |
+| 208 |                     | 133348 | On-board SW    | MRS                   | 11/21/2019   |
+| 209 |                     | 133350 | Communications | COMMUNICATIONS HW     | 11/22/2019   |
+| 210 |                     | 133351 | Office         | OFFICE SW             | 11/22/2019   |
+| 211 |                     | 133352 | On-board SW    | ONBOARD SW - LOCO     | 11/22/2019   |
+| 212 |                     | 133360 | Office         | MRS                   | 11/22/2019   |
+| 213 |                     | 133361 | On-board SW    | ONBOARD SW - LOCO     | 11/22/2019   |
+| 214 |                     | 133362 | Office         | OFFICE SW             | 11/22/2019   |
+| 215 |                     | 133363 | On-board SW    | MRS                   | 11/22/2019   |
+| 216 |                     | 133364 | Office         | MRS                   | 11/22/2019   |
+| 217 |                     | 133367 | On-board SW    | MRS                   | 11/22/2019   |
+| 218 |                     | 133376 | Signalling     | SIGNALING             | 11/23/2019   |
+| 219 |                     | 133377 | On-board SW    | ONBOARD SW - LOCO     | 11/23/2019   |
+| 220 |                     | 133378 | Office         | OFFICE SW             | 11/23/2019   |
+| 221 |                     | 133379 | Office         | MRS                   | 11/23/2019   |
+| 222 |                     | 133380 | Signalling     | SIGNALING             | 11/23/2019   |
+| 223 |                     | 133366 | Office         | OFFICE SW             | 11/23/2019   |
+| 224 |                     | 133368 | Communications | COMMUNICATIONS HW     | 11/23/2019   |
+| 225 |                     | 133369 | On-board SW    | MRS                   | 11/23/2019   |
+| 226 |                     | 133370 | Office         | OFFICE SW             | 11/23/2019   |
+| 227 |                     | 133371 | On-board SW    | MRS                   | 11/23/2019   |
+| 228 |                     | 133372 | Signalling     | SIGNALING             | 11/23/2019   |
+| 229 |                     | 133373 | Communications | COMMUNICATIONS HW     | 11/23/2019   |
+| 230 |                     | 133374 | Communications | COMMUNICATIONS HW     | 11/23/2019   |
+| 231 |                     | 133375 | On-board SW    | SIGNALING             | 11/23/2019   |
+| 232 |                     | 133381 | On-board SW    | MRS                   | 11/24/2019   |
+| 233 |                     | 133382 | Office         | OFFICE SW             | 11/24/2019   |
+| 234 |                     | 133383 | Office         | OFFICE SW             | 11/24/2019   |
+| 235 |                     | 133384 | Office         | OFFICE SW             | 11/24/2019   |
+| 236 |                     | 133385 | Communications | COMMUNICATIONS HW     | 11/24/2019   |
+| 237 |                     | 133386 | On-board SW    | MRS                   | 11/24/2019   |
+| 238 |                     | 133387 | Communications | COMMUNICATIONS HW     | 11/24/2019   |
+| 239 |                     | 133388 | Office         | OFFICE SW             | 11/24/2019   |
+| 240 |                     | 133389 | On-board SW    | ONBOARD SW - LOCO     | 11/24/2019   |
+| 241 |                     | 133390 | On-board SW    | ONBOARD SW - LOCO     | 11/24/2019   |
+| 242 |                     | 133391 | Office         | MRS                   | 11/24/2019   |
+| 243 |                     | 133392 | Office         | OFFICE SW             | 11/24/2019   |
+| 244 |                     | 133394 | Office         | MRS                   | 11/25/2019   |
+| 245 |                     | 133396 | On-board SW    | MRS                   | 11/25/2019   |
+| 246 |                     | 133404 | Office         | OFFICE SW             | 11/25/2019   |
+| 247 |                     | 133410 | Communications | COMMUNICATIONS SW     | 11/25/2019   |
+| 248 |                     | 133411 | On-board SW    | ONBOARD SW - LOCO     | 11/25/2019   |
+| 249 |                     | 133412 | On-board SW    | MRS                   | 11/25/2019   |
+| 250 |                     | 133414 | Office         | MRS                   | 11/26/2019   |
+| 251 |                     | 133416 | Office         | OFFICE SW             | 11/26/2019   |
+| 252 |                     | 133417 | Office         | OFFICE SW             | 11/26/2019   |
+| 253 |                     | 133418 | On-board SW    | ONBOARD SW - LOCO     | 11/26/2019   |
+| 254 |                     | 133419 | On-board SW    | MRS                   | 11/26/2019   |
+| 255 |                     | 133420 | On-board SW    | ONBOARD SW - LOCO     | 11/26/2019   |
+| 256 |                     | 133423 | On-board SW    | ONBOARD SW - LOCO     | 11/26/2019   |
+| 257 |                     | 133425 | On-board SW    | ONBOARD SW - LOCO     | 11/26/2019   |
+| 258 |                     | 133428 | On-board SW    | ONBOARD SW - LOCO     | 11/26/2019   |
+| 259 |                     | 133429 | Communications | COMMUNICATIONS HW     | 11/26/2019   |
+| 260 |                     | 133430 | Office         | OFFICE SW             | 11/26/2019   |
+| 261 |                     | 133431 | On-board SW    | MRS                   | 11/26/2019   |
+| 262 |                     | 133432 | Office         | MRS                   | 11/26/2019   |
+| 263 |                     | 133434 | Office         | OFFICE SW             | 11/26/2019   |
+| 264 |                     | 133435 | Office         | OFFICE SW             | 11/26/2019   |
+| 265 |                     | 133436 | Office         | OFFICE SW             | 11/26/2019   |
+| 266 |                     | 133437 | Communications | COMMUNICATIONS HW     | 11/26/2019   |
+| 267 |                     | 133438 | Office         | OFFICE SW             | 11/27/2019   |
+| 268 |                     | 133439 | On-board SW    | MRS                   | 11/27/2019   |
+| 269 |                     | 133445 | On-board SW    | ONBOARD SW - LOCO     | 11/27/2019   |
+| 270 |                     | 133448 | Office         | OFFICE SW             | 11/27/2019   |
+| 271 |                     | 133449 | On-board SW    | ONBOARD SW - LOCO     | 11/27/2019   |
+| 272 |                     | 133450 | Office         | OFFICE SW             | 11/27/2019   |
+| 273 |                     | 133451 | On-board SW    | ONBOARD SW - LOCO     | 11/27/2019   |
+| 274 |                     | 133452 | Office         | OFFICE SW             | 11/27/2019   |
+| 275 |                     | 133455 | On-board SW    | MRS                   | 11/28/2019   |
+| 276 |                     | 133456 | On-board SW    | ONBOARD SW - LOCO     | 11/28/2019   |
+| 277 |                     | 133458 | Signalling     | SIGNALING             | 11/28/2019   |
+| 278 |                     | 133459 | On-board SW    | ONBOARD SW - LOCO     | 11/28/2019   |
+| 279 | Junei Mendes        | 133460 | Office         | OFFICE SW             | 11/28/2019   |
+| 280 | Junei Mendes        | 133461 | Office         | OFFICE SW             | 11/28/2019   |
+| 281 |                     | 133463 | Office         | MRS                   | 11/28/2019   |
+| 282 |                     | 133465 | Office         | MRS                   | 11/28/2019   |
+| 283 |                     | 133466 | Office         | OFFICE SW             | 11/28/2019   |
+| 284 |                     | 133467 | Office         | OFFICE SW             | 11/29/2019   |
+| 285 |                     | 133470 | Office         | MRS                   | 11/29/2019   |
+| 286 |                     | 133473 | Office         | MRS                   | 11/29/2019   |
+| 287 |                     | 133474 | Office         | OFFICE SW             | 11/29/2019   |
+| 288 |                     | 133477 | Communications | COMMUNICATIONS HW     | 11/29/2019   |
+| 289 |                     | 133486 | Office         | OFFICE SW             | 11/29/2019   |
+| 290 |                     | 133487 | On-board SW    | ONBOARD SW - LOCO     | 11/29/2019   |
+| 291 |                     | 133488 | Office         | OFFICE SW             | 11/29/2019   |
+| 292 |                     | 133489 | Signalling     | SIGNALING             | 11/30/2019   |
+| 293 |                     | 133490 | On-board SW    | MRS                   | 11/30/2019   |
+| 294 |                     | 133491 | On-board SW    | ONBOARD SW - LOCO     | 11/30/2019   |
+| 295 |                     | 133492 | Office         | MRS                   | 11/30/2019   |
++-----+---------------------+--------+----------------+-----------------------+--------------+

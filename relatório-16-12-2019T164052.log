@@ -1,0 +1,1217 @@
+16/12/2019 16:40:52 - INFO - ###########################################
+16/12/2019 16:40:52 - INFO - ## Relatório - Indicadores de Desempenho ##
+16/12/2019 16:40:52 - INFO - ###########################################
+16/12/2019 16:40:52 - INFO - Configuração e verificação de dados
+16/12/2019 16:40:52 - INFO - => Total de arquivos carregados: 4
+16/12/2019 16:40:52 - INFO - 
+16/12/2019 16:40:52 - INFO - Projetos obrigatórios: 4
+16/12/2019 16:40:52 - INFO - => Projetos obrigatórios (4): ['MSA Defect Management', 'MSA Field Trouble Report (FTR)', 'MSA Observations', 'MSA Preliminary Defect']
+16/12/2019 16:40:52 - INFO - 
+16/12/2019 16:40:52 - INFO - Projetos encontrados (4):
+16/12/2019 16:40:52 - INFO - => Projetos obrigatórios faltantes (0): Nenhum
+16/12/2019 16:40:52 - INFO - => Equipe de Confiabilidade configurada (10): ['Rogerio Campos', 'Nubia Silva', 'Anderson Tavares', 'Romulo Lopes', 'Laudelino Neto', 'Cristiano Roth', 'Joao Rodrigues', 'Luiz Colen', 'Alan Davydson Alves', 'Daniel Tavares']
+16/12/2019 16:40:52 - INFO - => Equipe de Help Desk configurada (5): ['Alan Davydson Alves', 'Cristiano Roth', 'Daniel Tavares', 'Luiz Colen', 'Romulo Lopes']
+16/12/2019 16:40:54 - INFO - Observações fechadas por Assignee e funcionário da coordenação 
++-----+---------------------+------------------+--------------------+--------------+----------------+---------------------+
+|     | Analista 1          | Analista 2       | Analista 3         | Analista 4   | Assignee       | Analistas           |
+|-----+---------------------+------------------+--------------------+--------------+----------------+---------------------|
+|   0 | Daniel Tavares      | nan              | nan                | nan          | Office         | Daniel Tavares      |
+|   1 | Nubia Silva         | nan              | nan                | nan          | On-board SW    | Nubia Silva         |
+|   2 | Junei Mendes        | nan              | nan                | nan          | Office         | Junei Mendes        |
+|   3 | Cristiano Roth      | nan              | nan                | nan          | Office         | Cristiano Roth      |
+|   4 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+|   5 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+|   6 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+|   7 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+|   8 | Laudelino Neto      | nan              | nan                | nan          | Communications | Laudelino Neto      |
+|   9 | Anderson Tavares    | nan              | nan                | nan          | Office         | Anderson Tavares    |
+|  10 | Laudelino Neto      | nan              | nan                | nan          | Signalling     | Laudelino Neto      |
+|  11 | Laudelino Neto      | nan              | nan                | nan          | Communications | Laudelino Neto      |
+|  12 | Anderson Tavares    | nan              | nan                | nan          | On-board SW    | Anderson Tavares    |
+|  13 | Anderson Tavares    | nan              | nan                | nan          | Office         | Anderson Tavares    |
+|  14 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+|  15 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+|  16 | Daniel Tavares      | nan              | nan                | nan          | Communications | Daniel Tavares      |
+|  17 | Daniel Tavares      | nan              | nan                | nan          | Communications | Daniel Tavares      |
+|  18 | Anderson Tavares    | nan              | nan                | nan          | Office         | Anderson Tavares    |
+|  19 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+|  20 | Anderson Tavares    | nan              | nan                | nan          | Office         | Anderson Tavares    |
+|  21 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+|  22 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+|  23 | Anderson Tavares    | nan              | nan                | nan          | Office         | Anderson Tavares    |
+|  24 | Anderson Tavares    | nan              | nan                | nan          | Communications | Anderson Tavares    |
+|  25 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+|  26 | Anderson Tavares    | nan              | nan                | nan          | Office         | Anderson Tavares    |
+|  27 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+|  28 | Anderson Tavares    | nan              | nan                | nan          | Office         | Anderson Tavares    |
+|  29 | Romulo Lopes        | nan              | nan                | nan          | On-board SW    | Romulo Lopes        |
+|  30 | Anderson Tavares    | nan              | nan                | nan          | Office         | Anderson Tavares    |
+|  31 | Laudelino Neto      | nan              | nan                | nan          | Communications | Laudelino Neto      |
+|  32 | Anderson Tavares    | nan              | nan                | nan          | Office         | Anderson Tavares    |
+|  33 | Anderson Tavares    | nan              | nan                | nan          | Office         | Anderson Tavares    |
+|  34 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+|  35 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+|  36 | Anderson Tavares    | nan              | nan                | nan          | Communications | Anderson Tavares    |
+|  37 | Philippe Hygino     | nan              | nan                | nan          | Office         | Philippe Hygino     |
+|  38 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+|  39 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+|  40 | Nubia Silva         | nan              | nan                | nan          | On-board SW    | Nubia Silva         |
+|  41 | Philippe Hygino     | nan              | nan                | nan          | Office         | Philippe Hygino     |
+|  42 | Anderson Tavares    | nan              | nan                | nan          | Office         | Anderson Tavares    |
+|  43 | Philippe Hygino     | nan              | nan                | nan          | Office         | Philippe Hygino     |
+|  44 | Alan Davydson Alves | nan              | nan                | nan          | Signalling     | Alan Davydson Alves |
+|  45 | Alan Davydson Alves | nan              | nan                | nan          | Signalling     | Alan Davydson Alves |
+|  46 | Anderson Tavares    | nan              | nan                | nan          | Office         | Anderson Tavares    |
+|  47 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+|  48 | Nubia Silva         | nan              | nan                | nan          | Communications | Nubia Silva         |
+|  49 | Anderson Tavares    | nan              | nan                | nan          | Office         | Anderson Tavares    |
+|  50 | Anderson Tavares    | nan              | nan                | nan          | Communications | Anderson Tavares    |
+|  51 | Alan Davydson Alves | nan              | nan                | nan          | Communications | Alan Davydson Alves |
+|  52 | Anderson Tavares    | nan              | nan                | nan          | On-board SW    | Anderson Tavares    |
+|  53 | Cristiano Roth      | nan              | nan                | nan          | Office         | Cristiano Roth      |
+|  54 | Anderson Tavares    | nan              | nan                | nan          | Office         | Anderson Tavares    |
+|  55 | Nubia Silva         | nan              | nan                | nan          | On-board SW    | Nubia Silva         |
+|  56 | Anderson Tavares    | nan              | nan                | nan          | Communications | Anderson Tavares    |
+|  57 | Nubia Silva         | nan              | nan                | nan          | On-board SW    | Nubia Silva         |
+|  58 | Anderson Tavares    | nan              | nan                | nan          | On-board SW    | Anderson Tavares    |
+|  59 | Laudelino Neto      | nan              | nan                | nan          | Communications | Laudelino Neto      |
+|  60 | Cristiano Roth      | nan              | nan                | nan          | Communications | Cristiano Roth      |
+|  61 | Nubia Silva         | nan              | nan                | nan          | On-board SW    | Nubia Silva         |
+|  62 | Nubia Silva         | nan              | nan                | nan          | On-board SW    | Nubia Silva         |
+|  63 | Laudelino Neto      | nan              | nan                | nan          | Office         | Laudelino Neto      |
+|  64 | Nubia Silva         | nan              | nan                | nan          | Office         | Nubia Silva         |
+|  65 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+|  66 | Laudelino Neto      | nan              | nan                | nan          | Office         | Laudelino Neto      |
+|  67 | Romulo Lopes        | nan              | nan                | nan          | Signalling     | Romulo Lopes        |
+|  68 | Daniel Tavares      | nan              | nan                | nan          | Signalling     | Daniel Tavares      |
+|  69 | Laudelino Neto      | nan              | nan                | nan          | Communications | Laudelino Neto      |
+|  70 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+|  71 | Romulo Lopes        | nan              | nan                | nan          | Signalling     | Romulo Lopes        |
+|  72 | Anderson Tavares    | nan              | nan                | nan          | Office         | Anderson Tavares    |
+|  73 | Anderson Tavares    | nan              | nan                | nan          | Office         | Anderson Tavares    |
+|  74 | Nubia Silva         | nan              | nan                | nan          | Office         | Nubia Silva         |
+|  75 | Nubia Silva         | nan              | nan                | nan          | On-board SW    | Nubia Silva         |
+|  76 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+|  77 | Daniel Tavares      | nan              | nan                | nan          | Signalling     | Daniel Tavares      |
+|  78 | Nubia Silva         | nan              | nan                | nan          | On-board SW    | Nubia Silva         |
+|  79 | Nubia Silva         | nan              | nan                | nan          | On-board SW    | Nubia Silva         |
+|  80 | Anderson Tavares    | nan              | nan                | nan          | Office         | Anderson Tavares    |
+|  81 | Laudelino Neto      | nan              | nan                | nan          | Communications | Laudelino Neto      |
+|  82 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+|  83 | Anderson Tavares    | nan              | nan                | nan          | Office         | Anderson Tavares    |
+|  84 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+|  85 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+|  86 | Alan Davydson Alves | nan              | nan                | nan          | Communications | Alan Davydson Alves |
+|  87 | Alan Davydson Alves | nan              | nan                | nan          | On-board SW    | Alan Davydson Alves |
+|  88 | Nubia Silva         | nan              | nan                | nan          | On-board SW    | Nubia Silva         |
+|  89 | Cristiano Roth      | nan              | nan                | nan          | On-board SW    | Cristiano Roth      |
+|  90 | Nubia Silva         | nan              | nan                | nan          | On-board SW    | Nubia Silva         |
+|  91 | Nubia Silva         | nan              | nan                | nan          | On-board SW    | Nubia Silva         |
+|  92 | Anderson Tavares    | nan              | nan                | nan          | Communications | Anderson Tavares    |
+|  93 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+|  94 | Nubia Silva         | nan              | nan                | nan          | On-board SW    | Nubia Silva         |
+|  95 | Romulo Lopes        | nan              | nan                | nan          | Signalling     | Romulo Lopes        |
+|  96 | Daniel Tavares      | nan              | nan                | nan          | Communications | Daniel Tavares      |
+|  97 | Nubia Silva         | nan              | nan                | nan          | On-board SW    | Nubia Silva         |
+|  98 | Nubia Silva         | nan              | nan                | nan          | Office         | Nubia Silva         |
+|  99 | Anderson Tavares    | nan              | nan                | nan          | Office         | Anderson Tavares    |
+| 100 | Anderson Tavares    | nan              | nan                | nan          | Office         | Anderson Tavares    |
+| 101 | Anderson Tavares    | nan              | nan                | nan          | Signalling     | Anderson Tavares    |
+| 102 | Romulo Lopes        | nan              | nan                | nan          | Office         | Romulo Lopes        |
+| 103 | Nubia Silva         | nan              | nan                | nan          | Office         | Nubia Silva         |
+| 104 | Nubia Silva         | nan              | nan                | nan          | On-board SW    | Nubia Silva         |
+| 105 | Cristiano Roth      | nan              | nan                | nan          | Office         | Cristiano Roth      |
+| 106 | Nubia Silva         | nan              | nan                | nan          | On-board SW    | Nubia Silva         |
+| 107 | Nubia Silva         | nan              | nan                | nan          | Office         | Nubia Silva         |
+| 108 | Luiz Colen          | nan              | nan                | nan          | On-board SW    | Luiz Colen          |
+| 109 | Anderson Tavares    | nan              | nan                | nan          | Office         | Anderson Tavares    |
+| 110 | Luiz Colen          | nan              | nan                | nan          | On-board SW    | Luiz Colen          |
+| 111 | Luiz Colen          | nan              | nan                | nan          | On-board SW    | Luiz Colen          |
+| 112 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+| 113 | Nubia Silva         | nan              | nan                | nan          | Office         | Nubia Silva         |
+| 114 | Laudelino Neto      | nan              | nan                | nan          | Communications | Laudelino Neto      |
+| 115 | Anderson Tavares    | nan              | nan                | nan          | On-board SW    | Anderson Tavares    |
+| 116 | Anderson Tavares    | nan              | nan                | nan          | Office         | Anderson Tavares    |
+| 117 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+| 118 | Nubia Silva         | nan              | nan                | nan          | Communications | Nubia Silva         |
+| 119 | Daniel Tavares      | nan              | nan                | nan          | On-board SW    | Daniel Tavares      |
+| 120 | Nubia Silva         | nan              | nan                | nan          | On-board SW    | Nubia Silva         |
+| 121 | Nubia Silva         | nan              | nan                | nan          | On-board SW    | Nubia Silva         |
+| 122 | Nubia Silva         | nan              | nan                | nan          | On-board SW    | Nubia Silva         |
+| 123 | Nubia Silva         | nan              | nan                | nan          | Communications | Nubia Silva         |
+| 124 | Daniel Tavares      | nan              | nan                | nan          | Communications | Daniel Tavares      |
+| 125 | Anderson Tavares    | nan              | nan                | nan          | Office         | Anderson Tavares    |
+| 126 | Cristiano Roth      | nan              | nan                | nan          | On-board SW    | Cristiano Roth      |
+| 127 | Daniel Tavares      | nan              | nan                | nan          | Communications | Daniel Tavares      |
+| 128 | Nubia Silva         | nan              | nan                | nan          | Office         | Nubia Silva         |
+| 129 | Nubia Silva         | nan              | nan                | nan          | Signalling     | Nubia Silva         |
+| 130 | Nubia Silva         | nan              | nan                | nan          | On-board SW    | Nubia Silva         |
+| 131 | Nubia Silva         | nan              | nan                | nan          | Office         | Nubia Silva         |
+| 132 | Nubia Silva         | nan              | nan                | nan          | Office         | Nubia Silva         |
+| 133 | Nubia Silva         | nan              | nan                | nan          | Office         | Nubia Silva         |
+| 134 | Daniel Tavares      | nan              | nan                | nan          | Signalling     | Daniel Tavares      |
+| 135 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+| 136 | Cristiano Roth      | nan              | nan                | nan          | Office         | Cristiano Roth      |
+| 137 | Nubia Silva         | nan              | nan                | nan          | Communications | Nubia Silva         |
+| 138 | Nubia Silva         | nan              | nan                | nan          | Office         | Nubia Silva         |
+| 139 | Romulo Lopes        | nan              | nan                | nan          | On-board SW    | Romulo Lopes        |
+| 140 | Nubia Silva         | nan              | nan                | nan          | Office         | Nubia Silva         |
+| 141 | Laudelino Neto      | nan              | nan                | nan          | Communications | Laudelino Neto      |
+| 142 | Nubia Silva         | nan              | nan                | nan          | On-board SW    | Nubia Silva         |
+| 143 | Laudelino Neto      | nan              | nan                | nan          | Signalling     | Laudelino Neto      |
+| 144 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+| 145 | Cristiano Roth      | nan              | nan                | nan          | On-board SW    | Cristiano Roth      |
+| 146 | Romulo Lopes        | nan              | nan                | nan          | Signalling     | Romulo Lopes        |
+| 147 | Alan Davydson Alves | nan              | nan                | nan          | Communications | Alan Davydson Alves |
+| 148 | Daniel Tavares      | nan              | nan                | nan          | Communications | Daniel Tavares      |
+| 149 | Nubia Silva         | nan              | nan                | nan          | Signalling     | Nubia Silva         |
+| 150 | Anderson Tavares    | nan              | nan                | nan          | Office         | Anderson Tavares    |
+| 151 | Laudelino Neto      | nan              | nan                | nan          | Office         | Laudelino Neto      |
+| 152 | Alan Davydson Alves | nan              | nan                | nan          | Communications | Alan Davydson Alves |
+| 153 | Romulo Lopes        | nan              | nan                | nan          | On-board SW    | Romulo Lopes        |
+| 154 | Alan Davydson Alves | nan              | nan                | nan          | Communications | Alan Davydson Alves |
+| 155 | Nubia Silva         | nan              | nan                | nan          | Office         | Nubia Silva         |
+| 156 | Luiz Colen          | nan              | nan                | nan          | On-board SW    | Luiz Colen          |
+| 157 | Cristiano Roth      | nan              | nan                | nan          | On-board SW    | Cristiano Roth      |
+| 158 | Cristiano Roth      | nan              | nan                | nan          | On-board SW    | Cristiano Roth      |
+| 159 | Nubia Silva         | nan              | nan                | nan          | Office         | Nubia Silva         |
+| 160 | Nubia Silva         | nan              | nan                | nan          | Office         | Nubia Silva         |
+| 161 | Cristiano Roth      | nan              | nan                | nan          | Office         | Cristiano Roth      |
+| 162 | Cristiano Roth      | nan              | nan                | nan          | Office         | Cristiano Roth      |
+| 163 | Laudelino Neto      | nan              | nan                | nan          | Communications | Laudelino Neto      |
+| 164 | Nubia Silva         | nan              | nan                | nan          | Signalling     | Nubia Silva         |
+| 165 | Philippe Hygino     | nan              | nan                | nan          | Office         | Philippe Hygino     |
+| 166 | Cristiano Roth      | nan              | nan                | nan          | Office         | Cristiano Roth      |
+| 167 | Philippe Hygino     | nan              | nan                | nan          | Office         | Philippe Hygino     |
+| 168 | Anderson Tavares    | nan              | nan                | nan          | Office         | Anderson Tavares    |
+| 169 | Cristiano Roth      | nan              | nan                | nan          | Office         | Cristiano Roth      |
+| 170 | Philippe Hygino     | nan              | nan                | nan          | Office         | Philippe Hygino     |
+| 171 | Cristiano Roth      | nan              | nan                | nan          | On-board SW    | Cristiano Roth      |
+| 172 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+| 173 | Alan Davydson Alves | nan              | nan                | nan          | Signalling     | Alan Davydson Alves |
+| 174 | Laudelino Neto      | nan              | nan                | nan          | Office         | Laudelino Neto      |
+| 175 | Anderson Tavares    | nan              | nan                | nan          | Office         | Anderson Tavares    |
+| 176 | Luiz Colen          | nan              | nan                | nan          | On-board SW    | Luiz Colen          |
+| 177 | Cristiano Roth      | nan              | nan                | nan          | Signalling     | Cristiano Roth      |
+| 178 | Anderson Tavares    | nan              | nan                | nan          | Office         | Anderson Tavares    |
+| 179 | Luiz Colen          | nan              | nan                | nan          | On-board SW    | Luiz Colen          |
+| 180 | Philippe Hygino     | nan              | nan                | nan          | Office         | Philippe Hygino     |
+| 181 | Cristiano Roth      | nan              | nan                | nan          | On-board SW    | Cristiano Roth      |
+| 182 | Laudelino Neto      | nan              | nan                | nan          | Communications | Laudelino Neto      |
+| 183 | Nubia Silva         | nan              | nan                | nan          | On-board SW    | Nubia Silva         |
+| 184 | Alan Davydson Alves | nan              | nan                | nan          | On-board SW    | Alan Davydson Alves |
+| 185 | Alan Davydson Alves | nan              | nan                | nan          | Office         | Alan Davydson Alves |
+| 186 | Cristiano Roth      | nan              | nan                | nan          | On-board SW    | Cristiano Roth      |
+| 187 | Nubia Silva         | nan              | nan                | nan          | On-board SW    | Nubia Silva         |
+| 188 | Philippe Hygino     | nan              | nan                | nan          | Office         | Philippe Hygino     |
+| 189 | Philippe Hygino     | nan              | nan                | nan          | Office         | Philippe Hygino     |
+| 190 | Cristiano Roth      | nan              | nan                | nan          | Office         | Cristiano Roth      |
+| 191 | Philippe Hygino     | nan              | nan                | nan          | Office         | Philippe Hygino     |
+| 192 | Cristiano Roth      | nan              | nan                | nan          | Communications | Cristiano Roth      |
+| 193 | Philippe Hygino     | nan              | nan                | nan          | Office         | Philippe Hygino     |
+| 194 | Laudelino Neto      | nan              | nan                | nan          | Communications | Laudelino Neto      |
+| 195 | Nubia Silva         | nan              | nan                | nan          | Communications | Nubia Silva         |
+| 196 | Junei Mendes        | nan              | nan                | nan          | Office         | Junei Mendes        |
+| 197 | Philippe Hygino     | nan              | nan                | nan          | Office         | Philippe Hygino     |
+| 198 | Cristiano Roth      | nan              | nan                | nan          | Office         | Cristiano Roth      |
+| 199 | Junei Mendes        | nan              | nan                | nan          | Office         | Junei Mendes        |
+| 200 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+| 201 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+| 202 | Nubia Silva         | nan              | nan                | nan          | Communications | Nubia Silva         |
+| 203 | Cristiano Roth      | nan              | nan                | nan          | On-board SW    | Cristiano Roth      |
+| 204 | Cristiano Roth      | nan              | nan                | nan          | Office         | Cristiano Roth      |
+| 205 | Nubia Silva         | nan              | nan                | nan          | Office         | Nubia Silva         |
+| 206 | Laudelino Neto      | nan              | nan                | nan          | Office         | Laudelino Neto      |
+| 207 | Anderson Tavares    | nan              | nan                | nan          | Office         | Anderson Tavares    |
+| 208 | Cristiano Roth      | nan              | nan                | nan          | On-board SW    | Cristiano Roth      |
+| 209 | Alan Davydson Alves | nan              | nan                | nan          | Communications | Alan Davydson Alves |
+| 210 | Nubia Silva         | nan              | nan                | nan          | Office         | Nubia Silva         |
+| 211 | Cristiano Roth      | nan              | nan                | nan          | On-board SW    | Cristiano Roth      |
+| 212 | Anderson Tavares    | nan              | nan                | nan          | Office         | Anderson Tavares    |
+| 213 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+| 214 | Laudelino Neto      | nan              | nan                | nan          | Office         | Laudelino Neto      |
+| 215 | Alan Davydson Alves | nan              | nan                | nan          | On-board SW    | Alan Davydson Alves |
+| 216 | Nubia Silva         | nan              | nan                | nan          | Office         | Nubia Silva         |
+| 217 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+| 218 | Alan Davydson Alves | nan              | nan                | nan          | Signalling     | Alan Davydson Alves |
+| 219 | Nubia Silva         | nan              | nan                | nan          | On-board SW    | Nubia Silva         |
+| 220 | Anderson Tavares    | nan              | nan                | nan          | Office         | Anderson Tavares    |
+| 221 | Cristiano Roth      | nan              | nan                | nan          | Office         | Cristiano Roth      |
+| 222 | Laudelino Neto      | nan              | nan                | nan          | Signalling     | Laudelino Neto      |
+| 223 | Anderson Tavares    | nan              | nan                | nan          | Office         | Anderson Tavares    |
+| 224 | Luiz Colen          | nan              | nan                | nan          | Communications | Luiz Colen          |
+| 225 | Luiz Colen          | nan              | nan                | nan          | On-board SW    | Luiz Colen          |
+| 226 | Cristiano Roth      | nan              | nan                | nan          | Office         | Cristiano Roth      |
+| 227 | Luiz Colen          | nan              | nan                | nan          | On-board SW    | Luiz Colen          |
+| 228 | Nubia Silva         | nan              | nan                | nan          | Signalling     | Nubia Silva         |
+| 229 | Luiz Colen          | nan              | nan                | nan          | Communications | Luiz Colen          |
+| 230 | Luiz Colen          | nan              | nan                | nan          | Communications | Luiz Colen          |
+| 231 | Daniel Tavares      | nan              | nan                | nan          | On-board SW    | Daniel Tavares      |
+| 232 | Romulo Lopes        | nan              | nan                | nan          | On-board SW    | Romulo Lopes        |
+| 233 | Nubia Silva         | nan              | nan                | nan          | Office         | Nubia Silva         |
+| 234 | Nubia Silva         | nan              | nan                | nan          | Office         | Nubia Silva         |
+| 235 | Laudelino Neto      | nan              | nan                | nan          | Office         | Laudelino Neto      |
+| 236 | Laudelino Neto      | nan              | nan                | nan          | Communications | Laudelino Neto      |
+| 237 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+| 238 | Laudelino Neto      | nan              | nan                | nan          | Communications | Laudelino Neto      |
+| 239 | Laudelino Neto      | nan              | nan                | nan          | Office         | Laudelino Neto      |
+| 240 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+| 241 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+| 242 | Laudelino Neto      | nan              | nan                | nan          | Office         | Laudelino Neto      |
+| 243 | Nubia Silva         | nan              | nan                | nan          | Office         | Nubia Silva         |
+| 244 | Daniel Tavares      | nan              | nan                | nan          | Office         | Daniel Tavares      |
+| 245 | Romulo Lopes        | nan              | nan                | nan          | On-board SW    | Romulo Lopes        |
+| 246 | Nubia Silva         | nan              | nan                | nan          | Office         | Nubia Silva         |
+| 247 | Laudelino Neto      | nan              | nan                | nan          | Communications | Laudelino Neto      |
+| 248 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+| 249 | Luiz Colen          | nan              | nan                | nan          | On-board SW    | Luiz Colen          |
+| 250 | Laudelino Neto      | nan              | nan                | nan          | Office         | Laudelino Neto      |
+| 251 | Nubia Silva         | nan              | nan                | nan          | Office         | Nubia Silva         |
+| 252 | Nubia Silva         | nan              | nan                | nan          | Office         | Nubia Silva         |
+| 253 | Luiz Colen          | nan              | nan                | nan          | On-board SW    | Luiz Colen          |
+| 254 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+| 255 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+| 256 | Nubia Silva         | nan              | nan                | nan          | On-board SW    | Nubia Silva         |
+| 257 | Nubia Silva         | nan              | nan                | nan          | On-board SW    | Nubia Silva         |
+| 258 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+| 259 | Laudelino Neto      | nan              | nan                | nan          | Communications | Laudelino Neto      |
+| 260 | Nubia Silva         | nan              | nan                | nan          | Office         | Nubia Silva         |
+| 261 | Cristiano Roth      | nan              | nan                | nan          | On-board SW    | Cristiano Roth      |
+| 262 | Nubia Silva         | nan              | nan                | nan          | Office         | Nubia Silva         |
+| 263 | Laudelino Neto      | nan              | nan                | nan          | Office         | Laudelino Neto      |
+| 264 | Cristiano Roth      | nan              | nan                | nan          | Office         | Cristiano Roth      |
+| 265 | Nubia Silva         | nan              | nan                | nan          | Office         | Nubia Silva         |
+| 266 | Alan Davydson Alves | nan              | nan                | nan          | Communications | Alan Davydson Alves |
+| 267 | Anderson Tavares    | nan              | nan                | nan          | Office         | Anderson Tavares    |
+| 268 | Cristiano Roth      | nan              | nan                | nan          | On-board SW    | Cristiano Roth      |
+| 269 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+| 270 | Nubia Silva         | nan              | nan                | nan          | Office         | Nubia Silva         |
+| 271 | Romulo Lopes        | nan              | nan                | nan          | On-board SW    | Romulo Lopes        |
+| 272 | Nubia Silva         | nan              | nan                | nan          | Office         | Nubia Silva         |
+| 273 | Cristiano Roth      | nan              | nan                | nan          | On-board SW    | Cristiano Roth      |
+| 274 | Nubia Silva         | nan              | nan                | nan          | Office         | Nubia Silva         |
+| 275 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+| 276 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+| 277 | Cristiano Roth      | nan              | nan                | nan          | Signalling     | Cristiano Roth      |
+| 278 | Cristiano Roth      | nan              | nan                | nan          | On-board SW    | Cristiano Roth      |
+| 279 | Laudelino Neto      | nan              | nan                | nan          | Office         | Laudelino Neto      |
+| 280 | Laudelino Neto      | nan              | nan                | nan          | Office         | Laudelino Neto      |
+| 281 | Anderson Tavares    | nan              | nan                | nan          | Office         | Anderson Tavares    |
+| 282 | Daniel Tavares      | nan              | nan                | nan          | Office         | Daniel Tavares      |
+| 283 | Nubia Silva         | nan              | nan                | nan          | Office         | Nubia Silva         |
+| 284 | Nubia Silva         | nan              | nan                | nan          | Office         | Nubia Silva         |
+| 285 | Anderson Tavares    | nan              | nan                | nan          | Office         | Anderson Tavares    |
+| 286 | Romulo Lopes        | nan              | nan                | nan          | Office         | Romulo Lopes        |
+| 287 | Nubia Silva         | nan              | nan                | nan          | Office         | Nubia Silva         |
+| 288 | Alan Davydson Alves | nan              | nan                | nan          | Communications | Alan Davydson Alves |
+| 289 | Nubia Silva         | nan              | nan                | nan          | Office         | Nubia Silva         |
+| 290 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+| 291 | Nubia Silva         | nan              | nan                | nan          | Office         | Nubia Silva         |
+| 292 | Anderson Tavares    | nan              | nan                | nan          | Signalling     | Anderson Tavares    |
+| 293 | Nubia Silva         | nan              | nan                | nan          | On-board SW    | Nubia Silva         |
+| 294 | Laudelino Neto      | nan              | nan                | nan          | On-board SW    | Laudelino Neto      |
+| 295 | Nubia Silva         | nan              | nan                | nan          | Office         | Nubia Silva         |
+|   0 | nan                 | nan              | nan                | nan          | Office         |                     |
+|   1 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|   2 | nan                 | nan              | nan                | nan          | Office         |                     |
+|   3 | nan                 | nan              | nan                | nan          | Office         |                     |
+|   4 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|   5 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|   6 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|   7 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|   8 | nan                 | nan              | nan                | nan          | Communications |                     |
+|   9 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  10 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+|  11 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  12 | nan                 | Laudelino Neto   | nan                | nan          | On-board SW    | Laudelino Neto      |
+|  13 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  14 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  15 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  16 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  17 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  18 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  19 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  20 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  21 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  22 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  23 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  24 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  25 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  26 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  27 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  28 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  29 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  30 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  31 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  32 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  33 | nan                 | Junei Mendes     | nan                | nan          | Office         | Junei Mendes        |
+|  34 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  35 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  36 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  37 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  38 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  39 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  40 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  41 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  42 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  43 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  44 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+|  45 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+|  46 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  47 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  48 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  49 | nan                 | Anderson Tavares | nan                | nan          | Office         | Anderson Tavares    |
+|  50 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  51 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  52 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  53 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  54 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  55 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  56 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  57 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  58 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  59 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  60 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  61 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  62 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  63 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  64 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  65 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  66 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  67 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+|  68 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+|  69 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  70 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  71 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+|  72 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  73 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  74 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  75 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  76 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  77 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+|  78 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  79 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  80 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  81 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  82 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  83 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  84 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  85 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  86 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  87 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  88 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  89 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  90 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  91 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  92 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  93 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  94 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  95 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+|  96 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  97 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  98 | nan                 | Anderson Tavares | nan                | nan          | Office         | Anderson Tavares    |
+|  99 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 100 | nan                 | Rogerio Tostes   | nan                | nan          | Office         | Rogerio Tostes      |
+| 101 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 102 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 103 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 104 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 105 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 106 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 107 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 108 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 109 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 110 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 111 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 112 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 113 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 114 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 115 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 116 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 117 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 118 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 119 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 120 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 121 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 122 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 123 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 124 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 125 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 126 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 127 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 128 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 129 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 130 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 131 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 132 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 133 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 134 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 135 | nan                 | Nubia Silva      | nan                | nan          | On-board SW    | Nubia Silva         |
+| 136 | nan                 | Laudelino Neto   | nan                | nan          | Office         | Laudelino Neto      |
+| 137 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 138 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 139 | nan                 | Cristiano Roth   | nan                | nan          | On-board SW    | Cristiano Roth      |
+| 140 | nan                 | Laudelino Neto   | nan                | nan          | Office         | Laudelino Neto      |
+| 141 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 142 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 143 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 144 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 145 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 146 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 147 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 148 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 149 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 150 | nan                 | Nubia Silva      | nan                | nan          | Office         | Nubia Silva         |
+| 151 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 152 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 153 | nan                 | Laudelino Neto   | nan                | nan          | On-board SW    | Laudelino Neto      |
+| 154 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 155 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 156 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 157 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 158 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 159 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 160 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 161 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 162 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 163 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 164 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 165 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 166 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 167 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 168 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 169 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 170 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 171 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 172 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 173 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 174 | nan                 | Nubia Silva      | nan                | nan          | Office         | Nubia Silva         |
+| 175 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 176 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 177 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 178 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 179 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 180 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 181 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 182 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 183 | nan                 | Laudelino Neto   | nan                | nan          | On-board SW    | Laudelino Neto      |
+| 184 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 185 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 186 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 187 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 188 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 189 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 190 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 191 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 192 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 193 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 194 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 195 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 196 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 197 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 198 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 199 | nan                 | Jucelio Amaral   | nan                | nan          | Office         | Jucelio Amaral      |
+| 200 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 201 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 202 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 203 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 204 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 205 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 206 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 207 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 208 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 209 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 210 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 211 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 212 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 213 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 214 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 215 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 216 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 217 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 218 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 219 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 220 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 221 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 222 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 223 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 224 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 225 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 226 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 227 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 228 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 229 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 230 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 231 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 232 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 233 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 234 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 235 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 236 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 237 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 238 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 239 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 240 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 241 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 242 | nan                 | Nubia Silva      | nan                | nan          | Office         | Nubia Silva         |
+| 243 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 244 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 245 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 246 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 247 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 248 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 249 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 250 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 251 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 252 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 253 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 254 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 255 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 256 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 257 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 258 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 259 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 260 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 261 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 262 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 263 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 264 | nan                 | Nubia Silva      | nan                | nan          | Office         | Nubia Silva         |
+| 265 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 266 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 267 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 268 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 269 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 270 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 271 | nan                 | Laudelino Neto   | nan                | nan          | On-board SW    | Laudelino Neto      |
+| 272 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 273 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 274 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 275 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 276 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 277 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 278 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 279 | nan                 | Nubia Silva      | nan                | nan          | Office         | Nubia Silva         |
+| 280 | nan                 | Nubia Silva      | nan                | nan          | Office         | Nubia Silva         |
+| 281 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 282 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 283 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 284 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 285 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 286 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 287 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 288 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 289 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 290 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 291 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 292 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 293 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 294 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 295 | nan                 | nan              | nan                | nan          | Office         |                     |
+|   0 | nan                 | nan              | nan                | nan          | Office         |                     |
+|   1 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|   2 | nan                 | nan              | nan                | nan          | Office         |                     |
+|   3 | nan                 | nan              | nan                | nan          | Office         |                     |
+|   4 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|   5 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|   6 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|   7 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|   8 | nan                 | nan              | nan                | nan          | Communications |                     |
+|   9 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  10 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+|  11 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  12 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  13 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  14 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  15 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  16 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  17 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  18 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  19 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  20 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  21 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  22 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  23 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  24 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  25 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  26 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  27 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  28 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  29 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  30 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  31 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  32 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  33 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  34 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  35 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  36 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  37 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  38 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  39 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  40 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  41 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  42 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  43 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  44 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+|  45 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+|  46 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  47 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  48 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  49 | nan                 | nan              | Nubia Silva        | nan          | Office         | Nubia Silva         |
+|  50 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  51 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  52 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  53 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  54 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  55 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  56 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  57 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  58 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  59 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  60 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  61 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  62 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  63 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  64 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  65 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  66 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  67 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+|  68 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+|  69 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  70 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  71 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+|  72 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  73 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  74 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  75 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  76 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  77 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+|  78 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  79 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  80 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  81 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  82 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  83 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  84 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  85 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  86 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  87 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  88 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  89 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  90 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  91 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  92 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  93 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  94 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  95 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+|  96 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  97 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  98 | nan                 | nan              | Junei Mendes       | nan          | Office         | Junei Mendes        |
+|  99 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 100 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 101 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 102 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 103 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 104 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 105 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 106 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 107 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 108 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 109 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 110 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 111 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 112 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 113 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 114 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 115 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 116 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 117 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 118 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 119 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 120 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 121 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 122 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 123 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 124 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 125 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 126 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 127 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 128 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 129 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 130 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 131 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 132 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 133 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 134 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 135 | nan                 | nan              | Alexandre Rossmann | nan          | On-board SW    | Alexandre Rossmann  |
+| 136 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 137 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 138 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 139 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 140 | nan                 | nan              | Junei Mendes       | nan          | Office         | Junei Mendes        |
+| 141 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 142 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 143 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 144 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 145 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 146 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 147 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 148 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 149 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 150 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 151 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 152 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 153 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 154 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 155 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 156 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 157 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 158 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 159 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 160 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 161 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 162 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 163 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 164 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 165 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 166 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 167 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 168 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 169 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 170 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 171 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 172 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 173 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 174 | nan                 | nan              | Alexandre Rossmann | nan          | Office         | Alexandre Rossmann  |
+| 175 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 176 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 177 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 178 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 179 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 180 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 181 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 182 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 183 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 184 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 185 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 186 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 187 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 188 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 189 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 190 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 191 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 192 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 193 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 194 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 195 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 196 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 197 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 198 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 199 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 200 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 201 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 202 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 203 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 204 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 205 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 206 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 207 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 208 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 209 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 210 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 211 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 212 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 213 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 214 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 215 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 216 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 217 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 218 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 219 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 220 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 221 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 222 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 223 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 224 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 225 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 226 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 227 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 228 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 229 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 230 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 231 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 232 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 233 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 234 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 235 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 236 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 237 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 238 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 239 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 240 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 241 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 242 | nan                 | nan              | Junei Mendes       | nan          | Office         | Junei Mendes        |
+| 243 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 244 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 245 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 246 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 247 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 248 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 249 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 250 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 251 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 252 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 253 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 254 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 255 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 256 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 257 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 258 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 259 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 260 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 261 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 262 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 263 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 264 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 265 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 266 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 267 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 268 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 269 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 270 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 271 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 272 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 273 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 274 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 275 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 276 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 277 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 278 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 279 | nan                 | nan              | Alexandre Rossmann | nan          | Office         | Alexandre Rossmann  |
+| 280 | nan                 | nan              | Alexandre Rossmann | nan          | Office         | Alexandre Rossmann  |
+| 281 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 282 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 283 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 284 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 285 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 286 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 287 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 288 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 289 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 290 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 291 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 292 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 293 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 294 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 295 | nan                 | nan              | nan                | nan          | Office         |                     |
+|   0 | nan                 | nan              | nan                | nan          | Office         |                     |
+|   1 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|   2 | nan                 | nan              | nan                | nan          | Office         |                     |
+|   3 | nan                 | nan              | nan                | nan          | Office         |                     |
+|   4 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|   5 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|   6 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|   7 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|   8 | nan                 | nan              | nan                | nan          | Communications |                     |
+|   9 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  10 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+|  11 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  12 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  13 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  14 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  15 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  16 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  17 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  18 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  19 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  20 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  21 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  22 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  23 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  24 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  25 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  26 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  27 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  28 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  29 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  30 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  31 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  32 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  33 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  34 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  35 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  36 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  37 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  38 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  39 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  40 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  41 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  42 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  43 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  44 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+|  45 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+|  46 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  47 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  48 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  49 | nan                 | nan              | nan                | Junei Mendes | Office         | Junei Mendes        |
+|  50 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  51 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  52 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  53 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  54 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  55 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  56 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  57 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  58 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  59 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  60 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  61 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  62 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  63 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  64 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  65 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  66 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  67 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+|  68 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+|  69 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  70 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  71 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+|  72 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  73 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  74 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  75 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  76 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  77 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+|  78 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  79 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  80 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  81 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  82 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  83 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  84 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  85 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  86 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  87 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  88 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  89 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  90 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  91 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  92 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  93 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  94 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  95 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+|  96 | nan                 | nan              | nan                | nan          | Communications |                     |
+|  97 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+|  98 | nan                 | nan              | nan                | nan          | Office         |                     |
+|  99 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 100 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 101 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 102 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 103 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 104 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 105 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 106 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 107 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 108 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 109 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 110 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 111 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 112 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 113 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 114 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 115 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 116 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 117 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 118 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 119 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 120 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 121 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 122 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 123 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 124 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 125 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 126 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 127 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 128 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 129 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 130 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 131 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 132 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 133 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 134 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 135 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 136 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 137 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 138 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 139 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 140 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 141 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 142 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 143 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 144 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 145 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 146 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 147 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 148 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 149 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 150 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 151 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 152 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 153 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 154 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 155 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 156 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 157 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 158 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 159 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 160 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 161 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 162 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 163 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 164 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 165 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 166 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 167 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 168 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 169 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 170 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 171 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 172 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 173 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 174 | nan                 | nan              | nan                | Junei Mendes | Office         | Junei Mendes        |
+| 175 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 176 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 177 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 178 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 179 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 180 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 181 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 182 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 183 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 184 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 185 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 186 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 187 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 188 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 189 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 190 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 191 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 192 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 193 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 194 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 195 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 196 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 197 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 198 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 199 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 200 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 201 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 202 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 203 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 204 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 205 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 206 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 207 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 208 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 209 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 210 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 211 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 212 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 213 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 214 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 215 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 216 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 217 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 218 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 219 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 220 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 221 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 222 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 223 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 224 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 225 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 226 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 227 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 228 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 229 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 230 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 231 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 232 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 233 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 234 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 235 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 236 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 237 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 238 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 239 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 240 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 241 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 242 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 243 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 244 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 245 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 246 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 247 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 248 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 249 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 250 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 251 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 252 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 253 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 254 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 255 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 256 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 257 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 258 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 259 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 260 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 261 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 262 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 263 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 264 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 265 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 266 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 267 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 268 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 269 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 270 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 271 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 272 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 273 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 274 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 275 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 276 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 277 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 278 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 279 | nan                 | nan              | nan                | Junei Mendes | Office         | Junei Mendes        |
+| 280 | nan                 | nan              | nan                | Junei Mendes | Office         | Junei Mendes        |
+| 281 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 282 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 283 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 284 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 285 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 286 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 287 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 288 | nan                 | nan              | nan                | nan          | Communications |                     |
+| 289 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 290 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 291 | nan                 | nan              | nan                | nan          | Office         |                     |
+| 292 | nan                 | nan              | nan                | nan          | Signalling     |                     |
+| 293 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 294 | nan                 | nan              | nan                | nan          | On-board SW    |                     |
+| 295 | nan                 | nan              | nan                | nan          | Office         |                     |
++-----+---------------------+------------------+--------------------+--------------+----------------+---------------------+
+16/12/2019 16:40:58 - ERROR - Analisadas por Assignee
+Traceback (most recent call last):
+  File "c:/Users/nsilva/Desktop/TESTE/main.py", line 244, in main
+    generate_chart_10(df_observations, teamNames)
+  File "c:/Users/nsilva/Desktop/TESTE/main.py", line 114, in generate_chart_10
+    df_observations_closed_assignee_grouped = df_observations[['Analista','#','Assignee','Responsible Segment','Start date']]
+  File "C:\Users\nsilva\AppData\Local\Programs\Python\Python37\lib\site-packages\pandas\core\frame.py", line 2986, in __getitem__
+    indexer = self.loc._convert_to_indexer(key, axis=1, raise_missing=True)
+  File "C:\Users\nsilva\AppData\Local\Programs\Python\Python37\lib\site-packages\pandas\core\indexing.py", line 1285, in _convert_to_indexer
+    return self._get_listlike_indexer(obj, axis, **kwargs)[1]
+  File "C:\Users\nsilva\AppData\Local\Programs\Python\Python37\lib\site-packages\pandas\core\indexing.py", line 1092, in _get_listlike_indexer
+    keyarr, indexer, o._get_axis_number(axis), raise_missing=raise_missing
+  File "C:\Users\nsilva\AppData\Local\Programs\Python\Python37\lib\site-packages\pandas\core\indexing.py", line 1185, in _validate_read_indexer
+    raise KeyError("{} not in index".format(not_found))
+KeyError: "['Responsible Segment', 'Analista', '#', 'Start date'] not in index"

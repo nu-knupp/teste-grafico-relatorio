@@ -15,42 +15,33 @@ import matplotlib.patheffects as pe
 sns.set_style("darkgrid")
 
 def generate_chart_10(df_observations, teamNames):
-    # 2. Gráfico - Observações analisadas por Assignee e funcionário da coordenação
+    # 10. Gráfico - Observações analisadas por Assignee e funcionário da coordenação
     print('')
     print(f'Gerando gráfico - Observações analisadas por Assignee e funcionário da coordenação')
 
     sns.set(context='poster')
-    
+
     #df_observations_analysed_assignee_grouped = df_observations[['Analista 1','Analista 2','Analista 3','Analista 4']].apply(lambda x: x.value_counts())
     #df_observations_analysed_assignee_grouped['Analista'] = df_observations_analysed_assignee_grouped[['Analista 1','Analista 2','Analista 3','Analista 4']].sum(axis=1)
 
-    #for i, analist in enumerate([row[['Analista 1']],row[['Analista 2']],row[['Analista 3']],row[['Analista 4']]]):
-    
-    df_observations[['Analista']] =  pd.concat([df_observations[['Analista 1','Analista 2','Analista 3', 'Analista 4']]], axis=1)
-   
+    analista1 = df_observations[['Analista 1','Assignee','#','Responsible Segment','Start date']]
+    analista2 = df_observations[['Analista 2','Assignee','#','Responsible Segment','Start date']]
+    analista3 = df_observations[['Analista 3','Assignee','#','Responsible Segment','Start date']]
+    analista4 = df_observations[['Analista 4','Assignee','#','Responsible Segment','Start date']]
 
-    # def Analist(row): 
-    #     #for i , analist in enumerate([row[['Analista 1','Analista 2','Analista 3','Analista 4']]]):
-    #     for i, analist in enumerate([row[['Analista 1']],row[['Analista 2']]]):
-    #         if(type(analist[0]) == str):
-    #             return pd.Series([analist[0]])
-                    
+    df_observations = pd.concat([analista1, analista2, analista3, analista4], sort=True)  
     
-    # df_observations[['Analista']] = df_observations.apply(Analist, axis=1)
+    def Analist(row): 
+        #for i , analist in enumerate([row[['Analista 1','Analista 2','Analista 3','Analista 4']]]):
+        for i, analist in enumerate([row[['Analista 1']],row[['Analista 2']],row[['Analista 3']],row[['Analista 4']]]):
+            if(type(analist[0]) == str):
+                return pd.Series([analist[0]])       
+    
+    df_observations[['Analistas']] = df_observations.apply(Analist, axis=1)
 
-    df_observations_analysed_assignee_grouped = df_observations.groupby(['Analista','Assignee'])['Assignee'].count()
+    df_observations_analysed_assignee_grouped = df_observations.groupby(['Analistas','Assignee'])['Assignee'].count()
     df_observations_analysed_assignee_grouped = df_observations_analysed_assignee_grouped.unstack()
     df_observations_analysed_assignee_grouped_team = df_observations_analysed_assignee_grouped.copy()
-
-
-    #df_observations_analysed_assignee_grouped = df_observations[['Analista']]
-    #df_observations_analysed_assignee_grouped[['Analista']] = df_observations_analysed_assignee_grouped
-    #logging.info('Quantidade de observações fechadas por assignee, por funcionário da coordenação \n' + tabulate(df_observations_analysed_assignee_grouped, headers='keys', tablefmt='psql'))
-    #today = datetime.today()
-    #today = today.strftime("%d-%m-%YT%H-%M-%S")
-    #writer = pd.ExcelWriter('output/Relatórios/HelpDesk - 01 - Razao.xlsx', engine='xlsxwriter')
-    #df_observations_analysed_assignee_grouped.to_excel(writer, sheet_name='Fechadas por Assignee')
-    #writer.save()
 
     indexes = df_observations_analysed_assignee_grouped_team.index
 
@@ -84,18 +75,38 @@ def generate_chart_10(df_observations, teamNames):
 
     # # Save chart in output folder
     plt.savefig(f'output/Gráficos/Confiabilidade - 05 - Observações analisadas por Assignee e funcionário da coordenação.png', bbox_inches = "tight")
-	
+
     #relatório com os dados do gráfico
 	#create a Pandas dataframe from some data.
-    df_observations_closed_assignee_grouped = df_observations[['Analista','#','Assignee','Responsible Segment','Start date']]
-    logging.info('Observações fechadas por Assignee e funcionário da coordenação \n' + tabulate(df_observations_closed_assignee_grouped, headers='keys', tablefmt='psql'))
+    df_observations_analysed = df_observations[['Analistas','#','Assignee','Responsible Segment','Start date']]
+    #logging.info('Observações fechadas por Assignee e funcionário da coordenação \n' + tabulate(df_observations_analysed, headers='keys', tablefmt='psql'))
     today = datetime.today()
     today = today.strftime("%d-%m-%YT%H-%M-%S")
     # Create a Pandas Excel writer using XlsxWriter as the engine.
     writer = pd.ExcelWriter('output/Relatórios/Confiabilidade - 05 - Observações analisadas por Assignee e funcionário da coordenação.xlsx', engine='xlsxwriter')
     # Convert the dataframe to an XlsxWriter Excel object.
-    df_observations_closed_assignee_grouped.to_excel(writer, sheet_name='Analisadas por Assignee')
+    df_observations_analysed.to_excel(writer, sheet_name='Analisadas por Assignee')
     # Close the Pandas Excel writer and output the Excel file.
+    writer.save()
+
+    #relatório com número de obs + % de cada colaborador no total de obs analisadas e número de obs + % de cada colaborador em cada área
+
+    # def Analists(row): 
+    #     #for i , analist in enumerate([row[['Analista 1','Analista 2','Analista 3','Analista 4']]]):
+    #     for i, analist in enumerate([row[['Analistas']]]):
+    #         if(type(analist[0]) == str):
+    #             return pd.Series([analist[0]])       
+    
+    # df_observations[['Analistas']] = df_observations.apply(Analists, axis=1)
+
+    df_observations_analysed_assignee_grouped_team['Total'] = df_observations_analysed_assignee_grouped_team.sum(axis=1)
+    num_closed_obs = df_observations_analysed_assignee_grouped_team['Total'].sum()
+    df_observations_analysed_assignee_grouped_team['Percentage (%)'] = 100 * (df_observations_analysed_assignee_grouped_team['Total']/num_closed_obs)
+    logging.info('Quantidade de observações analisadas por assignee, por funcionário da coordenação \n' + tabulate(df_observations_analysed_assignee_grouped_team, headers='keys', tablefmt='psql'))
+    today = datetime.today()
+    today = today.strftime("%d-%m-%YT%H-%M-%S")
+    writer = pd.ExcelWriter('output/Relatórios/Confiabilidade - 02 - Relatório com número de obs + % de cada colaborador no total de obs analisadas.xlsx', engine='xlsxwriter')
+    df_observations_analysed_assignee_grouped_team.to_excel(writer, sheet_name='Fechadas por Assignee')
     writer.save()
 
 def main():

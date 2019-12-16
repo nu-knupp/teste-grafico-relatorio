@@ -1,0 +1,45 @@
+16/12/2019 16:33:38 - INFO - ###########################################
+16/12/2019 16:33:38 - INFO - ## Relatório - Indicadores de Desempenho ##
+16/12/2019 16:33:38 - INFO - ###########################################
+16/12/2019 16:33:38 - INFO - Configuração e verificação de dados
+16/12/2019 16:33:38 - INFO - => Total de arquivos carregados: 4
+16/12/2019 16:33:38 - INFO - 
+16/12/2019 16:33:38 - INFO - Projetos obrigatórios: 4
+16/12/2019 16:33:38 - INFO - => Projetos obrigatórios (4): ['MSA Defect Management', 'MSA Field Trouble Report (FTR)', 'MSA Observations', 'MSA Preliminary Defect']
+16/12/2019 16:33:38 - INFO - 
+16/12/2019 16:33:38 - INFO - Projetos encontrados (4):
+16/12/2019 16:33:38 - INFO - => Projetos obrigatórios faltantes (0): Nenhum
+16/12/2019 16:33:38 - INFO - => Equipe de Confiabilidade configurada (10): ['Rogerio Campos', 'Nubia Silva', 'Anderson Tavares', 'Romulo Lopes', 'Laudelino Neto', 'Cristiano Roth', 'Joao Rodrigues', 'Luiz Colen', 'Alan Davydson Alves', 'Daniel Tavares']
+16/12/2019 16:33:38 - INFO - => Equipe de Help Desk configurada (5): ['Alan Davydson Alves', 'Cristiano Roth', 'Daniel Tavares', 'Luiz Colen', 'Romulo Lopes']
+16/12/2019 16:33:39 - ERROR - Analisadas por Assignee
+Traceback (most recent call last):
+  File "C:\Users\nsilva\AppData\Local\Programs\Python\Python37\lib\site-packages\pandas\core\indexes\base.py", line 4730, in get_value
+    return self._engine.get_value(s, k, tz=getattr(series.dtype, "tz", None))
+  File "pandas\_libs\index.pyx", line 80, in pandas._libs.index.IndexEngine.get_value
+  File "pandas\_libs\index.pyx", line 88, in pandas._libs.index.IndexEngine.get_value
+  File "pandas\_libs\index.pyx", line 126, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas\_libs\index.pyx", line 141, in pandas._libs.index.IndexEngine._get_loc_duplicates
+TypeError: '<' not supported between instances of 'str' and 'int'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:/Users/nsilva/Desktop/TESTE/main.py", line 244, in main
+    generate_chart_10(df_observations, teamNames)
+  File "c:/Users/nsilva/Desktop/TESTE/main.py", line 50, in generate_chart_10
+    mesclado[['Analistas']] = mesclado.apply(Analist, axis=1)
+  File "C:\Users\nsilva\AppData\Local\Programs\Python\Python37\lib\site-packages\pandas\core\frame.py", line 6913, in apply
+    return op.get_result()
+  File "C:\Users\nsilva\AppData\Local\Programs\Python\Python37\lib\site-packages\pandas\core\apply.py", line 186, in get_result
+    return self.apply_standard()
+  File "C:\Users\nsilva\AppData\Local\Programs\Python\Python37\lib\site-packages\pandas\core\apply.py", line 292, in apply_standard
+    self.apply_series_generator()
+  File "C:\Users\nsilva\AppData\Local\Programs\Python\Python37\lib\site-packages\pandas\core\apply.py", line 321, in apply_series_generator
+    results[i] = self.f(v)
+  File "c:/Users/nsilva/Desktop/TESTE/main.py", line 45, in Analist
+    if(type(analist[0]) == str):
+  File "C:\Users\nsilva\AppData\Local\Programs\Python\Python37\lib\site-packages\pandas\core\series.py", line 1068, in __getitem__
+    result = self.index.get_value(self, key)
+  File "C:\Users\nsilva\AppData\Local\Programs\Python\Python37\lib\site-packages\pandas\core\indexes\base.py", line 4750, in get_value
+    raise IndexError(key)
+IndexError: (0, 'occurred at index 0')

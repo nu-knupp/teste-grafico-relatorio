@@ -1,0 +1,27 @@
+16/12/2019 16:31:23 - INFO - ###########################################
+16/12/2019 16:31:23 - INFO - ## Relatório - Indicadores de Desempenho ##
+16/12/2019 16:31:23 - INFO - ###########################################
+16/12/2019 16:31:23 - INFO - Configuração e verificação de dados
+16/12/2019 16:31:23 - INFO - => Total de arquivos carregados: 4
+16/12/2019 16:31:23 - INFO - 
+16/12/2019 16:31:23 - INFO - Projetos obrigatórios: 4
+16/12/2019 16:31:23 - INFO - => Projetos obrigatórios (4): ['MSA Defect Management', 'MSA Field Trouble Report (FTR)', 'MSA Observations', 'MSA Preliminary Defect']
+16/12/2019 16:31:23 - INFO - 
+16/12/2019 16:31:23 - INFO - Projetos encontrados (4):
+16/12/2019 16:31:23 - INFO - => Projetos obrigatórios faltantes (0): Nenhum
+16/12/2019 16:31:23 - INFO - => Equipe de Confiabilidade configurada (10): ['Rogerio Campos', 'Nubia Silva', 'Anderson Tavares', 'Romulo Lopes', 'Laudelino Neto', 'Cristiano Roth', 'Joao Rodrigues', 'Luiz Colen', 'Alan Davydson Alves', 'Daniel Tavares']
+16/12/2019 16:31:23 - INFO - => Equipe de Help Desk configurada (5): ['Alan Davydson Alves', 'Cristiano Roth', 'Daniel Tavares', 'Luiz Colen', 'Romulo Lopes']
+16/12/2019 16:31:24 - ERROR - Analisadas por Assignee
+Traceback (most recent call last):
+  File "c:/Users/nsilva/Desktop/TESTE/main.py", line 237, in main
+    generate_chart_10(df_observations, teamNames)
+  File "c:/Users/nsilva/Desktop/TESTE/main.py", line 41, in generate_chart_10
+    if (mesclado['Analista' == str]):
+  File "C:\Users\nsilva\AppData\Local\Programs\Python\Python37\lib\site-packages\pandas\core\frame.py", line 2980, in __getitem__
+    indexer = self.columns.get_loc(key)
+  File "C:\Users\nsilva\AppData\Local\Programs\Python\Python37\lib\site-packages\pandas\core\indexes\base.py", line 2897, in get_loc
+    return self._engine.get_loc(key)
+  File "pandas\_libs\index.pyx", line 107, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas\_libs\index.pyx", line 126, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas\_libs\index.pyx", line 141, in pandas._libs.index.IndexEngine._get_loc_duplicates
+TypeError: '<' not supported between instances of 'str' and 'bool'
