@@ -1,0 +1,314 @@
+13/12/2019 16:48:51 - INFO - ###########################################
+13/12/2019 16:48:51 - INFO - ## Relatório - Indicadores de Desempenho ##
+13/12/2019 16:48:51 - INFO - ###########################################
+13/12/2019 16:48:51 - INFO - Configuração e verificação de dados
+13/12/2019 16:48:51 - INFO - => Total de arquivos carregados: 4
+13/12/2019 16:48:51 - INFO - 
+13/12/2019 16:48:51 - INFO - Projetos obrigatórios: 4
+13/12/2019 16:48:51 - INFO - => Projetos obrigatórios (4): ['MSA Defect Management', 'MSA Field Trouble Report (FTR)', 'MSA Observations', 'MSA Preliminary Defect']
+13/12/2019 16:48:51 - INFO - 
+13/12/2019 16:48:51 - INFO - Projetos encontrados (4):
+13/12/2019 16:48:51 - INFO - => Projetos obrigatórios faltantes (0): Nenhum
+13/12/2019 16:48:51 - INFO - => Equipe de Confiabilidade configurada (10): ['Rogerio Campos', 'Nubia Silva', 'Anderson Tavares', 'Romulo Lopes', 'Laudelino Neto', 'Cristiano Roth', 'Joao Rodrigues', 'Luiz Colen', 'Alan Davydson Alves', 'Daniel Tavares']
+13/12/2019 16:48:51 - INFO - => Equipe de Help Desk configurada (5): ['Alan Davydson Alves', 'Cristiano Roth', 'Daniel Tavares', 'Luiz Colen', 'Romulo Lopes']
+13/12/2019 16:48:53 - INFO - Observações fechadas por Assignee e funcionário da coordenação 
++-----+---------------------+------------------+--------------------+--------------+
+|     | Analista 1          | Analista 2       | Analista 3         | Analista 4   |
+|-----+---------------------+------------------+--------------------+--------------|
+|   0 | Daniel Tavares      | nan              | nan                | nan          |
+|   1 | Nubia Silva         | nan              | nan                | nan          |
+|   2 | Junei Mendes        | nan              | nan                | nan          |
+|   3 | Cristiano Roth      | nan              | nan                | nan          |
+|   4 | Laudelino Neto      | nan              | nan                | nan          |
+|   5 | Laudelino Neto      | nan              | nan                | nan          |
+|   6 | Laudelino Neto      | nan              | nan                | nan          |
+|   7 | Laudelino Neto      | nan              | nan                | nan          |
+|   8 | Laudelino Neto      | nan              | nan                | nan          |
+|   9 | Anderson Tavares    | nan              | nan                | nan          |
+|  10 | Laudelino Neto      | nan              | nan                | nan          |
+|  11 | Laudelino Neto      | nan              | nan                | nan          |
+|  12 | Anderson Tavares    | Laudelino Neto   | nan                | nan          |
+|  13 | Anderson Tavares    | nan              | nan                | nan          |
+|  14 | Laudelino Neto      | nan              | nan                | nan          |
+|  15 | Laudelino Neto      | nan              | nan                | nan          |
+|  16 | Daniel Tavares      | nan              | nan                | nan          |
+|  17 | Daniel Tavares      | nan              | nan                | nan          |
+|  18 | Anderson Tavares    | nan              | nan                | nan          |
+|  19 | Laudelino Neto      | nan              | nan                | nan          |
+|  20 | Anderson Tavares    | nan              | nan                | nan          |
+|  21 | Laudelino Neto      | nan              | nan                | nan          |
+|  22 | Laudelino Neto      | nan              | nan                | nan          |
+|  23 | Anderson Tavares    | nan              | nan                | nan          |
+|  24 | Anderson Tavares    | nan              | nan                | nan          |
+|  25 | Laudelino Neto      | nan              | nan                | nan          |
+|  26 | Anderson Tavares    | nan              | nan                | nan          |
+|  27 | Laudelino Neto      | nan              | nan                | nan          |
+|  28 | Anderson Tavares    | nan              | nan                | nan          |
+|  29 | Romulo Lopes        | nan              | nan                | nan          |
+|  30 | Anderson Tavares    | nan              | nan                | nan          |
+|  31 | Laudelino Neto      | nan              | nan                | nan          |
+|  32 | Anderson Tavares    | nan              | nan                | nan          |
+|  33 | Anderson Tavares    | Junei Mendes     | nan                | nan          |
+|  34 | Laudelino Neto      | nan              | nan                | nan          |
+|  35 | Laudelino Neto      | nan              | nan                | nan          |
+|  36 | Anderson Tavares    | nan              | nan                | nan          |
+|  37 | Philippe Hygino     | nan              | nan                | nan          |
+|  38 | Laudelino Neto      | nan              | nan                | nan          |
+|  39 | Laudelino Neto      | nan              | nan                | nan          |
+|  40 | Nubia Silva         | nan              | nan                | nan          |
+|  41 | Philippe Hygino     | nan              | nan                | nan          |
+|  42 | Anderson Tavares    | nan              | nan                | nan          |
+|  43 | Philippe Hygino     | nan              | nan                | nan          |
+|  44 | Alan Davydson Alves | nan              | nan                | nan          |
+|  45 | Alan Davydson Alves | nan              | nan                | nan          |
+|  46 | Anderson Tavares    | nan              | nan                | nan          |
+|  47 | Laudelino Neto      | nan              | nan                | nan          |
+|  48 | Nubia Silva         | nan              | nan                | nan          |
+|  49 | Anderson Tavares    | Anderson Tavares | Nubia Silva        | Junei Mendes |
+|  50 | Anderson Tavares    | nan              | nan                | nan          |
+|  51 | Alan Davydson Alves | nan              | nan                | nan          |
+|  52 | Anderson Tavares    | nan              | nan                | nan          |
+|  53 | Cristiano Roth      | nan              | nan                | nan          |
+|  54 | Anderson Tavares    | nan              | nan                | nan          |
+|  55 | Nubia Silva         | nan              | nan                | nan          |
+|  56 | Anderson Tavares    | nan              | nan                | nan          |
+|  57 | Nubia Silva         | nan              | nan                | nan          |
+|  58 | Anderson Tavares    | nan              | nan                | nan          |
+|  59 | Laudelino Neto      | nan              | nan                | nan          |
+|  60 | Cristiano Roth      | nan              | nan                | nan          |
+|  61 | Nubia Silva         | nan              | nan                | nan          |
+|  62 | Nubia Silva         | nan              | nan                | nan          |
+|  63 | Laudelino Neto      | nan              | nan                | nan          |
+|  64 | Nubia Silva         | nan              | nan                | nan          |
+|  65 | Laudelino Neto      | nan              | nan                | nan          |
+|  66 | Laudelino Neto      | nan              | nan                | nan          |
+|  67 | Romulo Lopes        | nan              | nan                | nan          |
+|  68 | Daniel Tavares      | nan              | nan                | nan          |
+|  69 | Laudelino Neto      | nan              | nan                | nan          |
+|  70 | Laudelino Neto      | nan              | nan                | nan          |
+|  71 | Romulo Lopes        | nan              | nan                | nan          |
+|  72 | Anderson Tavares    | nan              | nan                | nan          |
+|  73 | Anderson Tavares    | nan              | nan                | nan          |
+|  74 | Nubia Silva         | nan              | nan                | nan          |
+|  75 | Nubia Silva         | nan              | nan                | nan          |
+|  76 | Laudelino Neto      | nan              | nan                | nan          |
+|  77 | Daniel Tavares      | nan              | nan                | nan          |
+|  78 | Nubia Silva         | nan              | nan                | nan          |
+|  79 | Nubia Silva         | nan              | nan                | nan          |
+|  80 | Anderson Tavares    | nan              | nan                | nan          |
+|  81 | Laudelino Neto      | nan              | nan                | nan          |
+|  82 | Laudelino Neto      | nan              | nan                | nan          |
+|  83 | Anderson Tavares    | nan              | nan                | nan          |
+|  84 | Laudelino Neto      | nan              | nan                | nan          |
+|  85 | Laudelino Neto      | nan              | nan                | nan          |
+|  86 | Alan Davydson Alves | nan              | nan                | nan          |
+|  87 | Alan Davydson Alves | nan              | nan                | nan          |
+|  88 | Nubia Silva         | nan              | nan                | nan          |
+|  89 | Cristiano Roth      | nan              | nan                | nan          |
+|  90 | Nubia Silva         | nan              | nan                | nan          |
+|  91 | Nubia Silva         | nan              | nan                | nan          |
+|  92 | Anderson Tavares    | nan              | nan                | nan          |
+|  93 | Laudelino Neto      | nan              | nan                | nan          |
+|  94 | Nubia Silva         | nan              | nan                | nan          |
+|  95 | Romulo Lopes        | nan              | nan                | nan          |
+|  96 | Daniel Tavares      | nan              | nan                | nan          |
+|  97 | Nubia Silva         | nan              | nan                | nan          |
+|  98 | Nubia Silva         | Anderson Tavares | Junei Mendes       | nan          |
+|  99 | Anderson Tavares    | nan              | nan                | nan          |
+| 100 | Anderson Tavares    | Rogerio Tostes   | nan                | nan          |
+| 101 | Anderson Tavares    | nan              | nan                | nan          |
+| 102 | Romulo Lopes        | nan              | nan                | nan          |
+| 103 | Nubia Silva         | nan              | nan                | nan          |
+| 104 | Nubia Silva         | nan              | nan                | nan          |
+| 105 | Cristiano Roth      | nan              | nan                | nan          |
+| 106 | Nubia Silva         | nan              | nan                | nan          |
+| 107 | Nubia Silva         | nan              | nan                | nan          |
+| 108 | Luiz Colen          | nan              | nan                | nan          |
+| 109 | Anderson Tavares    | nan              | nan                | nan          |
+| 110 | Luiz Colen          | nan              | nan                | nan          |
+| 111 | Luiz Colen          | nan              | nan                | nan          |
+| 112 | Laudelino Neto      | nan              | nan                | nan          |
+| 113 | Nubia Silva         | nan              | nan                | nan          |
+| 114 | Laudelino Neto      | nan              | nan                | nan          |
+| 115 | Anderson Tavares    | nan              | nan                | nan          |
+| 116 | Anderson Tavares    | nan              | nan                | nan          |
+| 117 | Laudelino Neto      | nan              | nan                | nan          |
+| 118 | Nubia Silva         | nan              | nan                | nan          |
+| 119 | Daniel Tavares      | nan              | nan                | nan          |
+| 120 | Nubia Silva         | nan              | nan                | nan          |
+| 121 | Nubia Silva         | nan              | nan                | nan          |
+| 122 | Nubia Silva         | nan              | nan                | nan          |
+| 123 | Nubia Silva         | nan              | nan                | nan          |
+| 124 | Daniel Tavares      | nan              | nan                | nan          |
+| 125 | Anderson Tavares    | nan              | nan                | nan          |
+| 126 | Cristiano Roth      | nan              | nan                | nan          |
+| 127 | Daniel Tavares      | nan              | nan                | nan          |
+| 128 | Nubia Silva         | nan              | nan                | nan          |
+| 129 | Nubia Silva         | nan              | nan                | nan          |
+| 130 | Nubia Silva         | nan              | nan                | nan          |
+| 131 | Nubia Silva         | nan              | nan                | nan          |
+| 132 | Nubia Silva         | nan              | nan                | nan          |
+| 133 | Nubia Silva         | nan              | nan                | nan          |
+| 134 | Daniel Tavares      | nan              | nan                | nan          |
+| 135 | Laudelino Neto      | Nubia Silva      | Alexandre Rossmann | nan          |
+| 136 | Cristiano Roth      | Laudelino Neto   | nan                | nan          |
+| 137 | Nubia Silva         | nan              | nan                | nan          |
+| 138 | Nubia Silva         | nan              | nan                | nan          |
+| 139 | Romulo Lopes        | Cristiano Roth   | nan                | nan          |
+| 140 | Nubia Silva         | Laudelino Neto   | Junei Mendes       | nan          |
+| 141 | Laudelino Neto      | nan              | nan                | nan          |
+| 142 | Nubia Silva         | nan              | nan                | nan          |
+| 143 | Laudelino Neto      | nan              | nan                | nan          |
+| 144 | Laudelino Neto      | nan              | nan                | nan          |
+| 145 | Cristiano Roth      | nan              | nan                | nan          |
+| 146 | Romulo Lopes        | nan              | nan                | nan          |
+| 147 | Alan Davydson Alves | nan              | nan                | nan          |
+| 148 | Daniel Tavares      | nan              | nan                | nan          |
+| 149 | Nubia Silva         | nan              | nan                | nan          |
+| 150 | Anderson Tavares    | Nubia Silva      | nan                | nan          |
+| 151 | Laudelino Neto      | nan              | nan                | nan          |
+| 152 | Alan Davydson Alves | nan              | nan                | nan          |
+| 153 | Romulo Lopes        | Laudelino Neto   | nan                | nan          |
+| 154 | Alan Davydson Alves | nan              | nan                | nan          |
+| 155 | Nubia Silva         | nan              | nan                | nan          |
+| 156 | Luiz Colen          | nan              | nan                | nan          |
+| 157 | Cristiano Roth      | nan              | nan                | nan          |
+| 158 | Cristiano Roth      | nan              | nan                | nan          |
+| 159 | Nubia Silva         | nan              | nan                | nan          |
+| 160 | Nubia Silva         | nan              | nan                | nan          |
+| 161 | Cristiano Roth      | nan              | nan                | nan          |
+| 162 | Cristiano Roth      | nan              | nan                | nan          |
+| 163 | Laudelino Neto      | nan              | nan                | nan          |
+| 164 | Nubia Silva         | nan              | nan                | nan          |
+| 165 | Philippe Hygino     | nan              | nan                | nan          |
+| 166 | Cristiano Roth      | nan              | nan                | nan          |
+| 167 | Philippe Hygino     | nan              | nan                | nan          |
+| 168 | Anderson Tavares    | nan              | nan                | nan          |
+| 169 | Cristiano Roth      | nan              | nan                | nan          |
+| 170 | Philippe Hygino     | nan              | nan                | nan          |
+| 171 | Cristiano Roth      | nan              | nan                | nan          |
+| 172 | Laudelino Neto      | nan              | nan                | nan          |
+| 173 | Alan Davydson Alves | nan              | nan                | nan          |
+| 174 | Laudelino Neto      | Nubia Silva      | Alexandre Rossmann | Junei Mendes |
+| 175 | Anderson Tavares    | nan              | nan                | nan          |
+| 176 | Luiz Colen          | nan              | nan                | nan          |
+| 177 | Cristiano Roth      | nan              | nan                | nan          |
+| 178 | Anderson Tavares    | nan              | nan                | nan          |
+| 179 | Luiz Colen          | nan              | nan                | nan          |
+| 180 | Philippe Hygino     | nan              | nan                | nan          |
+| 181 | Cristiano Roth      | nan              | nan                | nan          |
+| 182 | Laudelino Neto      | nan              | nan                | nan          |
+| 183 | Nubia Silva         | Laudelino Neto   | nan                | nan          |
+| 184 | Alan Davydson Alves | nan              | nan                | nan          |
+| 185 | Alan Davydson Alves | nan              | nan                | nan          |
+| 186 | Cristiano Roth      | nan              | nan                | nan          |
+| 187 | Nubia Silva         | nan              | nan                | nan          |
+| 188 | Philippe Hygino     | nan              | nan                | nan          |
+| 189 | Philippe Hygino     | nan              | nan                | nan          |
+| 190 | Cristiano Roth      | nan              | nan                | nan          |
+| 191 | Philippe Hygino     | nan              | nan                | nan          |
+| 192 | Cristiano Roth      | nan              | nan                | nan          |
+| 193 | Philippe Hygino     | nan              | nan                | nan          |
+| 194 | Laudelino Neto      | nan              | nan                | nan          |
+| 195 | Nubia Silva         | nan              | nan                | nan          |
+| 196 | Junei Mendes        | nan              | nan                | nan          |
+| 197 | Philippe Hygino     | nan              | nan                | nan          |
+| 198 | Cristiano Roth      | nan              | nan                | nan          |
+| 199 | Junei Mendes        | Jucelio Amaral   | nan                | nan          |
+| 200 | Laudelino Neto      | nan              | nan                | nan          |
+| 201 | Laudelino Neto      | nan              | nan                | nan          |
+| 202 | Nubia Silva         | nan              | nan                | nan          |
+| 203 | Cristiano Roth      | nan              | nan                | nan          |
+| 204 | Cristiano Roth      | nan              | nan                | nan          |
+| 205 | Nubia Silva         | nan              | nan                | nan          |
+| 206 | Laudelino Neto      | nan              | nan                | nan          |
+| 207 | Anderson Tavares    | nan              | nan                | nan          |
+| 208 | Cristiano Roth      | nan              | nan                | nan          |
+| 209 | Alan Davydson Alves | nan              | nan                | nan          |
+| 210 | Nubia Silva         | nan              | nan                | nan          |
+| 211 | Cristiano Roth      | nan              | nan                | nan          |
+| 212 | Anderson Tavares    | nan              | nan                | nan          |
+| 213 | Laudelino Neto      | nan              | nan                | nan          |
+| 214 | Laudelino Neto      | nan              | nan                | nan          |
+| 215 | Alan Davydson Alves | nan              | nan                | nan          |
+| 216 | Nubia Silva         | nan              | nan                | nan          |
+| 217 | Laudelino Neto      | nan              | nan                | nan          |
+| 218 | Alan Davydson Alves | nan              | nan                | nan          |
+| 219 | Nubia Silva         | nan              | nan                | nan          |
+| 220 | Anderson Tavares    | nan              | nan                | nan          |
+| 221 | Cristiano Roth      | nan              | nan                | nan          |
+| 222 | Laudelino Neto      | nan              | nan                | nan          |
+| 223 | Anderson Tavares    | nan              | nan                | nan          |
+| 224 | Luiz Colen          | nan              | nan                | nan          |
+| 225 | Luiz Colen          | nan              | nan                | nan          |
+| 226 | Cristiano Roth      | nan              | nan                | nan          |
+| 227 | Luiz Colen          | nan              | nan                | nan          |
+| 228 | Nubia Silva         | nan              | nan                | nan          |
+| 229 | Luiz Colen          | nan              | nan                | nan          |
+| 230 | Luiz Colen          | nan              | nan                | nan          |
+| 231 | Daniel Tavares      | nan              | nan                | nan          |
+| 232 | Romulo Lopes        | nan              | nan                | nan          |
+| 233 | Nubia Silva         | nan              | nan                | nan          |
+| 234 | Nubia Silva         | nan              | nan                | nan          |
+| 235 | Laudelino Neto      | nan              | nan                | nan          |
+| 236 | Laudelino Neto      | nan              | nan                | nan          |
+| 237 | Laudelino Neto      | nan              | nan                | nan          |
+| 238 | Laudelino Neto      | nan              | nan                | nan          |
+| 239 | Laudelino Neto      | nan              | nan                | nan          |
+| 240 | Laudelino Neto      | nan              | nan                | nan          |
+| 241 | Laudelino Neto      | nan              | nan                | nan          |
+| 242 | Laudelino Neto      | Nubia Silva      | Junei Mendes       | nan          |
+| 243 | Nubia Silva         | nan              | nan                | nan          |
+| 244 | Daniel Tavares      | nan              | nan                | nan          |
+| 245 | Romulo Lopes        | nan              | nan                | nan          |
+| 246 | Nubia Silva         | nan              | nan                | nan          |
+| 247 | Laudelino Neto      | nan              | nan                | nan          |
+| 248 | Laudelino Neto      | nan              | nan                | nan          |
+| 249 | Luiz Colen          | nan              | nan                | nan          |
+| 250 | Laudelino Neto      | nan              | nan                | nan          |
+| 251 | Nubia Silva         | nan              | nan                | nan          |
+| 252 | Nubia Silva         | nan              | nan                | nan          |
+| 253 | Luiz Colen          | nan              | nan                | nan          |
+| 254 | Laudelino Neto      | nan              | nan                | nan          |
+| 255 | Laudelino Neto      | nan              | nan                | nan          |
+| 256 | Nubia Silva         | nan              | nan                | nan          |
+| 257 | Nubia Silva         | nan              | nan                | nan          |
+| 258 | Laudelino Neto      | nan              | nan                | nan          |
+| 259 | Laudelino Neto      | nan              | nan                | nan          |
+| 260 | Nubia Silva         | nan              | nan                | nan          |
+| 261 | Cristiano Roth      | nan              | nan                | nan          |
+| 262 | Nubia Silva         | nan              | nan                | nan          |
+| 263 | Laudelino Neto      | nan              | nan                | nan          |
+| 264 | Cristiano Roth      | Nubia Silva      | nan                | nan          |
+| 265 | Nubia Silva         | nan              | nan                | nan          |
+| 266 | Alan Davydson Alves | nan              | nan                | nan          |
+| 267 | Anderson Tavares    | nan              | nan                | nan          |
+| 268 | Cristiano Roth      | nan              | nan                | nan          |
+| 269 | Laudelino Neto      | nan              | nan                | nan          |
+| 270 | Nubia Silva         | nan              | nan                | nan          |
+| 271 | Romulo Lopes        | Laudelino Neto   | nan                | nan          |
+| 272 | Nubia Silva         | nan              | nan                | nan          |
+| 273 | Cristiano Roth      | nan              | nan                | nan          |
+| 274 | Nubia Silva         | nan              | nan                | nan          |
+| 275 | Laudelino Neto      | nan              | nan                | nan          |
+| 276 | Laudelino Neto      | nan              | nan                | nan          |
+| 277 | Cristiano Roth      | nan              | nan                | nan          |
+| 278 | Cristiano Roth      | nan              | nan                | nan          |
+| 279 | Laudelino Neto      | Nubia Silva      | Alexandre Rossmann | Junei Mendes |
+| 280 | Laudelino Neto      | Nubia Silva      | Alexandre Rossmann | Junei Mendes |
+| 281 | Anderson Tavares    | nan              | nan                | nan          |
+| 282 | Daniel Tavares      | nan              | nan                | nan          |
+| 283 | Nubia Silva         | nan              | nan                | nan          |
+| 284 | Nubia Silva         | nan              | nan                | nan          |
+| 285 | Anderson Tavares    | nan              | nan                | nan          |
+| 286 | Romulo Lopes        | nan              | nan                | nan          |
+| 287 | Nubia Silva         | nan              | nan                | nan          |
+| 288 | Alan Davydson Alves | nan              | nan                | nan          |
+| 289 | Nubia Silva         | nan              | nan                | nan          |
+| 290 | Laudelino Neto      | nan              | nan                | nan          |
+| 291 | Nubia Silva         | nan              | nan                | nan          |
+| 292 | Anderson Tavares    | nan              | nan                | nan          |
+| 293 | Nubia Silva         | nan              | nan                | nan          |
+| 294 | Laudelino Neto      | nan              | nan                | nan          |
+| 295 | Nubia Silva         | nan              | nan                | nan          |
++-----+---------------------+------------------+--------------------+--------------+

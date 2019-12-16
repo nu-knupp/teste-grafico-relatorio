@@ -14,18 +14,59 @@ from datetime import datetime
 import matplotlib.patheffects as pe
 sns.set_style("darkgrid")
 
-def generate_chart_5(df_observations, teamNames):
-    # 5. Gráfico - Observações abertas por Assignee e funcionário do Help Desk
+def generate_chart_10(df_observations, teamNames):
+    # 2. Gráfico - Observações analisadas por Assignee e funcionário da coordenação
     print('')
-    print(f'Gerando gráfico - Observações abertas por Assignee e funcionário do Help Desk')
-
-    df_observations_opened_assignee_grouped = df_observations.groupby(['Author','Assignee'])['Assignee'].count()
-    df_observations_opened_assignee_grouped = df_observations_opened_assignee_grouped.unstack()
+    print(f'Gerando gráfico - Observações analisadas por Assignee e funcionário da coordenação')
 
     sns.set(context='poster')
-    ax = df_observations_opened_assignee_grouped.plot(kind='bar', stacked=True, figsize=(15,7))
+    
+    #df_observations_analysed_assignee_grouped = df_observations[['Analista 1','Analista 2','Analista 3','Analista 4']].apply(lambda x: x.value_counts())
+    #df_observations_analysed_assignee_grouped['Analista'] = df_observations_analysed_assignee_grouped[['Analista 1','Analista 2','Analista 3','Analista 4']].sum(axis=1)
+
+    #for i, analist in enumerate([row[['Analista 1']],row[['Analista 2']],row[['Analista 3']],row[['Analista 4']]]):
+    
+    df_observations[['Analista']] =  pd.concat([df_observations[['Analista 1','Analista 2','Analista 3', 'Analista 4']]], axis=1)
+   
+
+    # def Analist(row): 
+    #     #for i , analist in enumerate([row[['Analista 1','Analista 2','Analista 3','Analista 4']]]):
+    #     for i, analist in enumerate([row[['Analista 1']],row[['Analista 2']]]):
+    #         if(type(analist[0]) == str):
+    #             return pd.Series([analist[0]])
+                    
+    
+    # df_observations[['Analista']] = df_observations.apply(Analist, axis=1)
+
+    df_observations_analysed_assignee_grouped = df_observations.groupby(['Analista','Assignee'])['Assignee'].count()
+    df_observations_analysed_assignee_grouped = df_observations_analysed_assignee_grouped.unstack()
+    df_observations_analysed_assignee_grouped_team = df_observations_analysed_assignee_grouped.copy()
+
+
+    #df_observations_analysed_assignee_grouped = df_observations[['Analista']]
+    #df_observations_analysed_assignee_grouped[['Analista']] = df_observations_analysed_assignee_grouped
+    #logging.info('Quantidade de observações fechadas por assignee, por funcionário da coordenação \n' + tabulate(df_observations_analysed_assignee_grouped, headers='keys', tablefmt='psql'))
+    #today = datetime.today()
+    #today = today.strftime("%d-%m-%YT%H-%M-%S")
+    #writer = pd.ExcelWriter('output/Relatórios/HelpDesk - 01 - Razao.xlsx', engine='xlsxwriter')
+    #df_observations_analysed_assignee_grouped.to_excel(writer, sheet_name='Fechadas por Assignee')
+    #writer.save()
+
+    indexes = df_observations_analysed_assignee_grouped_team.index
+
+    for idx in indexes:
+        if(idx.lower() not in [n.lower() for n in teamNames]):
+            df_observations_analysed_assignee_grouped_team = df_observations_analysed_assignee_grouped_team.drop(idx)
+
+    count_team = df_observations_analysed_assignee_grouped_team.sum()
+    count_all = df_observations_analysed_assignee_grouped.sum()
+    count_others = count_all-count_team
+    df_observations_analysed_assignee_grouped_team.loc['Outros'] = count_others
+
+    ax = df_observations_analysed_assignee_grouped_team.plot(kind='bar', stacked=True, figsize=(18,7), rot=90)
+    # # # Put a legend to the right of the current axis
     ax.legend(loc='center left', bbox_to_anchor=(1, 0.5))
-    ax.set_title("OBSERVAÇÕES ABERTAS POR ASSIGNEE E FUNCIONÁRIO DO HELP DESK")
+    ax.set_title("OBSERVAÇÕES ANALISADAS POR ASSIGNEE E FUNCIONÁRIO DA COORDENAÇÃO")
 
     for p in ax.patches:
         height = p.get_height()
@@ -34,41 +75,27 @@ def generate_chart_5(df_observations, teamNames):
             y = p.get_y() + height / 2
             ax.text(x,y, '{:.0f}'.format(height), ha='center', fontsize=16, color='black', rotation=30, path_effects=[pe.withStroke(linewidth=3, foreground="white")])
 
-    author_sum_total = df_observations_opened_assignee_grouped.sum(axis=1)
-    for i, count in enumerate(author_sum_total):
-        if (count != 0):
+    analists_sum_total = df_observations_analysed_assignee_grouped_team.sum(axis=1)
+    for i, count in enumerate(analists_sum_total):
+       if (count != 0):
             x = i
-            y = count + 3
+            y = count + 2
             ax.text(x,y, '{:.0f}'.format(count), ha='center', fontsize=18, color='black', rotation=0, path_effects=[pe.withStroke(linewidth=3, foreground="white")])
 
-    # Save chart in output folder
-    plt.savefig(f'output/Gráficos/HelpDesk - 01 - Observações abertas por Assignee e funcionário do Help Desk.png', bbox_inches = "tight")
-
-    # Create a Pandas dataframe from some data.
-    df_observations_opened_assignee_grouped = df_observations[['Author','#','Assignee','Start date']]
-    ###logging.info('Observações abertas por Assignee e funcionário do Help Desk \n' + tabulate(df_observations_opened_assignee_grouped, headers='keys', tablefmt='psql'))
+    # # Save chart in output folder
+    plt.savefig(f'output/Gráficos/Confiabilidade - 05 - Observações analisadas por Assignee e funcionário da coordenação.png', bbox_inches = "tight")
+	
+    #relatório com os dados do gráfico
+	#create a Pandas dataframe from some data.
+    df_observations_closed_assignee_grouped = df_observations[['Analista','#','Assignee','Responsible Segment','Start date']]
+    logging.info('Observações fechadas por Assignee e funcionário da coordenação \n' + tabulate(df_observations_closed_assignee_grouped, headers='keys', tablefmt='psql'))
     today = datetime.today()
     today = today.strftime("%d-%m-%YT%H-%M-%S")
     # Create a Pandas Excel writer using XlsxWriter as the engine.
-    writer = pd.ExcelWriter('output/Relatórios/HelpDesk - 01 - Observações abertas por Assignee e funcionário do Help Desk.xlsx', engine='xlsxwriter')
+    writer = pd.ExcelWriter('output/Relatórios/Confiabilidade - 05 - Observações analisadas por Assignee e funcionário da coordenação.xlsx', engine='xlsxwriter')
     # Convert the dataframe to an XlsxWriter Excel object.
-    df_observations_opened_assignee_grouped.to_excel(writer, sheet_name='Abertas por Assigne')
+    df_observations_closed_assignee_grouped.to_excel(writer, sheet_name='Analisadas por Assignee')
     # Close the Pandas Excel writer and output the Excel file.
-    writer.save()
-
-    #relatório com a razão do número de obs abertas por dias trabalhados por cada colaborador
-    df_observations_opened_grouped = df_observations[['Author','Start date']]
-    df_observations_opened_grouped = df_observations_opened_grouped.groupby(['Author','Start date'])['Author'].count()
-    df_observations_opened_grouped = df_observations_opened_grouped.unstack()
-    df_observations_opened_grouped['Total'] = df_observations_opened_grouped.sum(axis=1)
-    num_of_days = df_observations_opened_grouped.groupby(['Author']).count()
-    df_observations_opened_grouped['Dias'] = num_of_days.sum(axis=1)
-    df_observations_opened_grouped['Razão'] = df_observations_opened_grouped['Total']/df_observations_opened_grouped['Dias']
-    logging.info('Quantidade de observações fechadas por assignee, por funcionário da coordenação \n' + tabulate(df_observations_opened_grouped, headers='keys', tablefmt='psql'))
-    today = datetime.today()
-    today = today.strftime("%d-%m-%YT%H-%M-%S")
-    writer = pd.ExcelWriter('output/Relatórios/HelpDesk - 01 - Relatório com a razão do número de obs abertas por dias trabalhados por cada colaborador.xlsx', engine='xlsxwriter')
-    df_observations_opened_grouped.to_excel(writer, sheet_name='Fechadas por Assignee')
     writer.save()
 
 def main():
@@ -190,9 +217,9 @@ def main():
 
     # 8. Gráfico - Observações analisadas por Assignee e funcionário da coordenação
     try:
-        generate_chart_5(df_observations, teamNames)
+        generate_chart_10(df_observations, teamNames)
     except:
-        logging.exception('Fechadas por Assignee')
+        logging.exception('Analisadas por Assignee')
         logging.DEBUG
     
 if __name__ == "__main__":
